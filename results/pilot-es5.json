@@ -1,0 +1,1613 @@
+{
+  "schemaVersion": 1,
+  "completed": true,
+  "createdAt": "2026-11-17T14:24:21.959Z",
+  "finishedAt": "2026-11-17T14:24:24.907Z",
+  "options": {
+    "count": 20000,
+    "samples": 3,
+    "depth": 8,
+    "fields": 6,
+    "rounds": 4,
+    "seed": 20241117,
+    "warmup": 2,
+    "warmupCount": 10000,
+    "cases": [
+      "super-chain"
+    ],
+    "targets": [
+      "es5"
+    ],
+    "variants": [
+      "tsc-default",
+      "swc-default",
+      "swc-set",
+      "swc-set-super",
+      "swc-loose"
+    ],
+    "out": "results/pilot-es5.json"
+  },
+  "environment": {
+    "node": "v24.22.1",
+    "v8": "13.6.233.17-node.58",
+    "platform": "linux",
+    "arch": "x64",
+    "osRelease": "6.18.57",
+    "cpu": "AMD EPYC 9V74 80-Core Processor",
+    "logicalCpus": 9,
+    "availableParallelism": 9,
+    "totalMemoryBytes": 10451427328,
+    "warning": "Shared cloud machine; physical host memory/CPU count may exceed container allocation."
+  },
+  "versions": {
+    "typescript": "4.9.5",
+    "swc": "1.4.17"
+  },
+  "variants": [
+    {
+      "id": "tsc-default-es5",
+      "name": "tsc-default",
+      "target": "es5",
+      "compiler": "tsc",
+      "fields": "default"
+    },
+    {
+      "id": "swc-default-es5",
+      "name": "swc-default",
+      "target": "es5",
+      "compiler": "swc",
+      "fields": "default"
+    },
+    {
+      "id": "swc-set-es5",
+      "name": "swc-set",
+      "target": "es5",
+      "compiler": "swc",
+      "fields": "set"
+    },
+    {
+      "id": "swc-set-super-es5",
+      "name": "swc-set-super",
+      "target": "es5",
+      "compiler": "swc",
+      "fields": "set",
+      "assumptions": {
+        "constantSuper": true,
+        "superIsCallableConstructor": true
+      }
+    },
+    {
+      "id": "swc-loose-es5",
+      "name": "swc-loose",
+      "target": "es5",
+      "compiler": "swc",
+      "fields": "set",
+      "loose": true
+    }
+  ],
+  "artifacts": [
+    {
+      "case": "super-chain",
+      "variant": "tsc-default-es5",
+      "file": "dist/tsc-default-es5/super-chain.cjs",
+      "bytes": 6845,
+      "sha256": "2f795b0a64a2a096f0880b3114c64c40965bc3096fc6af2007f2cd6dc6b51e84",
+      "sourceSha256": "11ab78ba237d4680c52195680c034c4f3aa653458b53803ab792a91cce73b1c1",
+      "hasDefineProperty": true,
+      "hasReflectConstruct": false,
+      "hasReflectGet": false,
+      "explicitConfig": {
+        "target": 1,
+        "module": 1,
+        "strict": true,
+        "removeComments": true,
+        "sourceMap": false,
+        "skipLibCheck": true
+      }
+    },
+    {
+      "case": "super-chain",
+      "variant": "swc-default-es5",
+      "file": "dist/swc-default-es5/super-chain.cjs",
+      "bytes": 13728,
+      "sha256": "4d73cbce4b700f1f35ad962ca04398431e248e6f8f842b6224d60f98766e71c9",
+      "sourceSha256": "11ab78ba237d4680c52195680c034c4f3aa653458b53803ab792a91cce73b1c1",
+      "hasDefineProperty": true,
+      "hasReflectConstruct": true,
+      "hasReflectGet": true,
+      "explicitConfig": {
+        "filename": "case.ts",
+        "swcrc": false,
+        "configFile": false,
+        "sourceMaps": false,
+        "minify": false,
+        "jsc": {
+          "target": "es5",
+          "parser": {
+            "syntax": "typescript"
+          },
+          "externalHelpers": false,
+          "loose": false
+        },
+        "module": {
+          "type": "commonjs"
+        }
+      }
+    },
+    {
+      "case": "super-chain",
+      "variant": "swc-set-es5",
+      "file": "dist/swc-set-es5/super-chain.cjs",
+      "bytes": 11386,
+      "sha256": "b24a7591aa99c9ac8388e740b6e9ccd61705f24c3b574435280f19349cb5ebfd",
+      "sourceSha256": "11ab78ba237d4680c52195680c034c4f3aa653458b53803ab792a91cce73b1c1",
+      "hasDefineProperty": true,
+      "hasReflectConstruct": true,
+      "hasReflectGet": true,
+      "explicitConfig": {
+        "filename": "case.ts",
+        "swcrc": false,
+        "configFile": false,
+        "sourceMaps": false,
+        "minify": false,
+        "jsc": {
+          "target": "es5",
+          "parser": {
+            "syntax": "typescript"
+          },
+          "externalHelpers": false,
+          "loose": false,
+          "transform": {
+            "useDefineForClassFields": false
+          }
+        },
+        "module": {
+          "type": "commonjs"
+        }
+      }
+    },
+    {
+      "case": "super-chain",
+      "variant": "swc-set-super-es5",
+      "file": "dist/swc-set-super-es5/super-chain.cjs",
+      "bytes": 8212,
+      "sha256": "85eece47540e7fb2838ff1892d5e448bf6ebf445c3bca29a8396cc01aa87fd74",
+      "sourceSha256": "11ab78ba237d4680c52195680c034c4f3aa653458b53803ab792a91cce73b1c1",
+      "hasDefineProperty": true,
+      "hasReflectConstruct": false,
+      "hasReflectGet": false,
+      "explicitConfig": {
+        "filename": "case.ts",
+        "swcrc": false,
+        "configFile": false,
+        "sourceMaps": false,
+        "minify": false,
+        "jsc": {
+          "target": "es5",
+          "parser": {
+            "syntax": "typescript"
+          },
+          "externalHelpers": false,
+          "loose": false,
+          "transform": {
+            "useDefineForClassFields": false
+          },
+          "assumptions": {
+            "constantSuper": true,
+            "superIsCallableConstructor": true
+          }
+        },
+        "module": {
+          "type": "commonjs"
+        }
+      }
+    },
+    {
+      "case": "super-chain",
+      "variant": "swc-loose-es5",
+      "file": "dist/swc-loose-es5/super-chain.cjs",
+      "bytes": 7593,
+      "sha256": "d093be4f2cce346213c5b5aed3619f130de07cf97898ce9db1d10dd0c0ac564a",
+      "sourceSha256": "11ab78ba237d4680c52195680c034c4f3aa653458b53803ab792a91cce73b1c1",
+      "hasDefineProperty": true,
+      "hasReflectConstruct": false,
+      "hasReflectGet": false,
+      "explicitConfig": {
+        "filename": "case.ts",
+        "swcrc": false,
+        "configFile": false,
+        "sourceMaps": false,
+        "minify": false,
+        "jsc": {
+          "target": "es5",
+          "parser": {
+            "syntax": "typescript"
+          },
+          "externalHelpers": false,
+          "loose": true,
+          "transform": {
+            "useDefineForClassFields": false
+          }
+        },
+        "module": {
+          "type": "commonjs"
+        }
+      }
+    }
+  ],
+  "packageLockSha256": "81fc0dc8c552db41ce68c3dce312d8ef60503646dc38891a194b99a9d401d333",
+  "validation": [
+    {
+      "case": "super-chain",
+      "variant": "tsc-default-es5",
+      "digest": "2ccd961a437ddcb47c945378891612bf2f78af97f57651d638117355f1035cd1",
+      "checked": 129
+    },
+    {
+      "case": "super-chain",
+      "variant": "swc-default-es5",
+      "digest": "2ccd961a437ddcb47c945378891612bf2f78af97f57651d638117355f1035cd1",
+      "checked": 129
+    },
+    {
+      "case": "super-chain",
+      "variant": "swc-set-es5",
+      "digest": "2ccd961a437ddcb47c945378891612bf2f78af97f57651d638117355f1035cd1",
+      "checked": 129
+    },
+    {
+      "case": "super-chain",
+      "variant": "swc-set-super-es5",
+      "digest": "2ccd961a437ddcb47c945378891612bf2f78af97f57651d638117355f1035cd1",
+      "checked": 129
+    },
+    {
+      "case": "super-chain",
+      "variant": "swc-loose-es5",
+      "digest": "2ccd961a437ddcb47c945378891612bf2f78af97f57651d638117355f1035cd1",
+      "checked": 129
+    }
+  ],
+  "audit": [
+    {
+      "case": "super-chain",
+      "variant": "tsc-default-es5",
+      "instances": 20,
+      "actualDefinePropertyCalls": {
+        "construction": 0,
+        "methods": 0
+      },
+      "constructionCallsPerInstance": 0,
+      "checksum": 1316555154
+    },
+    {
+      "case": "super-chain",
+      "variant": "swc-default-es5",
+      "instances": 20,
+      "actualDefinePropertyCalls": {
+        "construction": 0,
+        "methods": 0
+      },
+      "constructionCallsPerInstance": 0,
+      "checksum": 1316555154
+    },
+    {
+      "case": "super-chain",
+      "variant": "swc-set-es5",
+      "instances": 20,
+      "actualDefinePropertyCalls": {
+        "construction": 0,
+        "methods": 0
+      },
+      "constructionCallsPerInstance": 0,
+      "checksum": 1316555154
+    },
+    {
+      "case": "super-chain",
+      "variant": "swc-set-super-es5",
+      "instances": 20,
+      "actualDefinePropertyCalls": {
+        "construction": 0,
+        "methods": 0
+      },
+      "constructionCallsPerInstance": 0,
+      "checksum": 1316555154
+    },
+    {
+      "case": "super-chain",
+      "variant": "swc-loose-es5",
+      "instances": 20,
+      "actualDefinePropertyCalls": {
+        "construction": 0,
+        "methods": 0
+      },
+      "constructionCallsPerInstance": 0,
+      "checksum": 1316555154
+    }
+  ],
+  "probes": [
+    {
+      "variant": "tsc-default-es5",
+      "effectiveFields": "set",
+      "probes": [
+        {
+          "id": "inherited-setter",
+          "observed": {
+            "setterCalls": 7,
+            "hasOwnValue": false,
+            "value": null
+          },
+          "expected": {
+            "setterCalls": 7,
+            "hasOwnValue": false,
+            "value": null
+          },
+          "pass": true
+        },
+        {
+          "id": "uninitialized-redeclaration",
+          "observed": {
+            "value": 123,
+            "valueType": "number",
+            "hasOwnValue": true
+          },
+          "expected": {
+            "value": 123,
+            "valueType": "number",
+            "hasOwnValue": true
+          },
+          "pass": true
+        },
+        {
+          "id": "declare-is-type-only",
+          "observed": {
+            "value": 123,
+            "hasOwnValue": true,
+            "hasOwnTypeOnly": false
+          },
+          "expected": {
+            "value": 123,
+            "hasOwnValue": true,
+            "hasOwnTypeOnly": false
+          },
+          "pass": true
+        }
+      ]
+    },
+    {
+      "variant": "swc-default-es5",
+      "effectiveFields": "define",
+      "probes": [
+        {
+          "id": "inherited-setter",
+          "observed": {
+            "setterCalls": 0,
+            "hasOwnValue": true,
+            "value": 7
+          },
+          "expected": {
+            "setterCalls": 0,
+            "hasOwnValue": true,
+            "value": 7
+          },
+          "pass": true
+        },
+        {
+          "id": "uninitialized-redeclaration",
+          "observed": {
+            "value": null,
+            "valueType": "undefined",
+            "hasOwnValue": true
+          },
+          "expected": {
+            "value": null,
+            "valueType": "undefined",
+            "hasOwnValue": true
+          },
+          "pass": true
+        },
+        {
+          "id": "declare-is-type-only",
+          "observed": {
+            "value": 123,
+            "hasOwnValue": true,
+            "hasOwnTypeOnly": false
+          },
+          "expected": {
+            "value": 123,
+            "hasOwnValue": true,
+            "hasOwnTypeOnly": false
+          },
+          "pass": true
+        }
+      ]
+    },
+    {
+      "variant": "swc-set-es5",
+      "effectiveFields": "set",
+      "probes": [
+        {
+          "id": "inherited-setter",
+          "observed": {
+            "setterCalls": 7,
+            "hasOwnValue": false,
+            "value": null
+          },
+          "expected": {
+            "setterCalls": 7,
+            "hasOwnValue": false,
+            "value": null
+          },
+          "pass": true
+        },
+        {
+          "id": "uninitialized-redeclaration",
+          "observed": {
+            "value": 123,
+            "valueType": "number",
+            "hasOwnValue": true
+          },
+          "expected": {
+            "value": 123,
+            "valueType": "number",
+            "hasOwnValue": true
+          },
+          "pass": true
+        },
+        {
+          "id": "declare-is-type-only",
+          "observed": {
+            "value": 123,
+            "hasOwnValue": true,
+            "hasOwnTypeOnly": false
+          },
+          "expected": {
+            "value": 123,
+            "hasOwnValue": true,
+            "hasOwnTypeOnly": false
+          },
+          "pass": true
+        }
+      ]
+    },
+    {
+      "variant": "swc-set-super-es5",
+      "effectiveFields": "set",
+      "probes": [
+        {
+          "id": "inherited-setter",
+          "observed": {
+            "setterCalls": 7,
+            "hasOwnValue": false,
+            "value": null
+          },
+          "expected": {
+            "setterCalls": 7,
+            "hasOwnValue": false,
+            "value": null
+          },
+          "pass": true
+        },
+        {
+          "id": "uninitialized-redeclaration",
+          "observed": {
+            "value": 123,
+            "valueType": "number",
+            "hasOwnValue": true
+          },
+          "expected": {
+            "value": 123,
+            "valueType": "number",
+            "hasOwnValue": true
+          },
+          "pass": true
+        },
+        {
+          "id": "declare-is-type-only",
+          "observed": {
+            "value": 123,
+            "hasOwnValue": true,
+            "hasOwnTypeOnly": false
+          },
+          "expected": {
+            "value": 123,
+            "hasOwnValue": true,
+            "hasOwnTypeOnly": false
+          },
+          "pass": true
+        }
+      ]
+    },
+    {
+      "variant": "swc-loose-es5",
+      "effectiveFields": "set",
+      "probes": [
+        {
+          "id": "inherited-setter",
+          "observed": {
+            "setterCalls": 7,
+            "hasOwnValue": false,
+            "value": null
+          },
+          "expected": {
+            "setterCalls": 7,
+            "hasOwnValue": false,
+            "value": null
+          },
+          "pass": true
+        },
+        {
+          "id": "uninitialized-redeclaration",
+          "observed": {
+            "value": 123,
+            "valueType": "number",
+            "hasOwnValue": true
+          },
+          "expected": {
+            "value": 123,
+            "valueType": "number",
+            "hasOwnValue": true
+          },
+          "pass": true
+        },
+        {
+          "id": "declare-is-type-only",
+          "observed": {
+            "value": 123,
+            "hasOwnValue": true,
+            "hasOwnTypeOnly": false
+          },
+          "expected": {
+            "value": 123,
+            "hasOwnValue": true,
+            "hasOwnTypeOnly": false
+          },
+          "pass": true
+        }
+      ]
+    }
+  ],
+  "expectedChecksums": {
+    "super-chain": 4287586680
+  },
+  "executionOrder": [
+    {
+      "block": 0,
+      "case": "super-chain",
+      "variant": "tsc-default-es5"
+    },
+    {
+      "block": 0,
+      "case": "super-chain",
+      "variant": "swc-set-es5"
+    },
+    {
+      "block": 0,
+      "case": "super-chain",
+      "variant": "swc-loose-es5"
+    },
+    {
+      "block": 0,
+      "case": "super-chain",
+      "variant": "swc-default-es5"
+    },
+    {
+      "block": 0,
+      "case": "super-chain",
+      "variant": "swc-set-super-es5"
+    },
+    {
+      "block": 1,
+      "case": "super-chain",
+      "variant": "swc-set-es5"
+    },
+    {
+      "block": 1,
+      "case": "super-chain",
+      "variant": "swc-loose-es5"
+    },
+    {
+      "block": 1,
+      "case": "super-chain",
+      "variant": "tsc-default-es5"
+    },
+    {
+      "block": 1,
+      "case": "super-chain",
+      "variant": "swc-default-es5"
+    },
+    {
+      "block": 1,
+      "case": "super-chain",
+      "variant": "swc-set-super-es5"
+    },
+    {
+      "block": 2,
+      "case": "super-chain",
+      "variant": "swc-loose-es5"
+    },
+    {
+      "block": 2,
+      "case": "super-chain",
+      "variant": "swc-set-super-es5"
+    },
+    {
+      "block": 2,
+      "case": "super-chain",
+      "variant": "tsc-default-es5"
+    },
+    {
+      "block": 2,
+      "case": "super-chain",
+      "variant": "swc-default-es5"
+    },
+    {
+      "block": 2,
+      "case": "super-chain",
+      "variant": "swc-set-es5"
+    }
+  ],
+  "raw": [
+    {
+      "block": 0,
+      "case": "super-chain",
+      "variant": "tsc-default-es5",
+      "parseMs": 5.028117000000009,
+      "constructMs": 1.9524680000000103,
+      "methodsMs": 2.526893000000001,
+      "totalMs": 9.50747800000002,
+      "computeMs": 4.4793610000000115,
+      "checksum": 4287586680,
+      "inputSha256": "4515a158b0c63bd46315b228cf820192f7c492032156c0d9a9601b740ea47c80",
+      "inputBytes": 1002256,
+      "retainedInstances": 20000,
+      "lastDigest": "e8e702338f89eb23239edc5f51feb693c9a2a0568033b596429e71a62caee500",
+      "warmChecksum": 3435414648,
+      "gcBeforeTiming": true,
+      "memoryBefore": {
+        "rss": 57409536,
+        "heapTotal": 31367168,
+        "heapUsed": 12853640,
+        "external": 4159839,
+        "arrayBuffers": 146579
+      },
+      "memoryAfter": {
+        "rss": 58720256,
+        "heapTotal": 31956992,
+        "heapUsed": 17928880,
+        "external": 4159843,
+        "arrayBuffers": 146579
+      },
+      "maxRssKiB": 57600
+    },
+    {
+      "block": 0,
+      "case": "super-chain",
+      "variant": "swc-set-es5",
+      "parseMs": 5.485329000000007,
+      "constructMs": 21.709013999999996,
+      "methodsMs": 12.262806000000012,
+      "totalMs": 39.457149000000015,
+      "computeMs": 33.97182000000001,
+      "checksum": 4287586680,
+      "inputSha256": "4515a158b0c63bd46315b228cf820192f7c492032156c0d9a9601b740ea47c80",
+      "inputBytes": 1002256,
+      "retainedInstances": 20000,
+      "lastDigest": "e8e702338f89eb23239edc5f51feb693c9a2a0568033b596429e71a62caee500",
+      "warmChecksum": 3435414648,
+      "gcBeforeTiming": true,
+      "memoryBefore": {
+        "rss": 59695104,
+        "heapTotal": 32153600,
+        "heapUsed": 12891048,
+        "external": 4159839,
+        "arrayBuffers": 146579
+      },
+      "memoryAfter": {
+        "rss": 65200128,
+        "heapTotal": 32317440,
+        "heapUsed": 15414368,
+        "external": 4159843,
+        "arrayBuffers": 146579
+      },
+      "maxRssKiB": 63800
+    },
+    {
+      "block": 0,
+      "case": "super-chain",
+      "variant": "swc-loose-es5",
+      "parseMs": 4.876062999999988,
+      "constructMs": 1.382711999999998,
+      "methodsMs": 2.686826999999994,
+      "totalMs": 8.94560199999998,
+      "computeMs": 4.069538999999992,
+      "checksum": 4287586680,
+      "inputSha256": "4515a158b0c63bd46315b228cf820192f7c492032156c0d9a9601b740ea47c80",
+      "inputBytes": 1002256,
+      "retainedInstances": 20000,
+      "lastDigest": "e8e702338f89eb23239edc5f51feb693c9a2a0568033b596429e71a62caee500",
+      "warmChecksum": 3435414648,
+      "gcBeforeTiming": true,
+      "memoryBefore": {
+        "rss": 58159104,
+        "heapTotal": 31367168,
+        "heapUsed": 12859336,
+        "external": 4159839,
+        "arrayBuffers": 146579
+      },
+      "memoryAfter": {
+        "rss": 59600896,
+        "heapTotal": 31694848,
+        "heapUsed": 17960568,
+        "external": 4159843,
+        "arrayBuffers": 146579
+      },
+      "maxRssKiB": 58332
+    },
+    {
+      "block": 0,
+      "case": "super-chain",
+      "variant": "swc-default-es5",
+      "parseMs": 5.080874999999992,
+      "constructMs": 28.153852999999998,
+      "methodsMs": 9.229849999999999,
+      "totalMs": 42.46457799999999,
+      "computeMs": 37.383703,
+      "checksum": 4287586680,
+      "inputSha256": "4515a158b0c63bd46315b228cf820192f7c492032156c0d9a9601b740ea47c80",
+      "inputBytes": 1002256,
+      "retainedInstances": 20000,
+      "lastDigest": "e8e702338f89eb23239edc5f51feb693c9a2a0568033b596429e71a62caee500",
+      "warmChecksum": 3435414648,
+      "gcBeforeTiming": true,
+      "memoryBefore": {
+        "rss": 60669952,
+        "heapTotal": 31891456,
+        "heapUsed": 13215816,
+        "external": 4159839,
+        "arrayBuffers": 146579
+      },
+      "memoryAfter": {
+        "rss": 68665344,
+        "heapTotal": 48996352,
+        "heapUsed": 18798016,
+        "external": 4159843,
+        "arrayBuffers": 146579
+      },
+      "maxRssKiB": 67056
+    },
+    {
+      "block": 0,
+      "case": "super-chain",
+      "variant": "swc-set-super-es5",
+      "parseMs": 5.428095000000013,
+      "constructMs": 1.8640790000000038,
+      "methodsMs": 2.308230999999978,
+      "totalMs": 9.600404999999995,
+      "computeMs": 4.172309999999982,
+      "checksum": 4287586680,
+      "inputSha256": "4515a158b0c63bd46315b228cf820192f7c492032156c0d9a9601b740ea47c80",
+      "inputBytes": 1002256,
+      "retainedInstances": 20000,
+      "lastDigest": "e8e702338f89eb23239edc5f51feb693c9a2a0568033b596429e71a62caee500",
+      "warmChecksum": 3435414648,
+      "gcBeforeTiming": true,
+      "memoryBefore": {
+        "rss": 57483264,
+        "heapTotal": 32153600,
+        "heapUsed": 12866744,
+        "external": 4159839,
+        "arrayBuffers": 146579
+      },
+      "memoryAfter": {
+        "rss": 59187200,
+        "heapTotal": 32481280,
+        "heapUsed": 18016184,
+        "external": 4159843,
+        "arrayBuffers": 146579
+      },
+      "maxRssKiB": 58056
+    },
+    {
+      "block": 1,
+      "case": "super-chain",
+      "variant": "swc-set-es5",
+      "parseMs": 5.321942999999976,
+      "constructMs": 24.281734999999998,
+      "methodsMs": 12.583818000000008,
+      "totalMs": 42.18749599999998,
+      "computeMs": 36.865553000000006,
+      "checksum": 4287586680,
+      "inputSha256": "4515a158b0c63bd46315b228cf820192f7c492032156c0d9a9601b740ea47c80",
+      "inputBytes": 1002256,
+      "retainedInstances": 20000,
+      "lastDigest": "e8e702338f89eb23239edc5f51feb693c9a2a0568033b596429e71a62caee500",
+      "warmChecksum": 3435414648,
+      "gcBeforeTiming": true,
+      "memoryBefore": {
+        "rss": 59133952,
+        "heapTotal": 32415744,
+        "heapUsed": 12890952,
+        "external": 4159839,
+        "arrayBuffers": 146579
+      },
+      "memoryAfter": {
+        "rss": 64901120,
+        "heapTotal": 32579584,
+        "heapUsed": 15366544,
+        "external": 4159843,
+        "arrayBuffers": 146579
+      },
+      "maxRssKiB": 63380
+    },
+    {
+      "block": 1,
+      "case": "super-chain",
+      "variant": "swc-loose-es5",
+      "parseMs": 5.792716000000013,
+      "constructMs": 1.4219599999999843,
+      "methodsMs": 2.816931000000011,
+      "totalMs": 10.031607000000008,
+      "computeMs": 4.238890999999995,
+      "checksum": 4287586680,
+      "inputSha256": "4515a158b0c63bd46315b228cf820192f7c492032156c0d9a9601b740ea47c80",
+      "inputBytes": 1002256,
+      "retainedInstances": 20000,
+      "lastDigest": "e8e702338f89eb23239edc5f51feb693c9a2a0568033b596429e71a62caee500",
+      "warmChecksum": 3435414648,
+      "gcBeforeTiming": true,
+      "memoryBefore": {
+        "rss": 58306560,
+        "heapTotal": 31629312,
+        "heapUsed": 12861392,
+        "external": 4159839,
+        "arrayBuffers": 146579
+      },
+      "memoryAfter": {
+        "rss": 59748352,
+        "heapTotal": 31956992,
+        "heapUsed": 18051592,
+        "external": 4159843,
+        "arrayBuffers": 146579
+      },
+      "maxRssKiB": 58348
+    },
+    {
+      "block": 1,
+      "case": "super-chain",
+      "variant": "tsc-default-es5",
+      "parseMs": 4.920784000000012,
+      "constructMs": 1.1941249999999854,
+      "methodsMs": 2.3723779999999977,
+      "totalMs": 8.487286999999995,
+      "computeMs": 3.566502999999983,
+      "checksum": 4287586680,
+      "inputSha256": "4515a158b0c63bd46315b228cf820192f7c492032156c0d9a9601b740ea47c80",
+      "inputBytes": 1002256,
+      "retainedInstances": 20000,
+      "lastDigest": "e8e702338f89eb23239edc5f51feb693c9a2a0568033b596429e71a62caee500",
+      "warmChecksum": 3435414648,
+      "gcBeforeTiming": true,
+      "memoryBefore": {
+        "rss": 57245696,
+        "heapTotal": 31891456,
+        "heapUsed": 12862888,
+        "external": 4159839,
+        "arrayBuffers": 146579
+      },
+      "memoryAfter": {
+        "rss": 58556416,
+        "heapTotal": 32219136,
+        "heapUsed": 18026320,
+        "external": 4159843,
+        "arrayBuffers": 146579
+      },
+      "maxRssKiB": 57184
+    },
+    {
+      "block": 1,
+      "case": "super-chain",
+      "variant": "swc-default-es5",
+      "parseMs": 5.509588999999977,
+      "constructMs": 47.940404,
+      "methodsMs": 11.05268700000002,
+      "totalMs": 64.50268,
+      "computeMs": 58.99309100000002,
+      "checksum": 4287586680,
+      "inputSha256": "4515a158b0c63bd46315b228cf820192f7c492032156c0d9a9601b740ea47c80",
+      "inputBytes": 1002256,
+      "retainedInstances": 20000,
+      "lastDigest": "e8e702338f89eb23239edc5f51feb693c9a2a0568033b596429e71a62caee500",
+      "warmChecksum": 3435414648,
+      "gcBeforeTiming": true,
+      "memoryBefore": {
+        "rss": 60325888,
+        "heapTotal": 31629312,
+        "heapUsed": 13212672,
+        "external": 4159839,
+        "arrayBuffers": 146579
+      },
+      "memoryAfter": {
+        "rss": 68452352,
+        "heapTotal": 48996352,
+        "heapUsed": 18842896,
+        "external": 4159843,
+        "arrayBuffers": 146579
+      },
+      "maxRssKiB": 66848
+    },
+    {
+      "block": 1,
+      "case": "super-chain",
+      "variant": "swc-set-super-es5",
+      "parseMs": 4.8900589999999795,
+      "constructMs": 2.0988550000000146,
+      "methodsMs": 2.787317999999999,
+      "totalMs": 9.776231999999993,
+      "computeMs": 4.886173000000014,
+      "checksum": 4287586680,
+      "inputSha256": "4515a158b0c63bd46315b228cf820192f7c492032156c0d9a9601b740ea47c80",
+      "inputBytes": 1002256,
+      "retainedInstances": 20000,
+      "lastDigest": "e8e702338f89eb23239edc5f51feb693c9a2a0568033b596429e71a62caee500",
+      "warmChecksum": 3435414648,
+      "gcBeforeTiming": true,
+      "memoryBefore": {
+        "rss": 57634816,
+        "heapTotal": 31629312,
+        "heapUsed": 12866792,
+        "external": 4159839,
+        "arrayBuffers": 146579
+      },
+      "memoryAfter": {
+        "rss": 59600896,
+        "heapTotal": 31956992,
+        "heapUsed": 17964536,
+        "external": 4159843,
+        "arrayBuffers": 146579
+      },
+      "maxRssKiB": 58204
+    },
+    {
+      "block": 2,
+      "case": "super-chain",
+      "variant": "swc-loose-es5",
+      "parseMs": 5.279080000000022,
+      "constructMs": 1.2930709999999976,
+      "methodsMs": 2.2974979999999903,
+      "totalMs": 8.86964900000001,
+      "computeMs": 3.590568999999988,
+      "checksum": 4287586680,
+      "inputSha256": "4515a158b0c63bd46315b228cf820192f7c492032156c0d9a9601b740ea47c80",
+      "inputBytes": 1002256,
+      "retainedInstances": 20000,
+      "lastDigest": "e8e702338f89eb23239edc5f51feb693c9a2a0568033b596429e71a62caee500",
+      "warmChecksum": 3435414648,
+      "gcBeforeTiming": true,
+      "memoryBefore": {
+        "rss": 58552320,
+        "heapTotal": 31629312,
+        "heapUsed": 12861712,
+        "external": 4159839,
+        "arrayBuffers": 146579
+      },
+      "memoryAfter": {
+        "rss": 59731968,
+        "heapTotal": 31956992,
+        "heapUsed": 17960720,
+        "external": 4159843,
+        "arrayBuffers": 146579
+      },
+      "maxRssKiB": 58460
+    },
+    {
+      "block": 2,
+      "case": "super-chain",
+      "variant": "swc-set-super-es5",
+      "parseMs": 4.940051999999994,
+      "constructMs": 1.9965050000000133,
+      "methodsMs": 2.1327849999999984,
+      "totalMs": 9.069342000000006,
+      "computeMs": 4.129290000000012,
+      "checksum": 4287586680,
+      "inputSha256": "4515a158b0c63bd46315b228cf820192f7c492032156c0d9a9601b740ea47c80",
+      "inputBytes": 1002256,
+      "retainedInstances": 20000,
+      "lastDigest": "e8e702338f89eb23239edc5f51feb693c9a2a0568033b596429e71a62caee500",
+      "warmChecksum": 3435414648,
+      "gcBeforeTiming": true,
+      "memoryBefore": {
+        "rss": 57442304,
+        "heapTotal": 31629312,
+        "heapUsed": 12866616,
+        "external": 4159839,
+        "arrayBuffers": 146579
+      },
+      "memoryAfter": {
+        "rss": 58621952,
+        "heapTotal": 31956992,
+        "heapUsed": 17967352,
+        "external": 4159843,
+        "arrayBuffers": 146579
+      },
+      "maxRssKiB": 57248
+    },
+    {
+      "block": 2,
+      "case": "super-chain",
+      "variant": "tsc-default-es5",
+      "parseMs": 4.9458000000000055,
+      "constructMs": 1.2001340000000056,
+      "methodsMs": 1.9653999999999883,
+      "totalMs": 8.111334,
+      "computeMs": 3.165533999999994,
+      "checksum": 4287586680,
+      "inputSha256": "4515a158b0c63bd46315b228cf820192f7c492032156c0d9a9601b740ea47c80",
+      "inputBytes": 1002256,
+      "retainedInstances": 20000,
+      "lastDigest": "e8e702338f89eb23239edc5f51feb693c9a2a0568033b596429e71a62caee500",
+      "warmChecksum": 3435414648,
+      "gcBeforeTiming": true,
+      "memoryBefore": {
+        "rss": 58155008,
+        "heapTotal": 31891456,
+        "heapUsed": 12860320,
+        "external": 4159839,
+        "arrayBuffers": 146579
+      },
+      "memoryAfter": {
+        "rss": 59334656,
+        "heapTotal": 32219136,
+        "heapUsed": 17955296,
+        "external": 4159843,
+        "arrayBuffers": 146579
+      },
+      "maxRssKiB": 57944
+    },
+    {
+      "block": 2,
+      "case": "super-chain",
+      "variant": "swc-default-es5",
+      "parseMs": 5.291748999999982,
+      "constructMs": 55.518553999999995,
+      "methodsMs": 22.67527799999999,
+      "totalMs": 83.48558099999997,
+      "computeMs": 78.19383199999999,
+      "checksum": 4287586680,
+      "inputSha256": "4515a158b0c63bd46315b228cf820192f7c492032156c0d9a9601b740ea47c80",
+      "inputBytes": 1002256,
+      "retainedInstances": 20000,
+      "lastDigest": "e8e702338f89eb23239edc5f51feb693c9a2a0568033b596429e71a62caee500",
+      "warmChecksum": 3435414648,
+      "gcBeforeTiming": true,
+      "memoryBefore": {
+        "rss": 59920384,
+        "heapTotal": 31629312,
+        "heapUsed": 13213168,
+        "external": 4159839,
+        "arrayBuffers": 146579
+      },
+      "memoryAfter": {
+        "rss": 68571136,
+        "heapTotal": 48996352,
+        "heapUsed": 18906448,
+        "external": 4159843,
+        "arrayBuffers": 146579
+      },
+      "maxRssKiB": 67092
+    },
+    {
+      "block": 2,
+      "case": "super-chain",
+      "variant": "swc-set-es5",
+      "parseMs": 5.809059999999988,
+      "constructMs": 26.05864600000001,
+      "methodsMs": 12.776146000000011,
+      "totalMs": 44.64385200000001,
+      "computeMs": 38.83479200000002,
+      "checksum": 4287586680,
+      "inputSha256": "4515a158b0c63bd46315b228cf820192f7c492032156c0d9a9601b740ea47c80",
+      "inputBytes": 1002256,
+      "retainedInstances": 20000,
+      "lastDigest": "e8e702338f89eb23239edc5f51feb693c9a2a0568033b596429e71a62caee500",
+      "warmChecksum": 3435414648,
+      "gcBeforeTiming": true,
+      "memoryBefore": {
+        "rss": 59404288,
+        "heapTotal": 32415744,
+        "heapUsed": 12891120,
+        "external": 4159839,
+        "arrayBuffers": 146579
+      },
+      "memoryAfter": {
+        "rss": 65040384,
+        "heapTotal": 32579584,
+        "heapUsed": 15402280,
+        "external": 4159843,
+        "arrayBuffers": 146579
+      },
+      "maxRssKiB": 63516
+    }
+  ],
+  "summary": [
+    {
+      "case": "super-chain",
+      "variant": "tsc-default-es5",
+      "parseMs": {
+        "n": 3,
+        "mean": 4.964900333333342,
+        "sd": 0.05615790480718867,
+        "se": 0.03242278145755576,
+        "ci95": [
+          4.825396364180797,
+          5.104404302485888
+        ],
+        "median": 4.9458000000000055,
+        "min": 4.920784000000012,
+        "max": 5.028117000000009
+      },
+      "constructMs": {
+        "n": 3,
+        "mean": 1.4489090000000004,
+        "sd": 0.4361052360165004,
+        "se": 0.2517854754091318,
+        "ci95": [
+          0.3655635368565515,
+          2.5322544631434494
+        ],
+        "median": 1.2001340000000056,
+        "min": 1.1941249999999854,
+        "max": 1.9524680000000103
+      },
+      "methodsMs": {
+        "n": 3,
+        "mean": 2.288223666666662,
+        "sd": 0.29005182489744347,
+        "se": 0.1674614991834812,
+        "ci95": [
+          1.5676949900349642,
+          3.0087523432983603
+        ],
+        "median": 2.3723779999999977,
+        "min": 1.9653999999999883,
+        "max": 2.526893000000001
+      },
+      "computeMs": {
+        "n": 3,
+        "mean": 3.7371326666666627,
+        "sd": 0.6733284553933157,
+        "se": 0.3887463649743657,
+        "ci95": [
+          2.0644920581321315,
+          5.409773275201194
+        ],
+        "median": 3.566502999999983,
+        "min": 3.165533999999994,
+        "max": 4.4793610000000115
+      },
+      "totalMs": {
+        "n": 3,
+        "mean": 8.702033000000005,
+        "sd": 0.7224205150540908,
+        "se": 0.4170896788345874,
+        "ci95": [
+          6.907440954707544,
+          10.496625045292467
+        ],
+        "median": 8.487286999999995,
+        "min": 8.111334,
+        "max": 9.50747800000002
+      }
+    },
+    {
+      "case": "super-chain",
+      "variant": "swc-default-es5",
+      "parseMs": {
+        "n": 3,
+        "mean": 5.294070999999984,
+        "sd": 0.21436643210166287,
+        "se": 0.1237645172791147,
+        "ci95": [
+          4.761555261851869,
+          5.826586738148099
+        ],
+        "median": 5.291748999999982,
+        "min": 5.080874999999992,
+        "max": 5.509588999999977
+      },
+      "constructMs": {
+        "n": 3,
+        "mean": 43.870937,
+        "sd": 14.128946756673583,
+        "se": 8.157351213331383,
+        "ci95": [
+          8.772687532390911,
+          78.96918646760909
+        ],
+        "median": 47.940404,
+        "min": 28.153852999999998,
+        "max": 55.518553999999995
+      },
+      "methodsMs": {
+        "n": 3,
+        "mean": 14.31927166666667,
+        "sd": 7.293683230314585,
+        "se": 4.211009976405985,
+        "ci95": [
+          -3.799241904373778,
+          32.43778523770712
+        ],
+        "median": 11.05268700000002,
+        "min": 9.229849999999999,
+        "max": 22.67527799999999
+      },
+      "computeMs": {
+        "n": 3,
+        "mean": 58.19020866666667,
+        "sd": 20.416907755094652,
+        "se": 11.787707188423656,
+        "ci95": [
+          7.471798151954999,
+          108.90861918137834
+        ],
+        "median": 58.99309100000002,
+        "min": 37.383703,
+        "max": 78.19383199999999
+      },
+      "totalMs": {
+        "n": 3,
+        "mean": 63.48427966666665,
+        "sd": 20.529455088012003,
+        "se": 11.852686421380064,
+        "ci95": [
+          12.486286077881786,
+          114.48227325545152
+        ],
+        "median": 64.50268,
+        "min": 42.46457799999999,
+        "max": 83.48558099999997
+      }
+    },
+    {
+      "case": "super-chain",
+      "variant": "swc-set-es5",
+      "parseMs": {
+        "n": 3,
+        "mean": 5.538777333333324,
+        "sd": 0.24791790208521633,
+        "se": 0.14313546750582695,
+        "ci95": [
+          4.922915123309552,
+          6.154639543357097
+        ],
+        "median": 5.485329000000007,
+        "min": 5.321942999999976,
+        "max": 5.809059999999988
+      },
+      "constructMs": {
+        "n": 3,
+        "mean": 24.016465,
+        "sd": 2.186915810800916,
+        "se": 1.2626164320609576,
+        "ci95": [
+          18.58386496165006,
+          29.44906503834994
+        ],
+        "median": 24.281734999999998,
+        "min": 21.709013999999996,
+        "max": 26.05864600000001
+      },
+      "methodsMs": {
+        "n": 3,
+        "mean": 12.540923333333344,
+        "sd": 0.25934427547438377,
+        "se": 0.14973248725792393,
+        "ci95": [
+          11.896676438263349,
+          13.18517022840334
+        ],
+        "median": 12.583818000000008,
+        "min": 12.262806000000012,
+        "max": 12.776146000000011
+      },
+      "computeMs": {
+        "n": 3,
+        "mean": 36.55738833333334,
+        "sd": 2.446088359919233,
+        "se": 1.4122497730609795,
+        "ci95": [
+          30.48096799183064,
+          42.63380867483605
+        ],
+        "median": 36.865553000000006,
+        "min": 33.97182000000001,
+        "max": 38.83479200000002
+      },
+      "totalMs": {
+        "n": 3,
+        "mean": 42.09616566666667,
+        "sd": 2.594557365889665,
+        "se": 1.4979683936243244,
+        "ci95": [
+          35.65092786838526,
+          48.54140346494808
+        ],
+        "median": 42.18749599999998,
+        "min": 39.457149000000015,
+        "max": 44.64385200000001
+      }
+    },
+    {
+      "case": "super-chain",
+      "variant": "swc-set-super-es5",
+      "parseMs": {
+        "n": 3,
+        "mean": 5.086068666666662,
+        "sd": 0.29725634481427426,
+        "se": 0.17162103069684548,
+        "ci95": [
+          4.3476429704134665,
+          5.824494362919858
+        ],
+        "median": 4.940051999999994,
+        "min": 4.8900589999999795,
+        "max": 5.428095000000013
+      },
+      "constructMs": {
+        "n": 3,
+        "mean": 1.9864796666666773,
+        "sd": 0.11770863615442427,
+        "se": 0.06795911276970057,
+        "ci95": [
+          1.6940752045797471,
+          2.2788841287536075
+        ],
+        "median": 1.9965050000000133,
+        "min": 1.8640790000000038,
+        "max": 2.0988550000000146
+      },
+      "methodsMs": {
+        "n": 3,
+        "mean": 2.4094446666666585,
+        "sd": 0.3388015890788231,
+        "se": 0.19560718865653148,
+        "ci95": [
+          1.5678148623860082,
+          3.2510744709473087
+        ],
+        "median": 2.308230999999978,
+        "min": 2.1327849999999984,
+        "max": 2.787317999999999
+      },
+      "computeMs": {
+        "n": 3,
+        "mean": 4.395924333333336,
+        "sd": 0.4251123339499114,
+        "se": 0.24543872044181142,
+        "ci95": [
+          3.3398867527766694,
+          5.451961913890003
+        ],
+        "median": 4.172309999999982,
+        "min": 4.129290000000012,
+        "max": 4.886173000000014
+      },
+      "totalMs": {
+        "n": 3,
+        "mean": 9.481992999999997,
+        "sd": 0.36802094958438836,
+        "se": 0.21247699430996833,
+        "ci95": [
+          8.567778280370018,
+          10.396207719629977
+        ],
+        "median": 9.600404999999995,
+        "min": 9.069342000000006,
+        "max": 9.776231999999993
+      }
+    },
+    {
+      "case": "super-chain",
+      "variant": "swc-loose-es5",
+      "parseMs": {
+        "n": 3,
+        "mean": 5.3159530000000075,
+        "sd": 0.45943758466086626,
+        "se": 0.2652564131797826,
+        "ci95": [
+          4.174646769682008,
+          6.457259230318007
+        ],
+        "median": 5.279080000000022,
+        "min": 4.876062999999988,
+        "max": 5.792716000000013
+      },
+      "constructMs": {
+        "n": 3,
+        "mean": 1.3659143333333266,
+        "sd": 0.06606598810532234,
+        "se": 0.03814321601688647,
+        "ci95": [
+          1.2017973208072903,
+          1.5300313458593628
+        ],
+        "median": 1.382711999999998,
+        "min": 1.2930709999999976,
+        "max": 1.4219599999999843
+      },
+      "methodsMs": {
+        "n": 3,
+        "mean": 2.600418666666665,
+        "sd": 0.2702821866574601,
+        "se": 0.15604749322384528,
+        "ci95": [
+          1.9290004939374303,
+          3.2718368393958994
+        ],
+        "median": 2.686826999999994,
+        "min": 2.2974979999999903,
+        "max": 2.816931000000011
+      },
+      "computeMs": {
+        "n": 3,
+        "mean": 3.9663329999999917,
+        "sd": 0.3362572865351804,
+        "se": 0.19413823489805954,
+        "ci95": [
+          3.1310235936184743,
+          4.801642406381509
+        ],
+        "median": 4.069538999999992,
+        "min": 3.590568999999988,
+        "max": 4.238890999999995
+      },
+      "totalMs": {
+        "n": 3,
+        "mean": 9.282286,
+        "sd": 0.6500412950982492,
+        "se": 0.37530151670934714,
+        "ci95": [
+          7.667493904557386,
+          10.897078095442613
+        ],
+        "median": 8.94560199999998,
+        "min": 8.86964900000001,
+        "max": 10.031607000000008
+      }
+    }
+  ],
+  "comparisons": [
+    {
+      "case": "super-chain",
+      "variant": "swc-default-es5",
+      "baseline": "tsc-default-es5",
+      "ratioOfTotalMeans": 7.295338878474331,
+      "ratioOfConstructMeans": 30.27860065746019,
+      "pairedTotalDifferenceMs": {
+        "n": 3,
+        "mean": 54.78224666666665,
+        "sd": 21.235443892569382,
+        "se": 12.260289247736127,
+        "ci95": [
+          2.0304796643051546,
+          107.53401366902816
+        ],
+        "median": 56.015393,
+        "min": 32.95709999999997,
+        "max": 75.37424699999997
+      },
+      "pairedConstructDifferenceMs": {
+        "n": 3,
+        "mean": 42.422028,
+        "sd": 14.548755078392691,
+        "se": 8.399727660883956,
+        "ci95": [
+          6.280916848641127,
+          78.56313915135887
+        ],
+        "median": 46.746279000000015,
+        "min": 26.201384999999988,
+        "max": 54.31841999999999
+      }
+    },
+    {
+      "case": "super-chain",
+      "variant": "swc-set-es5",
+      "baseline": "tsc-default-es5",
+      "ratioOfTotalMeans": 4.8375093115214165,
+      "ratioOfConstructMeans": 16.575550983533123,
+      "pairedTotalDifferenceMs": {
+        "n": 3,
+        "mean": 33.394132666666664,
+        "sd": 3.3020797533860957,
+        "se": 1.9064566345030756,
+        "ci95": [
+          25.19131182359539,
+          41.596953509737936
+        ],
+        "median": 33.70020899999999,
+        "min": 29.949670999999995,
+        "max": 36.53251800000001
+      },
+      "pairedConstructDifferenceMs": {
+        "n": 3,
+        "mean": 22.567556,
+        "sd": 2.5904355596069277,
+        "se": 1.4955886676574386,
+        "ci95": [
+          16.132557336146657,
+          29.002554663853342
+        ],
+        "median": 23.087610000000012,
+        "min": 19.756545999999986,
+        "max": 24.858512000000005
+      }
+    },
+    {
+      "case": "super-chain",
+      "variant": "swc-set-super-es5",
+      "baseline": "tsc-default-es5",
+      "ratioOfTotalMeans": 1.0896296302254878,
+      "ratioOfConstructMeans": 1.3710175495263517,
+      "pairedTotalDifferenceMs": {
+        "n": 3,
+        "mean": 0.7799599999999932,
+        "sd": 0.6175682810904537,
+        "se": 0.35655321333054796,
+        "ci95": [
+          -0.7541646567269614,
+          2.3140846567269477
+        ],
+        "median": 0.9580080000000066,
+        "min": 0.09292699999997467,
+        "max": 1.2889449999999982
+      },
+      "pairedConstructDifferenceMs": {
+        "n": 3,
+        "mean": 0.5375706666666767,
+        "sd": 0.5447977114859699,
+        "se": 0.3145391053803168,
+        "ci95": [
+          -0.8157818737897012,
+          1.8909232071230546
+        ],
+        "median": 0.7963710000000077,
+        "min": -0.08838900000000649,
+        "max": 0.9047300000000291
+      }
+    },
+    {
+      "case": "super-chain",
+      "variant": "swc-loose-es5",
+      "baseline": "tsc-default-es5",
+      "ratioOfTotalMeans": 1.066680165428009,
+      "ratioOfConstructMeans": 0.9427191999865596,
+      "pairedTotalDifferenceMs": {
+        "n": 3,
+        "mean": 0.5802529999999942,
+        "sd": 1.0643284053745163,
+        "se": 0.6144902913491421,
+        "ci95": [
+          -2.0636853296318876,
+          3.224191329631876
+        ],
+        "median": 0.7583150000000103,
+        "min": -0.5618760000000407,
+        "max": 1.5443200000000132
+      },
+      "pairedConstructDifferenceMs": {
+        "n": 3,
+        "mean": -0.08299466666667381,
+        "sd": 0.42690960907707104,
+        "se": 0.24647637772028488,
+        "ci95": [
+          -1.143496926145369,
+          0.9775075928120213
+        ],
+        "median": 0.09293699999999205,
+        "min": -0.5697560000000124,
+        "max": 0.2278349999999989
+      }
+    }
+  ]
+}

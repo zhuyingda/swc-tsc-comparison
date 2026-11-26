@@ -1,0 +1,1898 @@
+{
+  "schemaVersion": 1,
+  "completed": true,
+  "createdAt": "2026-11-17T14:29:07.488Z",
+  "finishedAt": "2026-11-17T14:29:47.133Z",
+  "options": {
+    "count": 600000,
+    "samples": 7,
+    "depth": 8,
+    "fields": 6,
+    "rounds": 4,
+    "seed": 20241117,
+    "warmup": 2,
+    "warmupCount": 10000,
+    "cases": [
+      "super-chain"
+    ],
+    "targets": [
+      "es5"
+    ],
+    "variants": [
+      "tsc-default",
+      "swc-default",
+      "swc-set",
+      "swc-set-super"
+    ],
+    "out": "results/node24-es5-600k.json"
+  },
+  "environment": {
+    "node": "v24.22.1",
+    "v8": "13.6.233.17-node.58",
+    "platform": "linux",
+    "arch": "x64",
+    "osRelease": "6.18.57",
+    "cpu": "AMD EPYC 9V74 80-Core Processor",
+    "logicalCpus": 9,
+    "availableParallelism": 9,
+    "totalMemoryBytes": 10451427328,
+    "warning": "Shared cloud machine; physical host memory/CPU count may exceed container allocation."
+  },
+  "versions": {
+    "typescript": "4.9.5",
+    "swc": "1.4.17"
+  },
+  "variants": [
+    {
+      "id": "tsc-default-es5",
+      "name": "tsc-default",
+      "target": "es5",
+      "compiler": "tsc",
+      "fields": "default"
+    },
+    {
+      "id": "swc-default-es5",
+      "name": "swc-default",
+      "target": "es5",
+      "compiler": "swc",
+      "fields": "default"
+    },
+    {
+      "id": "swc-set-es5",
+      "name": "swc-set",
+      "target": "es5",
+      "compiler": "swc",
+      "fields": "set"
+    },
+    {
+      "id": "swc-set-super-es5",
+      "name": "swc-set-super",
+      "target": "es5",
+      "compiler": "swc",
+      "fields": "set",
+      "assumptions": {
+        "constantSuper": true,
+        "superIsCallableConstructor": true
+      }
+    }
+  ],
+  "artifacts": [
+    {
+      "case": "super-chain",
+      "variant": "tsc-default-es5",
+      "file": "dist/tsc-default-es5/super-chain.cjs",
+      "bytes": 6845,
+      "sha256": "2f795b0a64a2a096f0880b3114c64c40965bc3096fc6af2007f2cd6dc6b51e84",
+      "sourceSha256": "11ab78ba237d4680c52195680c034c4f3aa653458b53803ab792a91cce73b1c1",
+      "hasDefineProperty": true,
+      "hasReflectConstruct": false,
+      "hasReflectGet": false,
+      "verifiedFullProgramEmit": true,
+      "explicitConfig": {
+        "target": 1,
+        "module": 1,
+        "strict": true,
+        "removeComments": true,
+        "sourceMap": false,
+        "skipLibCheck": true,
+        "lib": [
+          "lib.es2022.d.ts"
+        ]
+      }
+    },
+    {
+      "case": "super-chain",
+      "variant": "swc-default-es5",
+      "file": "dist/swc-default-es5/super-chain.cjs",
+      "bytes": 13728,
+      "sha256": "4d73cbce4b700f1f35ad962ca04398431e248e6f8f842b6224d60f98766e71c9",
+      "sourceSha256": "11ab78ba237d4680c52195680c034c4f3aa653458b53803ab792a91cce73b1c1",
+      "hasDefineProperty": true,
+      "hasReflectConstruct": true,
+      "hasReflectGet": true,
+      "verifiedFullProgramEmit": false,
+      "explicitConfig": {
+        "filename": "case.ts",
+        "swcrc": false,
+        "configFile": false,
+        "sourceMaps": false,
+        "minify": false,
+        "jsc": {
+          "target": "es5",
+          "parser": {
+            "syntax": "typescript"
+          },
+          "externalHelpers": false,
+          "loose": false
+        },
+        "module": {
+          "type": "commonjs"
+        }
+      }
+    },
+    {
+      "case": "super-chain",
+      "variant": "swc-set-es5",
+      "file": "dist/swc-set-es5/super-chain.cjs",
+      "bytes": 11386,
+      "sha256": "b24a7591aa99c9ac8388e740b6e9ccd61705f24c3b574435280f19349cb5ebfd",
+      "sourceSha256": "11ab78ba237d4680c52195680c034c4f3aa653458b53803ab792a91cce73b1c1",
+      "hasDefineProperty": true,
+      "hasReflectConstruct": true,
+      "hasReflectGet": true,
+      "verifiedFullProgramEmit": false,
+      "explicitConfig": {
+        "filename": "case.ts",
+        "swcrc": false,
+        "configFile": false,
+        "sourceMaps": false,
+        "minify": false,
+        "jsc": {
+          "target": "es5",
+          "parser": {
+            "syntax": "typescript"
+          },
+          "externalHelpers": false,
+          "loose": false,
+          "transform": {
+            "useDefineForClassFields": false
+          }
+        },
+        "module": {
+          "type": "commonjs"
+        }
+      }
+    },
+    {
+      "case": "super-chain",
+      "variant": "swc-set-super-es5",
+      "file": "dist/swc-set-super-es5/super-chain.cjs",
+      "bytes": 8212,
+      "sha256": "85eece47540e7fb2838ff1892d5e448bf6ebf445c3bca29a8396cc01aa87fd74",
+      "sourceSha256": "11ab78ba237d4680c52195680c034c4f3aa653458b53803ab792a91cce73b1c1",
+      "hasDefineProperty": true,
+      "hasReflectConstruct": false,
+      "hasReflectGet": false,
+      "verifiedFullProgramEmit": false,
+      "explicitConfig": {
+        "filename": "case.ts",
+        "swcrc": false,
+        "configFile": false,
+        "sourceMaps": false,
+        "minify": false,
+        "jsc": {
+          "target": "es5",
+          "parser": {
+            "syntax": "typescript"
+          },
+          "externalHelpers": false,
+          "loose": false,
+          "transform": {
+            "useDefineForClassFields": false
+          },
+          "assumptions": {
+            "constantSuper": true,
+            "superIsCallableConstructor": true
+          }
+        },
+        "module": {
+          "type": "commonjs"
+        }
+      }
+    }
+  ],
+  "packageLockSha256": "81fc0dc8c552db41ce68c3dce312d8ef60503646dc38891a194b99a9d401d333",
+  "scriptSha256": {
+    "bench.mjs": "136ca2b52572533571a9741cb99b42a343649f5a62d20ddd03aee30b778d4a46",
+    "cases/generate.mjs": "6a4858068c331dc69abff1a83c8ea26ce2bf7de5540528a2c06a699e2d2f6f4d",
+    "semantic-probes.mjs": "131b4820e77f6eeae5ea579f6db5f5ef7d84095c45efb912b6fbfbcd3ec0752d"
+  },
+  "validation": [
+    {
+      "case": "super-chain",
+      "variant": "tsc-default-es5",
+      "digest": "2ccd961a437ddcb47c945378891612bf2f78af97f57651d638117355f1035cd1",
+      "checked": 129
+    },
+    {
+      "case": "super-chain",
+      "variant": "swc-default-es5",
+      "digest": "2ccd961a437ddcb47c945378891612bf2f78af97f57651d638117355f1035cd1",
+      "checked": 129
+    },
+    {
+      "case": "super-chain",
+      "variant": "swc-set-es5",
+      "digest": "2ccd961a437ddcb47c945378891612bf2f78af97f57651d638117355f1035cd1",
+      "checked": 129
+    },
+    {
+      "case": "super-chain",
+      "variant": "swc-set-super-es5",
+      "digest": "2ccd961a437ddcb47c945378891612bf2f78af97f57651d638117355f1035cd1",
+      "checked": 129
+    }
+  ],
+  "audit": [
+    {
+      "case": "super-chain",
+      "variant": "tsc-default-es5",
+      "instances": 20,
+      "actualDefinePropertyCalls": {
+        "construction": 0,
+        "methods": 0
+      },
+      "constructionCallsPerInstance": 0,
+      "checksum": 1316555154
+    },
+    {
+      "case": "super-chain",
+      "variant": "swc-default-es5",
+      "instances": 20,
+      "actualDefinePropertyCalls": {
+        "construction": 0,
+        "methods": 0
+      },
+      "constructionCallsPerInstance": 0,
+      "checksum": 1316555154
+    },
+    {
+      "case": "super-chain",
+      "variant": "swc-set-es5",
+      "instances": 20,
+      "actualDefinePropertyCalls": {
+        "construction": 0,
+        "methods": 0
+      },
+      "constructionCallsPerInstance": 0,
+      "checksum": 1316555154
+    },
+    {
+      "case": "super-chain",
+      "variant": "swc-set-super-es5",
+      "instances": 20,
+      "actualDefinePropertyCalls": {
+        "construction": 0,
+        "methods": 0
+      },
+      "constructionCallsPerInstance": 0,
+      "checksum": 1316555154
+    }
+  ],
+  "probes": [
+    {
+      "variant": "tsc-default-es5",
+      "effectiveFields": "set",
+      "probes": [
+        {
+          "id": "inherited-setter",
+          "observed": {
+            "setterCalls": 7,
+            "hasOwnValue": false,
+            "value": null
+          },
+          "expected": {
+            "setterCalls": 7,
+            "hasOwnValue": false,
+            "value": null
+          },
+          "pass": true
+        },
+        {
+          "id": "uninitialized-redeclaration",
+          "observed": {
+            "value": 123,
+            "valueType": "number",
+            "hasOwnValue": true
+          },
+          "expected": {
+            "value": 123,
+            "valueType": "number",
+            "hasOwnValue": true
+          },
+          "pass": true
+        },
+        {
+          "id": "declare-is-type-only",
+          "observed": {
+            "value": 123,
+            "hasOwnValue": true,
+            "hasOwnTypeOnly": false
+          },
+          "expected": {
+            "value": 123,
+            "hasOwnValue": true,
+            "hasOwnTypeOnly": false
+          },
+          "pass": true
+        }
+      ]
+    },
+    {
+      "variant": "swc-default-es5",
+      "effectiveFields": "define",
+      "probes": [
+        {
+          "id": "inherited-setter",
+          "observed": {
+            "setterCalls": 0,
+            "hasOwnValue": true,
+            "value": 7
+          },
+          "expected": {
+            "setterCalls": 0,
+            "hasOwnValue": true,
+            "value": 7
+          },
+          "pass": true
+        },
+        {
+          "id": "uninitialized-redeclaration",
+          "observed": {
+            "value": null,
+            "valueType": "undefined",
+            "hasOwnValue": true
+          },
+          "expected": {
+            "value": null,
+            "valueType": "undefined",
+            "hasOwnValue": true
+          },
+          "pass": true
+        },
+        {
+          "id": "declare-is-type-only",
+          "observed": {
+            "value": 123,
+            "hasOwnValue": true,
+            "hasOwnTypeOnly": false
+          },
+          "expected": {
+            "value": 123,
+            "hasOwnValue": true,
+            "hasOwnTypeOnly": false
+          },
+          "pass": true
+        }
+      ]
+    },
+    {
+      "variant": "swc-set-es5",
+      "effectiveFields": "set",
+      "probes": [
+        {
+          "id": "inherited-setter",
+          "observed": {
+            "setterCalls": 7,
+            "hasOwnValue": false,
+            "value": null
+          },
+          "expected": {
+            "setterCalls": 7,
+            "hasOwnValue": false,
+            "value": null
+          },
+          "pass": true
+        },
+        {
+          "id": "uninitialized-redeclaration",
+          "observed": {
+            "value": 123,
+            "valueType": "number",
+            "hasOwnValue": true
+          },
+          "expected": {
+            "value": 123,
+            "valueType": "number",
+            "hasOwnValue": true
+          },
+          "pass": true
+        },
+        {
+          "id": "declare-is-type-only",
+          "observed": {
+            "value": 123,
+            "hasOwnValue": true,
+            "hasOwnTypeOnly": false
+          },
+          "expected": {
+            "value": 123,
+            "hasOwnValue": true,
+            "hasOwnTypeOnly": false
+          },
+          "pass": true
+        }
+      ]
+    },
+    {
+      "variant": "swc-set-super-es5",
+      "effectiveFields": "set",
+      "probes": [
+        {
+          "id": "inherited-setter",
+          "observed": {
+            "setterCalls": 7,
+            "hasOwnValue": false,
+            "value": null
+          },
+          "expected": {
+            "setterCalls": 7,
+            "hasOwnValue": false,
+            "value": null
+          },
+          "pass": true
+        },
+        {
+          "id": "uninitialized-redeclaration",
+          "observed": {
+            "value": 123,
+            "valueType": "number",
+            "hasOwnValue": true
+          },
+          "expected": {
+            "value": 123,
+            "valueType": "number",
+            "hasOwnValue": true
+          },
+          "pass": true
+        },
+        {
+          "id": "declare-is-type-only",
+          "observed": {
+            "value": 123,
+            "hasOwnValue": true,
+            "hasOwnTypeOnly": false
+          },
+          "expected": {
+            "value": 123,
+            "hasOwnValue": true,
+            "hasOwnTypeOnly": false
+          },
+          "pass": true
+        }
+      ]
+    }
+  ],
+  "expectedChecksums": {
+    "super-chain": 95859872
+  },
+  "executionOrder": [
+    {
+      "block": 0,
+      "case": "super-chain",
+      "variant": "swc-set-super-es5"
+    },
+    {
+      "block": 0,
+      "case": "super-chain",
+      "variant": "tsc-default-es5"
+    },
+    {
+      "block": 0,
+      "case": "super-chain",
+      "variant": "swc-default-es5"
+    },
+    {
+      "block": 0,
+      "case": "super-chain",
+      "variant": "swc-set-es5"
+    },
+    {
+      "block": 1,
+      "case": "super-chain",
+      "variant": "tsc-default-es5"
+    },
+    {
+      "block": 1,
+      "case": "super-chain",
+      "variant": "swc-default-es5"
+    },
+    {
+      "block": 1,
+      "case": "super-chain",
+      "variant": "swc-set-es5"
+    },
+    {
+      "block": 1,
+      "case": "super-chain",
+      "variant": "swc-set-super-es5"
+    },
+    {
+      "block": 2,
+      "case": "super-chain",
+      "variant": "swc-set-es5"
+    },
+    {
+      "block": 2,
+      "case": "super-chain",
+      "variant": "swc-set-super-es5"
+    },
+    {
+      "block": 2,
+      "case": "super-chain",
+      "variant": "swc-default-es5"
+    },
+    {
+      "block": 2,
+      "case": "super-chain",
+      "variant": "tsc-default-es5"
+    },
+    {
+      "block": 3,
+      "case": "super-chain",
+      "variant": "swc-set-es5"
+    },
+    {
+      "block": 3,
+      "case": "super-chain",
+      "variant": "swc-set-super-es5"
+    },
+    {
+      "block": 3,
+      "case": "super-chain",
+      "variant": "tsc-default-es5"
+    },
+    {
+      "block": 3,
+      "case": "super-chain",
+      "variant": "swc-default-es5"
+    },
+    {
+      "block": 4,
+      "case": "super-chain",
+      "variant": "swc-default-es5"
+    },
+    {
+      "block": 4,
+      "case": "super-chain",
+      "variant": "swc-set-super-es5"
+    },
+    {
+      "block": 4,
+      "case": "super-chain",
+      "variant": "tsc-default-es5"
+    },
+    {
+      "block": 4,
+      "case": "super-chain",
+      "variant": "swc-set-es5"
+    },
+    {
+      "block": 5,
+      "case": "super-chain",
+      "variant": "swc-set-es5"
+    },
+    {
+      "block": 5,
+      "case": "super-chain",
+      "variant": "swc-default-es5"
+    },
+    {
+      "block": 5,
+      "case": "super-chain",
+      "variant": "tsc-default-es5"
+    },
+    {
+      "block": 5,
+      "case": "super-chain",
+      "variant": "swc-set-super-es5"
+    },
+    {
+      "block": 6,
+      "case": "super-chain",
+      "variant": "swc-set-es5"
+    },
+    {
+      "block": 6,
+      "case": "super-chain",
+      "variant": "swc-set-super-es5"
+    },
+    {
+      "block": 6,
+      "case": "super-chain",
+      "variant": "swc-default-es5"
+    },
+    {
+      "block": 6,
+      "case": "super-chain",
+      "variant": "tsc-default-es5"
+    }
+  ],
+  "raw": [
+    {
+      "block": 0,
+      "case": "super-chain",
+      "variant": "swc-set-super-es5",
+      "parseMs": 332.90424199999995,
+      "constructMs": 321.6411969999999,
+      "methodsMs": 40.26227000000017,
+      "totalMs": 694.807709,
+      "computeMs": 361.9034670000001,
+      "checksum": 95859872,
+      "inputSha256": "91e4c65d3c6252157fc892e9b2ef6ea952cb3dc69ce2f0ae2dc41f124cff4a41",
+      "inputBytes": 30888734,
+      "retainedInstances": 600000,
+      "lastDigest": "aac663332632c79fc20a577d5651e769747d0ce097dbf556c696888cefb2ccc2",
+      "warmChecksum": 3435414648,
+      "gcBeforeTiming": true,
+      "memoryBefore": {
+        "rss": 173498368,
+        "heapTotal": 171274240,
+        "heapUsed": 103064488,
+        "external": 4159803,
+        "arrayBuffers": 146579
+      },
+      "memoryAfter": {
+        "rss": 372072448,
+        "heapTotal": 310636544,
+        "heapUsed": 237928944,
+        "external": 4159843,
+        "arrayBuffers": 146579
+      },
+      "maxRssKiB": 363352
+    },
+    {
+      "block": 0,
+      "case": "super-chain",
+      "variant": "tsc-default-es5",
+      "parseMs": 192.99099,
+      "constructMs": 138.44770400000004,
+      "methodsMs": 40.00048499999991,
+      "totalMs": 371.43917899999997,
+      "computeMs": 178.44818899999996,
+      "checksum": 95859872,
+      "inputSha256": "91e4c65d3c6252157fc892e9b2ef6ea952cb3dc69ce2f0ae2dc41f124cff4a41",
+      "inputBytes": 30888734,
+      "retainedInstances": 600000,
+      "lastDigest": "aac663332632c79fc20a577d5651e769747d0ce097dbf556c696888cefb2ccc2",
+      "warmChecksum": 3435414648,
+      "gcBeforeTiming": true,
+      "memoryBefore": {
+        "rss": 174800896,
+        "heapTotal": 171274240,
+        "heapUsed": 103052896,
+        "external": 4159803,
+        "arrayBuffers": 146579
+      },
+      "memoryAfter": {
+        "rss": 372195328,
+        "heapTotal": 310636544,
+        "heapUsed": 237826384,
+        "external": 4159843,
+        "arrayBuffers": 146579
+      },
+      "maxRssKiB": 363472
+    },
+    {
+      "block": 0,
+      "case": "super-chain",
+      "variant": "swc-default-es5",
+      "parseMs": 190.28191799999996,
+      "constructMs": 879.7666270000001,
+      "methodsMs": 315.18543999999997,
+      "totalMs": 1385.233985,
+      "computeMs": 1194.9520670000002,
+      "checksum": 95859872,
+      "inputSha256": "91e4c65d3c6252157fc892e9b2ef6ea952cb3dc69ce2f0ae2dc41f124cff4a41",
+      "inputBytes": 30888734,
+      "retainedInstances": 600000,
+      "lastDigest": "aac663332632c79fc20a577d5651e769747d0ce097dbf556c696888cefb2ccc2",
+      "warmChecksum": 3435414648,
+      "gcBeforeTiming": true,
+      "memoryBefore": {
+        "rss": 175542272,
+        "heapTotal": 171798528,
+        "heapUsed": 103413440,
+        "external": 4159803,
+        "arrayBuffers": 146579
+      },
+      "memoryAfter": {
+        "rss": 432312320,
+        "heapTotal": 368570368,
+        "heapUsed": 265278256,
+        "external": 4159843,
+        "arrayBuffers": 146579
+      },
+      "maxRssKiB": 422180
+    },
+    {
+      "block": 0,
+      "case": "super-chain",
+      "variant": "swc-set-es5",
+      "parseMs": 292.47678699999994,
+      "constructMs": 552.207289,
+      "methodsMs": 318.481845,
+      "totalMs": 1163.1659209999998,
+      "computeMs": 870.689134,
+      "checksum": 95859872,
+      "inputSha256": "91e4c65d3c6252157fc892e9b2ef6ea952cb3dc69ce2f0ae2dc41f124cff4a41",
+      "inputBytes": 30888734,
+      "retainedInstances": 600000,
+      "lastDigest": "aac663332632c79fc20a577d5651e769747d0ce097dbf556c696888cefb2ccc2",
+      "warmChecksum": 3435414648,
+      "gcBeforeTiming": true,
+      "memoryBefore": {
+        "rss": 171450368,
+        "heapTotal": 171274240,
+        "heapUsed": 103087736,
+        "external": 4159803,
+        "arrayBuffers": 146579
+      },
+      "memoryAfter": {
+        "rss": 404365312,
+        "heapTotal": 342618112,
+        "heapUsed": 259915824,
+        "external": 4159843,
+        "arrayBuffers": 146579
+      },
+      "maxRssKiB": 394888
+    },
+    {
+      "block": 1,
+      "case": "super-chain",
+      "variant": "tsc-default-es5",
+      "parseMs": 188.773909,
+      "constructMs": 152.28979100000004,
+      "methodsMs": 53.81711599999994,
+      "totalMs": 394.880816,
+      "computeMs": 206.10690699999998,
+      "checksum": 95859872,
+      "inputSha256": "91e4c65d3c6252157fc892e9b2ef6ea952cb3dc69ce2f0ae2dc41f124cff4a41",
+      "inputBytes": 30888734,
+      "retainedInstances": 600000,
+      "lastDigest": "aac663332632c79fc20a577d5651e769747d0ce097dbf556c696888cefb2ccc2",
+      "warmChecksum": 3435414648,
+      "gcBeforeTiming": true,
+      "memoryBefore": {
+        "rss": 174497792,
+        "heapTotal": 171274240,
+        "heapUsed": 103060912,
+        "external": 4159803,
+        "arrayBuffers": 146579
+      },
+      "memoryAfter": {
+        "rss": 373727232,
+        "heapTotal": 310112256,
+        "heapUsed": 237876984,
+        "external": 4159843,
+        "arrayBuffers": 146579
+      },
+      "maxRssKiB": 364968
+    },
+    {
+      "block": 1,
+      "case": "super-chain",
+      "variant": "swc-default-es5",
+      "parseMs": 227.62893099999997,
+      "constructMs": 1011.955577,
+      "methodsMs": 469.56117500000005,
+      "totalMs": 1709.145683,
+      "computeMs": 1481.516752,
+      "checksum": 95859872,
+      "inputSha256": "91e4c65d3c6252157fc892e9b2ef6ea952cb3dc69ce2f0ae2dc41f124cff4a41",
+      "inputBytes": 30888734,
+      "retainedInstances": 600000,
+      "lastDigest": "aac663332632c79fc20a577d5651e769747d0ce097dbf556c696888cefb2ccc2",
+      "warmChecksum": 3435414648,
+      "gcBeforeTiming": true,
+      "memoryBefore": {
+        "rss": 175005696,
+        "heapTotal": 171798528,
+        "heapUsed": 103413440,
+        "external": 4159803,
+        "arrayBuffers": 146579
+      },
+      "memoryAfter": {
+        "rss": 429547520,
+        "heapTotal": 368570368,
+        "heapUsed": 265270032,
+        "external": 4159843,
+        "arrayBuffers": 146579
+      },
+      "maxRssKiB": 419480
+    },
+    {
+      "block": 1,
+      "case": "super-chain",
+      "variant": "swc-set-es5",
+      "parseMs": 214.94199400000002,
+      "constructMs": 529.9502429999999,
+      "methodsMs": 297.98922400000015,
+      "totalMs": 1042.881461,
+      "computeMs": 827.939467,
+      "checksum": 95859872,
+      "inputSha256": "91e4c65d3c6252157fc892e9b2ef6ea952cb3dc69ce2f0ae2dc41f124cff4a41",
+      "inputBytes": 30888734,
+      "retainedInstances": 600000,
+      "lastDigest": "aac663332632c79fc20a577d5651e769747d0ce097dbf556c696888cefb2ccc2",
+      "warmChecksum": 3435414648,
+      "gcBeforeTiming": true,
+      "memoryBefore": {
+        "rss": 172687360,
+        "heapTotal": 171536384,
+        "heapUsed": 103087736,
+        "external": 4159803,
+        "arrayBuffers": 146579
+      },
+      "memoryAfter": {
+        "rss": 404553728,
+        "heapTotal": 342618112,
+        "heapUsed": 259852760,
+        "external": 4159843,
+        "arrayBuffers": 146579
+      },
+      "maxRssKiB": 395072
+    },
+    {
+      "block": 1,
+      "case": "super-chain",
+      "variant": "swc-set-super-es5",
+      "parseMs": 233.15971100000002,
+      "constructMs": 190.00765300000012,
+      "methodsMs": 45.85270700000001,
+      "totalMs": 469.02007100000014,
+      "computeMs": 235.86036000000013,
+      "checksum": 95859872,
+      "inputSha256": "91e4c65d3c6252157fc892e9b2ef6ea952cb3dc69ce2f0ae2dc41f124cff4a41",
+      "inputBytes": 30888734,
+      "retainedInstances": 600000,
+      "lastDigest": "aac663332632c79fc20a577d5651e769747d0ce097dbf556c696888cefb2ccc2",
+      "warmChecksum": 3435414648,
+      "gcBeforeTiming": true,
+      "memoryBefore": {
+        "rss": 174579712,
+        "heapTotal": 171536384,
+        "heapUsed": 103072008,
+        "external": 4159803,
+        "arrayBuffers": 146579
+      },
+      "memoryAfter": {
+        "rss": 373284864,
+        "heapTotal": 310636544,
+        "heapUsed": 237931008,
+        "external": 4159843,
+        "arrayBuffers": 146579
+      },
+      "maxRssKiB": 364664
+    },
+    {
+      "block": 2,
+      "case": "super-chain",
+      "variant": "swc-set-es5",
+      "parseMs": 187.985121,
+      "constructMs": 478.6910690000001,
+      "methodsMs": 381.386796,
+      "totalMs": 1048.0629860000001,
+      "computeMs": 860.0778650000001,
+      "checksum": 95859872,
+      "inputSha256": "91e4c65d3c6252157fc892e9b2ef6ea952cb3dc69ce2f0ae2dc41f124cff4a41",
+      "inputBytes": 30888734,
+      "retainedInstances": 600000,
+      "lastDigest": "aac663332632c79fc20a577d5651e769747d0ce097dbf556c696888cefb2ccc2",
+      "warmChecksum": 3435414648,
+      "gcBeforeTiming": true,
+      "memoryBefore": {
+        "rss": 172097536,
+        "heapTotal": 171536384,
+        "heapUsed": 103088024,
+        "external": 4159803,
+        "arrayBuffers": 146579
+      },
+      "memoryAfter": {
+        "rss": 408027136,
+        "heapTotal": 342618112,
+        "heapUsed": 259890536,
+        "external": 4159843,
+        "arrayBuffers": 146579
+      },
+      "maxRssKiB": 398592
+    },
+    {
+      "block": 2,
+      "case": "super-chain",
+      "variant": "swc-set-super-es5",
+      "parseMs": 267.394548,
+      "constructMs": 117.43029100000001,
+      "methodsMs": 40.61444800000004,
+      "totalMs": 425.43928700000004,
+      "computeMs": 158.04473900000005,
+      "checksum": 95859872,
+      "inputSha256": "91e4c65d3c6252157fc892e9b2ef6ea952cb3dc69ce2f0ae2dc41f124cff4a41",
+      "inputBytes": 30888734,
+      "retainedInstances": 600000,
+      "lastDigest": "aac663332632c79fc20a577d5651e769747d0ce097dbf556c696888cefb2ccc2",
+      "warmChecksum": 3435414648,
+      "gcBeforeTiming": true,
+      "memoryBefore": {
+        "rss": 175312896,
+        "heapTotal": 171274240,
+        "heapUsed": 103063584,
+        "external": 4159803,
+        "arrayBuffers": 146579
+      },
+      "memoryAfter": {
+        "rss": 373886976,
+        "heapTotal": 310898688,
+        "heapUsed": 237928040,
+        "external": 4159843,
+        "arrayBuffers": 146579
+      },
+      "maxRssKiB": 365252
+    },
+    {
+      "block": 2,
+      "case": "super-chain",
+      "variant": "swc-default-es5",
+      "parseMs": 315.512935,
+      "constructMs": 822.745125,
+      "methodsMs": 288.89280899999994,
+      "totalMs": 1427.150869,
+      "computeMs": 1111.6379339999999,
+      "checksum": 95859872,
+      "inputSha256": "91e4c65d3c6252157fc892e9b2ef6ea952cb3dc69ce2f0ae2dc41f124cff4a41",
+      "inputBytes": 30888734,
+      "retainedInstances": 600000,
+      "lastDigest": "aac663332632c79fc20a577d5651e769747d0ce097dbf556c696888cefb2ccc2",
+      "warmChecksum": 3435414648,
+      "gcBeforeTiming": true,
+      "memoryBefore": {
+        "rss": 175022080,
+        "heapTotal": 171536384,
+        "heapUsed": 103413440,
+        "external": 4159803,
+        "arrayBuffers": 146579
+      },
+      "memoryAfter": {
+        "rss": 429694976,
+        "heapTotal": 368308224,
+        "heapUsed": 265271696,
+        "external": 4159843,
+        "arrayBuffers": 146579
+      },
+      "maxRssKiB": 419624
+    },
+    {
+      "block": 2,
+      "case": "super-chain",
+      "variant": "tsc-default-es5",
+      "parseMs": 224.840777,
+      "constructMs": 95.78054700000007,
+      "methodsMs": 42.739803999999936,
+      "totalMs": 363.361128,
+      "computeMs": 138.520351,
+      "checksum": 95859872,
+      "inputSha256": "91e4c65d3c6252157fc892e9b2ef6ea952cb3dc69ce2f0ae2dc41f124cff4a41",
+      "inputBytes": 30888734,
+      "retainedInstances": 600000,
+      "lastDigest": "aac663332632c79fc20a577d5651e769747d0ce097dbf556c696888cefb2ccc2",
+      "warmChecksum": 3435414648,
+      "gcBeforeTiming": true,
+      "memoryBefore": {
+        "rss": 175239168,
+        "heapTotal": 171012096,
+        "heapUsed": 103060504,
+        "external": 4159803,
+        "arrayBuffers": 146579
+      },
+      "memoryAfter": {
+        "rss": 375123968,
+        "heapTotal": 310112256,
+        "heapUsed": 237863392,
+        "external": 4159843,
+        "arrayBuffers": 146579
+      },
+      "maxRssKiB": 366332
+    },
+    {
+      "block": 3,
+      "case": "super-chain",
+      "variant": "swc-set-es5",
+      "parseMs": 192.97458999999998,
+      "constructMs": 428.0074139999999,
+      "methodsMs": 300.71845700000017,
+      "totalMs": 921.7004610000001,
+      "computeMs": 728.7258710000001,
+      "checksum": 95859872,
+      "inputSha256": "91e4c65d3c6252157fc892e9b2ef6ea952cb3dc69ce2f0ae2dc41f124cff4a41",
+      "inputBytes": 30888734,
+      "retainedInstances": 600000,
+      "lastDigest": "aac663332632c79fc20a577d5651e769747d0ce097dbf556c696888cefb2ccc2",
+      "warmChecksum": 3435414648,
+      "gcBeforeTiming": true,
+      "memoryBefore": {
+        "rss": 172118016,
+        "heapTotal": 171536384,
+        "heapUsed": 103087808,
+        "external": 4159803,
+        "arrayBuffers": 146579
+      },
+      "memoryAfter": {
+        "rss": 407916544,
+        "heapTotal": 342618112,
+        "heapUsed": 259859888,
+        "external": 4159843,
+        "arrayBuffers": 146579
+      },
+      "maxRssKiB": 398484
+    },
+    {
+      "block": 3,
+      "case": "super-chain",
+      "variant": "swc-set-super-es5",
+      "parseMs": 250.17281100000002,
+      "constructMs": 146.56775700000003,
+      "methodsMs": 40.58303599999999,
+      "totalMs": 437.32360400000005,
+      "computeMs": 187.15079300000002,
+      "checksum": 95859872,
+      "inputSha256": "91e4c65d3c6252157fc892e9b2ef6ea952cb3dc69ce2f0ae2dc41f124cff4a41",
+      "inputBytes": 30888734,
+      "retainedInstances": 600000,
+      "lastDigest": "aac663332632c79fc20a577d5651e769747d0ce097dbf556c696888cefb2ccc2",
+      "warmChecksum": 3435414648,
+      "gcBeforeTiming": true,
+      "memoryBefore": {
+        "rss": 175046656,
+        "heapTotal": 171274240,
+        "heapUsed": 103064664,
+        "external": 4159803,
+        "arrayBuffers": 146579
+      },
+      "memoryAfter": {
+        "rss": 383188992,
+        "heapTotal": 310898688,
+        "heapUsed": 237962512,
+        "external": 4159843,
+        "arrayBuffers": 146579
+      },
+      "maxRssKiB": 374208
+    },
+    {
+      "block": 3,
+      "case": "super-chain",
+      "variant": "tsc-default-es5",
+      "parseMs": 193.12423,
+      "constructMs": 91.83351199999993,
+      "methodsMs": 81.151249,
+      "totalMs": 366.10899099999995,
+      "computeMs": 172.98476099999993,
+      "checksum": 95859872,
+      "inputSha256": "91e4c65d3c6252157fc892e9b2ef6ea952cb3dc69ce2f0ae2dc41f124cff4a41",
+      "inputBytes": 30888734,
+      "retainedInstances": 600000,
+      "lastDigest": "aac663332632c79fc20a577d5651e769747d0ce097dbf556c696888cefb2ccc2",
+      "warmChecksum": 3435414648,
+      "gcBeforeTiming": true,
+      "memoryBefore": {
+        "rss": 174059520,
+        "heapTotal": 171012096,
+        "heapUsed": 103058656,
+        "external": 4159803,
+        "arrayBuffers": 146579
+      },
+      "memoryAfter": {
+        "rss": 414838784,
+        "heapTotal": 343142400,
+        "heapUsed": 237741656,
+        "external": 4159843,
+        "arrayBuffers": 146579
+      },
+      "maxRssKiB": 405116
+    },
+    {
+      "block": 3,
+      "case": "super-chain",
+      "variant": "swc-default-es5",
+      "parseMs": 187.67544299999997,
+      "constructMs": 948.7695410000001,
+      "methodsMs": 284.0307799999998,
+      "totalMs": 1420.4757639999998,
+      "computeMs": 1232.800321,
+      "checksum": 95859872,
+      "inputSha256": "91e4c65d3c6252157fc892e9b2ef6ea952cb3dc69ce2f0ae2dc41f124cff4a41",
+      "inputBytes": 30888734,
+      "retainedInstances": 600000,
+      "lastDigest": "aac663332632c79fc20a577d5651e769747d0ce097dbf556c696888cefb2ccc2",
+      "warmChecksum": 3435414648,
+      "gcBeforeTiming": true,
+      "memoryBefore": {
+        "rss": 174579712,
+        "heapTotal": 171536384,
+        "heapUsed": 103413440,
+        "external": 4159803,
+        "arrayBuffers": 146579
+      },
+      "memoryAfter": {
+        "rss": 437248000,
+        "heapTotal": 368046080,
+        "heapUsed": 265271792,
+        "external": 4159843,
+        "arrayBuffers": 146579
+      },
+      "maxRssKiB": 427000
+    },
+    {
+      "block": 4,
+      "case": "super-chain",
+      "variant": "swc-default-es5",
+      "parseMs": 202.301829,
+      "constructMs": 1011.545232,
+      "methodsMs": 411.63282300000014,
+      "totalMs": 1625.4798840000003,
+      "computeMs": 1423.1780550000003,
+      "checksum": 95859872,
+      "inputSha256": "91e4c65d3c6252157fc892e9b2ef6ea952cb3dc69ce2f0ae2dc41f124cff4a41",
+      "inputBytes": 30888734,
+      "retainedInstances": 600000,
+      "lastDigest": "aac663332632c79fc20a577d5651e769747d0ce097dbf556c696888cefb2ccc2",
+      "warmChecksum": 3435414648,
+      "gcBeforeTiming": true,
+      "memoryBefore": {
+        "rss": 175161344,
+        "heapTotal": 171536384,
+        "heapUsed": 103413440,
+        "external": 4159803,
+        "arrayBuffers": 146579
+      },
+      "memoryAfter": {
+        "rss": 432324608,
+        "heapTotal": 368308224,
+        "heapUsed": 265266336,
+        "external": 4159843,
+        "arrayBuffers": 146579
+      },
+      "maxRssKiB": 422192
+    },
+    {
+      "block": 4,
+      "case": "super-chain",
+      "variant": "swc-set-super-es5",
+      "parseMs": 223.610098,
+      "constructMs": 191.895715,
+      "methodsMs": 50.26223500000003,
+      "totalMs": 465.768048,
+      "computeMs": 242.15795000000003,
+      "checksum": 95859872,
+      "inputSha256": "91e4c65d3c6252157fc892e9b2ef6ea952cb3dc69ce2f0ae2dc41f124cff4a41",
+      "inputBytes": 30888734,
+      "retainedInstances": 600000,
+      "lastDigest": "aac663332632c79fc20a577d5651e769747d0ce097dbf556c696888cefb2ccc2",
+      "warmChecksum": 3435414648,
+      "gcBeforeTiming": true,
+      "memoryBefore": {
+        "rss": 174145536,
+        "heapTotal": 171012096,
+        "heapUsed": 103064664,
+        "external": 4159803,
+        "arrayBuffers": 146579
+      },
+      "memoryAfter": {
+        "rss": 373112832,
+        "heapTotal": 310636544,
+        "heapUsed": 238007648,
+        "external": 4159843,
+        "arrayBuffers": 146579
+      },
+      "maxRssKiB": 364496
+    },
+    {
+      "block": 4,
+      "case": "super-chain",
+      "variant": "tsc-default-es5",
+      "parseMs": 207.95722400000005,
+      "constructMs": 99.85961299999997,
+      "methodsMs": 46.61059399999999,
+      "totalMs": 354.427431,
+      "computeMs": 146.47020699999996,
+      "checksum": 95859872,
+      "inputSha256": "91e4c65d3c6252157fc892e9b2ef6ea952cb3dc69ce2f0ae2dc41f124cff4a41",
+      "inputBytes": 30888734,
+      "retainedInstances": 600000,
+      "lastDigest": "aac663332632c79fc20a577d5651e769747d0ce097dbf556c696888cefb2ccc2",
+      "warmChecksum": 3435414648,
+      "gcBeforeTiming": true,
+      "memoryBefore": {
+        "rss": 174669824,
+        "heapTotal": 171274240,
+        "heapUsed": 103053160,
+        "external": 4159803,
+        "arrayBuffers": 146579
+      },
+      "memoryAfter": {
+        "rss": 373768192,
+        "heapTotal": 310374400,
+        "heapUsed": 237848016,
+        "external": 4159843,
+        "arrayBuffers": 146579
+      },
+      "maxRssKiB": 365008
+    },
+    {
+      "block": 4,
+      "case": "super-chain",
+      "variant": "swc-set-es5",
+      "parseMs": 187.81815,
+      "constructMs": 474.28043,
+      "methodsMs": 340.57458199999996,
+      "totalMs": 1002.673162,
+      "computeMs": 814.855012,
+      "checksum": 95859872,
+      "inputSha256": "91e4c65d3c6252157fc892e9b2ef6ea952cb3dc69ce2f0ae2dc41f124cff4a41",
+      "inputBytes": 30888734,
+      "retainedInstances": 600000,
+      "lastDigest": "aac663332632c79fc20a577d5651e769747d0ce097dbf556c696888cefb2ccc2",
+      "warmChecksum": 3435414648,
+      "gcBeforeTiming": true,
+      "memoryBefore": {
+        "rss": 171974656,
+        "heapTotal": 171274240,
+        "heapUsed": 103087736,
+        "external": 4159803,
+        "arrayBuffers": 146579
+      },
+      "memoryAfter": {
+        "rss": 406593536,
+        "heapTotal": 342618112,
+        "heapUsed": 259816328,
+        "external": 4159843,
+        "arrayBuffers": 146579
+      },
+      "maxRssKiB": 397192
+    },
+    {
+      "block": 5,
+      "case": "super-chain",
+      "variant": "swc-set-es5",
+      "parseMs": 237.18487800000003,
+      "constructMs": 471.56369299999994,
+      "methodsMs": 318.059481,
+      "totalMs": 1026.8080519999999,
+      "computeMs": 789.623174,
+      "checksum": 95859872,
+      "inputSha256": "91e4c65d3c6252157fc892e9b2ef6ea952cb3dc69ce2f0ae2dc41f124cff4a41",
+      "inputBytes": 30888734,
+      "retainedInstances": 600000,
+      "lastDigest": "aac663332632c79fc20a577d5651e769747d0ce097dbf556c696888cefb2ccc2",
+      "warmChecksum": 3435414648,
+      "gcBeforeTiming": true,
+      "memoryBefore": {
+        "rss": 172220416,
+        "heapTotal": 171274240,
+        "heapUsed": 103087736,
+        "external": 4159803,
+        "arrayBuffers": 146579
+      },
+      "memoryAfter": {
+        "rss": 408674304,
+        "heapTotal": 342618112,
+        "heapUsed": 259908632,
+        "external": 4159843,
+        "arrayBuffers": 146579
+      },
+      "maxRssKiB": 399096
+    },
+    {
+      "block": 5,
+      "case": "super-chain",
+      "variant": "swc-default-es5",
+      "parseMs": 203.01047500000004,
+      "constructMs": 825.7469359999999,
+      "methodsMs": 283.97898499999997,
+      "totalMs": 1312.7363959999998,
+      "computeMs": 1109.7259209999997,
+      "checksum": 95859872,
+      "inputSha256": "91e4c65d3c6252157fc892e9b2ef6ea952cb3dc69ce2f0ae2dc41f124cff4a41",
+      "inputBytes": 30888734,
+      "retainedInstances": 600000,
+      "lastDigest": "aac663332632c79fc20a577d5651e769747d0ce097dbf556c696888cefb2ccc2",
+      "warmChecksum": 3435414648,
+      "gcBeforeTiming": true,
+      "memoryBefore": {
+        "rss": 174866432,
+        "heapTotal": 171798528,
+        "heapUsed": 103413440,
+        "external": 4159803,
+        "arrayBuffers": 146579
+      },
+      "memoryAfter": {
+        "rss": 431767552,
+        "heapTotal": 368046080,
+        "heapUsed": 265214800,
+        "external": 4159843,
+        "arrayBuffers": 146579
+      },
+      "maxRssKiB": 421648
+    },
+    {
+      "block": 5,
+      "case": "super-chain",
+      "variant": "tsc-default-es5",
+      "parseMs": 221.95901100000003,
+      "constructMs": 177.521394,
+      "methodsMs": 42.53790500000014,
+      "totalMs": 442.01831000000016,
+      "computeMs": 220.05929900000012,
+      "checksum": 95859872,
+      "inputSha256": "91e4c65d3c6252157fc892e9b2ef6ea952cb3dc69ce2f0ae2dc41f124cff4a41",
+      "inputBytes": 30888734,
+      "retainedInstances": 600000,
+      "lastDigest": "aac663332632c79fc20a577d5651e769747d0ce097dbf556c696888cefb2ccc2",
+      "warmChecksum": 3435414648,
+      "gcBeforeTiming": true,
+      "memoryBefore": {
+        "rss": 173985792,
+        "heapTotal": 171274240,
+        "heapUsed": 103061152,
+        "external": 4159803,
+        "arrayBuffers": 146579
+      },
+      "memoryAfter": {
+        "rss": 384749568,
+        "heapTotal": 310112256,
+        "heapUsed": 237884472,
+        "external": 4159843,
+        "arrayBuffers": 146579
+      },
+      "maxRssKiB": 375732
+    },
+    {
+      "block": 5,
+      "case": "super-chain",
+      "variant": "swc-set-super-es5",
+      "parseMs": 175.67814500000003,
+      "constructMs": 96.96577300000001,
+      "methodsMs": 42.23477099999991,
+      "totalMs": 314.87868899999995,
+      "computeMs": 139.20054399999992,
+      "checksum": 95859872,
+      "inputSha256": "91e4c65d3c6252157fc892e9b2ef6ea952cb3dc69ce2f0ae2dc41f124cff4a41",
+      "inputBytes": 30888734,
+      "retainedInstances": 600000,
+      "lastDigest": "aac663332632c79fc20a577d5651e769747d0ce097dbf556c696888cefb2ccc2",
+      "warmChecksum": 3435414648,
+      "gcBeforeTiming": true,
+      "memoryBefore": {
+        "rss": 175190016,
+        "heapTotal": 171274240,
+        "heapUsed": 103073400,
+        "external": 4159803,
+        "arrayBuffers": 146579
+      },
+      "memoryAfter": {
+        "rss": 373239808,
+        "heapTotal": 310374400,
+        "heapUsed": 237933456,
+        "external": 4159843,
+        "arrayBuffers": 146579
+      },
+      "maxRssKiB": 364492
+    },
+    {
+      "block": 6,
+      "case": "super-chain",
+      "variant": "swc-set-es5",
+      "parseMs": 201.57242399999996,
+      "constructMs": 497.51825399999996,
+      "methodsMs": 288.05531399999995,
+      "totalMs": 987.1459919999999,
+      "computeMs": 785.5735679999999,
+      "checksum": 95859872,
+      "inputSha256": "91e4c65d3c6252157fc892e9b2ef6ea952cb3dc69ce2f0ae2dc41f124cff4a41",
+      "inputBytes": 30888734,
+      "retainedInstances": 600000,
+      "lastDigest": "aac663332632c79fc20a577d5651e769747d0ce097dbf556c696888cefb2ccc2",
+      "warmChecksum": 3435414648,
+      "gcBeforeTiming": true,
+      "memoryBefore": {
+        "rss": 172462080,
+        "heapTotal": 171274240,
+        "heapUsed": 103087736,
+        "external": 4159803,
+        "arrayBuffers": 146579
+      },
+      "memoryAfter": {
+        "rss": 404852736,
+        "heapTotal": 342618112,
+        "heapUsed": 259864168,
+        "external": 4159843,
+        "arrayBuffers": 146579
+      },
+      "maxRssKiB": 395492
+    },
+    {
+      "block": 6,
+      "case": "super-chain",
+      "variant": "swc-set-super-es5",
+      "parseMs": 193.91799699999996,
+      "constructMs": 218.40636100000006,
+      "methodsMs": 45.85238599999991,
+      "totalMs": 458.1767439999999,
+      "computeMs": 264.25874699999997,
+      "checksum": 95859872,
+      "inputSha256": "91e4c65d3c6252157fc892e9b2ef6ea952cb3dc69ce2f0ae2dc41f124cff4a41",
+      "inputBytes": 30888734,
+      "retainedInstances": 600000,
+      "lastDigest": "aac663332632c79fc20a577d5651e769747d0ce097dbf556c696888cefb2ccc2",
+      "warmChecksum": 3435414648,
+      "gcBeforeTiming": true,
+      "memoryBefore": {
+        "rss": 174870528,
+        "heapTotal": 171536384,
+        "heapUsed": 103065776,
+        "external": 4159803,
+        "arrayBuffers": 146579
+      },
+      "memoryAfter": {
+        "rss": 383143936,
+        "heapTotal": 310374400,
+        "heapUsed": 237908232,
+        "external": 4159843,
+        "arrayBuffers": 146579
+      },
+      "maxRssKiB": 374164
+    },
+    {
+      "block": 6,
+      "case": "super-chain",
+      "variant": "swc-default-es5",
+      "parseMs": 213.483222,
+      "constructMs": 805.0689469999999,
+      "methodsMs": 337.93060200000014,
+      "totalMs": 1356.482771,
+      "computeMs": 1142.9995490000001,
+      "checksum": 95859872,
+      "inputSha256": "91e4c65d3c6252157fc892e9b2ef6ea952cb3dc69ce2f0ae2dc41f124cff4a41",
+      "inputBytes": 30888734,
+      "retainedInstances": 600000,
+      "lastDigest": "aac663332632c79fc20a577d5651e769747d0ce097dbf556c696888cefb2ccc2",
+      "warmChecksum": 3435414648,
+      "gcBeforeTiming": true,
+      "memoryBefore": {
+        "rss": 174256128,
+        "heapTotal": 171798528,
+        "heapUsed": 103413440,
+        "external": 4159803,
+        "arrayBuffers": 146579
+      },
+      "memoryAfter": {
+        "rss": 434696192,
+        "heapTotal": 368570368,
+        "heapUsed": 265243168,
+        "external": 4159843,
+        "arrayBuffers": 146579
+      },
+      "maxRssKiB": 424508
+    },
+    {
+      "block": 6,
+      "case": "super-chain",
+      "variant": "tsc-default-es5",
+      "parseMs": 191.05693800000006,
+      "constructMs": 88.25481500000001,
+      "methodsMs": 48.750050999999985,
+      "totalMs": 328.06180400000005,
+      "computeMs": 137.004866,
+      "checksum": 95859872,
+      "inputSha256": "91e4c65d3c6252157fc892e9b2ef6ea952cb3dc69ce2f0ae2dc41f124cff4a41",
+      "inputBytes": 30888734,
+      "retainedInstances": 600000,
+      "lastDigest": "aac663332632c79fc20a577d5651e769747d0ce097dbf556c696888cefb2ccc2",
+      "warmChecksum": 3435414648,
+      "gcBeforeTiming": true,
+      "memoryBefore": {
+        "rss": 174047232,
+        "heapTotal": 171274240,
+        "heapUsed": 103060592,
+        "external": 4159803,
+        "arrayBuffers": 146579
+      },
+      "memoryAfter": {
+        "rss": 374325248,
+        "heapTotal": 310636544,
+        "heapUsed": 237828752,
+        "external": 4159843,
+        "arrayBuffers": 146579
+      },
+      "maxRssKiB": 365680
+    }
+  ],
+  "summary": [
+    {
+      "case": "super-chain",
+      "variant": "tsc-default-es5",
+      "parseMs": {
+        "n": 7,
+        "mean": 202.95758271428576,
+        "sd": 15.295721747241718,
+        "se": 5.781239409491992,
+        "ci95": [
+          188.81139948973157,
+          217.10376593883996
+        ],
+        "median": 193.12423,
+        "min": 188.773909,
+        "max": 224.840777
+      },
+      "constructMs": {
+        "n": 7,
+        "mean": 120.56962514285715,
+        "sd": 35.31456912012911,
+        "se": 13.347652507037527,
+        "ci95": [
+          87.90909604035716,
+          153.23015424535714
+        ],
+        "median": 99.85961299999997,
+        "min": 88.25481500000001,
+        "max": 177.521394
+      },
+      "methodsMs": {
+        "n": 7,
+        "mean": 50.80102914285713,
+        "sd": 14.153404823113624,
+        "se": 5.349484195254395,
+        "ci95": [
+          37.71131286875195,
+          63.89074541696231
+        ],
+        "median": 46.61059399999999,
+        "min": 40.00048499999991,
+        "max": 81.151249
+      },
+      "computeMs": {
+        "n": 7,
+        "mean": 171.37065428571427,
+        "sd": 32.939516087197056,
+        "se": 12.449966839076398,
+        "ci95": [
+          140.90668288262123,
+          201.8346256888073
+        ],
+        "median": 172.98476099999993,
+        "min": 137.004866,
+        "max": 220.05929900000012
+      },
+      "totalMs": {
+        "n": 7,
+        "mean": 374.328237,
+        "sd": 35.90997894978375,
+        "se": 13.572696269527457,
+        "ci95": [
+          341.1170456480698,
+          407.5394283519302
+        ],
+        "median": 366.10899099999995,
+        "min": 328.06180400000005,
+        "max": 442.01831000000016
+      }
+    },
+    {
+      "case": "super-chain",
+      "variant": "swc-default-es5",
+      "parseMs": {
+        "n": 7,
+        "mean": 219.98496471428572,
+        "sd": 44.25927163332635,
+        "se": 16.72843227866243,
+        "ci95": [
+          179.05196552297568,
+          260.91796390559574
+        ],
+        "median": 203.01047500000004,
+        "min": 187.67544299999997,
+        "max": 315.512935
+      },
+      "constructMs": {
+        "n": 7,
+        "mean": 900.7997121428571,
+        "sd": 89.67860092891644,
+        "se": 33.895325140302695,
+        "ci95": [
+          817.8608393635521,
+          983.738584922162
+        ],
+        "median": 879.7666270000001,
+        "min": 805.0689469999999,
+        "max": 1011.955577
+      },
+      "methodsMs": {
+        "n": 7,
+        "mean": 341.601802,
+        "sd": 72.34442674666872,
+        "se": 27.34362313045928,
+        "ci95": [
+          274.6943665128015,
+          408.50923748719856
+        ],
+        "median": 315.18543999999997,
+        "min": 283.97898499999997,
+        "max": 469.56117500000005
+      },
+      "computeMs": {
+        "n": 7,
+        "mean": 1242.4015141428572,
+        "sd": 150.98706634760134,
+        "se": 57.067746963280364,
+        "ci95": [
+          1102.7617677885373,
+          1382.041260497177
+        ],
+        "median": 1194.9520670000002,
+        "min": 1109.7259209999997,
+        "max": 1481.516752
+      },
+      "totalMs": {
+        "n": 7,
+        "mean": 1462.386478857143,
+        "sd": 147.2248109737663,
+        "se": 55.64574809358267,
+        "ci95": [
+          1326.2262383891948,
+          1598.546719325091
+        ],
+        "median": 1420.4757639999998,
+        "min": 1312.7363959999998,
+        "max": 1709.145683
+      }
+    },
+    {
+      "case": "super-chain",
+      "variant": "swc-set-es5",
+      "parseMs": {
+        "n": 7,
+        "mean": 216.42199200000002,
+        "sd": 37.89183159861954,
+        "se": 14.321766161526618,
+        "ci95": [
+          181.37789265210975,
+          251.46609134789028
+        ],
+        "median": 201.57242399999996,
+        "min": 187.81815,
+        "max": 292.47678699999994
+      },
+      "constructMs": {
+        "n": 7,
+        "mean": 490.3169131428571,
+        "sd": 40.986918161427994,
+        "se": 15.491598923156456,
+        "ci95": [
+          452.41033614684676,
+          528.2234901388675
+        ],
+        "median": 478.6910690000001,
+        "min": 428.0074139999999,
+        "max": 552.207289
+      },
+      "methodsMs": {
+        "n": 7,
+        "mean": 320.7522427142858,
+        "sd": 31.807956543206195,
+        "se": 12.02227753235333,
+        "ci95": [
+          291.33478934435936,
+          350.1696960842122
+        ],
+        "median": 318.059481,
+        "min": 288.05531399999995,
+        "max": 381.386796
+      },
+      "computeMs": {
+        "n": 7,
+        "mean": 811.0691558571428,
+        "sd": 48.55530724417588,
+        "se": 18.35218111434605,
+        "ci95": [
+          766.1629863967511,
+          855.9753253175346
+        ],
+        "median": 814.855012,
+        "min": 728.7258710000001,
+        "max": 870.689134
+      },
+      "totalMs": {
+        "n": 7,
+        "mean": 1027.4911478571428,
+        "sd": 73.60197732780394,
+        "se": 27.818932573140504,
+        "ci95": [
+          959.4206720617553,
+          1095.5616236525302
+        ],
+        "median": 1026.8080519999999,
+        "min": 921.7004610000001,
+        "max": 1163.1659209999998
+      }
+    },
+    {
+      "case": "super-chain",
+      "variant": "swc-set-super-es5",
+      "parseMs": {
+        "n": 7,
+        "mean": 239.54822171428575,
+        "sd": 51.73649142905266,
+        "se": 19.55455571832829,
+        "ci95": [
+          191.69994758606845,
+          287.39649584250304
+        ],
+        "median": 233.15971100000002,
+        "min": 175.67814500000003,
+        "max": 332.90424199999995
+      },
+      "constructMs": {
+        "n": 7,
+        "mean": 183.2735352857143,
+        "sd": 74.86798646479937,
+        "se": 28.29743904942985,
+        "ci95": [
+          114.03219632271423,
+          252.51487424871436
+        ],
+        "median": 190.00765300000012,
+        "min": 96.96577300000001,
+        "max": 321.6411969999999
+      },
+      "methodsMs": {
+        "n": 7,
+        "mean": 43.66597900000001,
+        "sd": 3.7754187055725574,
+        "se": 1.4269741414409105,
+        "ci95": [
+          40.174299062237694,
+          47.15765893776232
+        ],
+        "median": 42.23477099999991,
+        "min": 40.26227000000017,
+        "max": 50.26223500000003
+      },
+      "computeMs": {
+        "n": 7,
+        "mean": 226.93951428571427,
+        "sd": 75.21849866279982,
+        "se": 28.429920207630396,
+        "ci95": [
+          157.37400560667908,
+          296.50502296474946
+        ],
+        "median": 235.86036000000013,
+        "min": 139.20054399999992,
+        "max": 361.9034670000001
+      },
+      "totalMs": {
+        "n": 7,
+        "mean": 466.48773600000004,
+        "sd": 113.81771846757255,
+        "se": 43.019053979708644,
+        "ci95": [
+          361.22390299824224,
+          571.7515690017578
+        ],
+        "median": 458.1767439999999,
+        "min": 314.87868899999995,
+        "max": 694.807709
+      }
+    }
+  ],
+  "comparisons": [
+    {
+      "case": "super-chain",
+      "variant": "swc-default-es5",
+      "baseline": "tsc-default-es5",
+      "ratioOfTotalMeans": 3.906695606447512,
+      "ratioOfConstructMeans": 7.471199409266992,
+      "pairedTotalDifferenceMs": {
+        "n": 7,
+        "mean": 1088.0582418571428,
+        "sd": 154.21240740378423,
+        "se": 58.28681129585555,
+        "ci95": [
+          945.4355525403132,
+          1230.6809311739723
+        ],
+        "median": 1054.3667729999997,
+        "min": 870.7180859999996,
+        "max": 1314.2648669999999
+      },
+      "pairedConstructDifferenceMs": {
+        "n": 7,
+        "mean": 780.2300869999999,
+        "sd": 95.97956821568162,
+        "se": 36.27686692029328,
+        "ci95": [
+          691.4637914155844,
+          868.9963825844154
+        ],
+        "median": 741.318923,
+        "min": 648.2255419999999,
+        "max": 911.6856190000001
+      }
+    },
+    {
+      "case": "super-chain",
+      "variant": "swc-set-es5",
+      "baseline": "tsc-default-es5",
+      "ratioOfTotalMeans": 2.744893508680572,
+      "ratioOfConstructMeans": 4.066670295788879,
+      "pairedTotalDifferenceMs": {
+        "n": 7,
+        "mean": 653.162910857143,
+        "sd": 75.80194143061493,
+        "se": 28.65044084589868,
+        "ci95": [
+          583.0578076149391,
+          723.2680140993468
+        ],
+        "median": 648.245731,
+        "min": 555.5914700000002,
+        "max": 791.7267419999998
+      },
+      "pairedConstructDifferenceMs": {
+        "n": 7,
+        "mean": 369.7472879999999,
+        "sd": 42.06098122807252,
+        "se": 15.897556604119428,
+        "ci95": [
+          330.84736834343676,
+          408.64720765656307
+        ],
+        "median": 377.66045199999985,
+        "min": 294.04229899999996,
+        "max": 413.7595849999999
+      }
+    },
+    {
+      "case": "super-chain",
+      "variant": "swc-set-super-es5",
+      "baseline": "tsc-default-es5",
+      "ratioOfTotalMeans": 1.2461996982610746,
+      "ratioOfConstructMeans": 1.5200639055530138,
+      "pairedTotalDifferenceMs": {
+        "n": 7,
+        "mean": 92.159499,
+        "sd": 132.30429276075162,
+        "se": 50.006322290176,
+        "ci95": [
+          -30.201563636757115,
+          214.52056163675712
+        ],
+        "median": 74.13925500000016,
+        "min": -127.1396210000002,
+        "max": 323.3685300000001
+      },
+      "pairedConstructDifferenceMs": {
+        "n": 7,
+        "mean": 62.70391014285716,
+        "sd": 84.48259842929515,
+        "se": 31.93142079377871,
+        "ci95": [
+          -15.429461816707793,
+          140.8372821024221
+        ],
+        "median": 54.7342450000001,
+        "min": -80.55562099999997,
+        "max": 183.19349299999988
+      }
+    }
+  ]
+}

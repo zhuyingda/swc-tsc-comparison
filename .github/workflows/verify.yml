@@ -1,0 +1,23 @@
+name: Verify reproduction
+
+on: [push, pull_request, workflow_dispatch]
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        node: [20, 22, 24]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: ${{ matrix.node }}
+          cache: npm
+      - run: npm ci
+      - run: node repro.cjs 2000
+      - run: node bench.mjs --verify-only --cases unique-fields,redeclared-fields,super-chain --targets es2018,es5,es2022 --variants tsc-default,swc-default,swc-set,tsc-define,swc-set-super
+      # Shared CI hosts are useful for correctness, not hard performance thresholds.

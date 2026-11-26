@@ -1,0 +1,22 @@
+{
+  "name": "swc-tsc-runtime-cases",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Reproducible runtime benchmarks for TypeScript class compilation with SWC and tsc",
+  "type": "module",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "bench": "node bench.mjs",
+    "quick": "node bench.mjs --count 20000 --samples 3",
+    "verify": "node bench.mjs --verify-only",
+    "audit": "node bench.mjs --audit-only",
+    "repro": "node repro.cjs"
+  },
+  "devDependencies": {
+    "@swc/core": "1.4.17",
+    "typescript": "4.9.5"
+  },
+  "license": "MIT"
+}

@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="850" viewBox="0 0 1200 850" role="img" aria-label="Mean total runtime with 95 percent confidence intervals for three synthetic TypeScript cases">
+<rect width="1200" height="850" fill="#fff"/>
+<style>text{font-family:Arial,Helvetica,sans-serif;fill:#203047}.title{font-size:27px;font-weight:700}.sub{font-size:15px;fill:#526276}.group{font-size:18px;font-weight:700}.label{font-size:15px}.value{font-size:14px;font-weight:700}.tick{font-size:13px;fill:#66768a}</style>
+<text x="36" y="46" class="title">Compiled JavaScript runtime</text>
+<text x="36" y="77" class="sub">600,000 instances · 7 independent processes per variant · mean and 95% CI · Node 24.22.1</text>
+<text x="36" y="102" class="sub">Total = JSON.parse + retained instance construction + method calls. All panels use the same scale.</text>
+<line x1="260" y1="130" x2="260" y2="785" stroke="#e7edf3"/>
+<text x="260" y="811" text-anchor="middle" class="tick">0</text>
+<line x1="362.8571428571429" y1="130" x2="362.8571428571429" y2="785" stroke="#e7edf3"/>
+<text x="362.8571428571429" y="811" text-anchor="middle" class="tick">1</text>
+<line x1="465.7142857142857" y1="130" x2="465.7142857142857" y2="785" stroke="#e7edf3"/>
+<text x="465.7142857142857" y="811" text-anchor="middle" class="tick">2</text>
+<line x1="568.5714285714286" y1="130" x2="568.5714285714286" y2="785" stroke="#e7edf3"/>
+<text x="568.5714285714286" y="811" text-anchor="middle" class="tick">3</text>
+<line x1="671.4285714285714" y1="130" x2="671.4285714285714" y2="785" stroke="#e7edf3"/>
+<text x="671.4285714285714" y="811" text-anchor="middle" class="tick">4</text>
+<line x1="774.2857142857142" y1="130" x2="774.2857142857142" y2="785" stroke="#e7edf3"/>
+<text x="774.2857142857142" y="811" text-anchor="middle" class="tick">5</text>
+<line x1="877.1428571428571" y1="130" x2="877.1428571428571" y2="785" stroke="#e7edf3"/>
+<text x="877.1428571428571" y="811" text-anchor="middle" class="tick">6</text>
+<line x1="980" y1="130" x2="980" y2="785" stroke="#e7edf3"/>
+<text x="980" y="811" text-anchor="middle" class="tick">7</text>
+<text x="36" y="148" class="group">Unique fields</text>
+<text x="260" y="148" class="sub">ES2018 · new field names at each layer</text>
+<text x="240" y="188" text-anchor="end" class="label">tsc-default</text>
+<rect x="260" y="172" width="105.11070966367345" height="22" rx="3" fill="#304f75"/>
+<line x1="346.4098759314765" y1="183" x2="383.8115433958704" y2="183" stroke="#17283e" stroke-width="2"/>
+<path d="M346.4098759314765,177V189 M383.8115433958704,177V189" stroke="#17283e" stroke-width="2"/>
+<text x="395.8115433958704" y="188" class="value">1.022 s</text>
+<text x="240" y="228" text-anchor="end" class="label">swc-default</text>
+<rect x="260" y="212" width="298.53936099918366" height="22" rx="3" fill="#d87732"/>
+<line x1="536.0500808428595" y1="223" x2="581.0286411555078" y2="223" stroke="#17283e" stroke-width="2"/>
+<path d="M536.0500808428595,217V229 M581.0286411555078,217V229" stroke="#17283e" stroke-width="2"/>
+<text x="593.0286411555078" y="228" class="value">2.902 s</text>
+<text x="240" y="268" text-anchor="end" class="label">swc-set</text>
+<rect x="260" y="252" width="103.00092512326529" height="22" rx="3" fill="#2a8b81"/>
+<line x1="344.0865744301026" y1="263" x2="381.915275816428" y2="263" stroke="#17283e" stroke-width="2"/>
+<path d="M344.0865744301026,257V269 M381.915275816428,257V269" stroke="#17283e" stroke-width="2"/>
+<text x="393.915275816428" y="268" class="value">1.001 s</text>
+<text x="240" y="308" text-anchor="end" class="label">tsc-define</text>
+<rect x="260" y="292" width="646.2972255232654" height="22" rx="3" fill="#8b65ad"/>
+<line x1="888.1618963075988" y1="303" x2="924.432554738932" y2="303" stroke="#17283e" stroke-width="2"/>
+<path d="M888.1618963075988,297V309 M924.432554738932,297V309" stroke="#17283e" stroke-width="2"/>
+<text x="936.432554738932" y="308" class="value">6.283 s</text>
+<text x="36" y="368" class="group">Redeclared fields</text>
+<text x="260" y="368" class="sub">ES2018 · inherited field names initialized again</text>
+<text x="240" y="408" text-anchor="end" class="label">tsc-default</text>
+<rect x="260" y="392" width="52.72765323428571" height="22" rx="3" fill="#304f75"/>
+<line x1="309.3764712496696" y1="403" x2="316.0788352189019" y2="403" stroke="#17283e" stroke-width="2"/>
+<path d="M309.3764712496696,397V409 M316.0788352189019,397V409" stroke="#17283e" stroke-width="2"/>
+<text x="328.0788352189019" y="408" class="value">0.513 s</text>
+<text x="240" y="448" text-anchor="end" class="label">swc-default</text>
+<rect x="260" y="432" width="447.78945215020406" height="22" rx="3" fill="#d87732"/>
+<line x1="683.9197777460524" y1="443" x2="731.6591265543556" y2="443" stroke="#17283e" stroke-width="2"/>
+<path d="M683.9197777460524,437V449 M731.6591265543556,437V449" stroke="#17283e" stroke-width="2"/>
+<text x="743.6591265543556" y="448" class="value">4.354 s</text>
+<text x="240" y="488" text-anchor="end" class="label">swc-set</text>
+<rect x="260" y="472" width="60.869988499591834" height="22" rx="3" fill="#2a8b81"/>
+<line x1="309.2859995464344" y1="483" x2="332.4539774527492" y2="483" stroke="#17283e" stroke-width="2"/>
+<path d="M309.2859995464344,477V489 M332.4539774527492,477V489" stroke="#17283e" stroke-width="2"/>
+<text x="344.4539774527492" y="488" class="value">0.592 s</text>
+<text x="240" y="528" text-anchor="end" class="label">tsc-define</text>
+<rect x="260" y="512" width="497.40760297469393" height="22" rx="3" fill="#8b65ad"/>
+<line x1="725.940617849618" y1="523" x2="788.8745880997699" y2="523" stroke="#17283e" stroke-width="2"/>
+<path d="M725.940617849618,517V529 M788.8745880997699,517V529" stroke="#17283e" stroke-width="2"/>
+<text x="800.8745880997699" y="528" class="value">4.836 s</text>
+<text x="36" y="588" class="group">Super call chain</text>
+<text x="260" y="588" class="sub">ES5 · fields declared in the base class only</text>
+<text x="240" y="628" text-anchor="end" class="label">tsc-default</text>
+<rect x="260" y="612" width="38.50233294857143" height="22" rx="3" fill="#304f75"/>
+<line x1="295.08632469523" y1="623" x2="301.9183412019128" y2="623" stroke="#17283e" stroke-width="2"/>
+<path d="M295.08632469523,617V629 M301.9183412019128,617V629" stroke="#17283e" stroke-width="2"/>
+<text x="313.9183412019128" y="628" class="value">0.374 s</text>
+<text x="240" y="668" text-anchor="end" class="label">swc-default</text>
+<rect x="260" y="652" width="150.41689496816326" height="22" rx="3" fill="#d87732"/>
+<line x1="396.4118416628886" y1="663" x2="424.4219482734379" y2="663" stroke="#17283e" stroke-width="2"/>
+<path d="M396.4118416628886,657V669 M424.4219482734379,657V669" stroke="#17283e" stroke-width="2"/>
+<text x="436.4219482734379" y="668" class="value">1.462 s</text>
+<text x="240" y="708" text-anchor="end" class="label">swc-set</text>
+<rect x="260" y="692" width="105.68480377959183" height="22" rx="3" fill="#2a8b81"/>
+<line x1="358.683269126352" y1="703" x2="372.6863384328317" y2="703" stroke="#17283e" stroke-width="2"/>
+<path d="M358.683269126352,697V709 M372.6863384328317,697V709" stroke="#17283e" stroke-width="2"/>
+<text x="384.6863384328317" y="708" class="value">1.027 s</text>
+<text x="240" y="748" text-anchor="end" class="label">swc-set-super</text>
+<rect x="260" y="732" width="47.98159570285715" height="22" rx="3" fill="#337fb5"/>
+<line x1="297.15445859410494" y1="743" x2="318.8087328116094" y2="743" stroke="#17283e" stroke-width="2"/>
+<path d="M297.15445859410494,737V749 M318.8087328116094,737V749" stroke="#17283e" stroke-width="2"/>
+<text x="330.8087328116094" y="748" class="value">0.466 s</text>
+<text x="620" y="839" text-anchor="middle" class="sub">Total runtime (seconds) · shared cloud environment, synthetic workloads</text>
+</svg>

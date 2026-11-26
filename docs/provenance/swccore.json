@@ -1,0 +1,9 @@
+{
+  "package": "@swc/core",
+  "version": "1.4.17",
+  "publishedAt": "2024-04-23T05:02:58.627Z",
+  "tarball": "https://registry.npmjs.org/@swc/core/-/core-1.4.17.tgz",
+  "integrity": "sha512-tq+mdWvodMBNBBZbwFIMTVGYHe9N7zvEaycVVjfvAx20k1XozHbHhRv+9pEVFJjwRxLdXmtvFZd3QZHRAOpoNQ==",
+  "source": "https://registry.npmjs.org/@swc/core",
+  "retrievedAt": "2026-11-17T14:24:27.689Z"
+}

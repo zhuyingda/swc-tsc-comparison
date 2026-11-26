@@ -1,0 +1,3472 @@
+{
+  "schemaVersion": 1,
+  "completed": true,
+  "createdAt": "2026-11-17T14:25:36.838Z",
+  "finishedAt": "2026-11-17T14:28:41.265Z",
+  "options": {
+    "count": 600000,
+    "samples": 7,
+    "depth": 8,
+    "fields": 6,
+    "rounds": 4,
+    "seed": 20241117,
+    "warmup": 2,
+    "warmupCount": 10000,
+    "cases": [
+      "unique-fields",
+      "redeclared-fields"
+    ],
+    "targets": [
+      "es2018"
+    ],
+    "variants": [
+      "tsc-default",
+      "swc-default",
+      "swc-set",
+      "tsc-define"
+    ],
+    "out": "results/node24-es2018-600k.json"
+  },
+  "environment": {
+    "node": "v24.22.1",
+    "v8": "13.6.233.17-node.58",
+    "platform": "linux",
+    "arch": "x64",
+    "osRelease": "6.18.57",
+    "cpu": "AMD EPYC 9V74 80-Core Processor",
+    "logicalCpus": 9,
+    "availableParallelism": 9,
+    "totalMemoryBytes": 10451427328,
+    "warning": "Shared cloud machine; physical host memory/CPU count may exceed container allocation."
+  },
+  "versions": {
+    "typescript": "4.9.5",
+    "swc": "1.4.17"
+  },
+  "variants": [
+    {
+      "id": "tsc-default-es2018",
+      "name": "tsc-default",
+      "target": "es2018",
+      "compiler": "tsc",
+      "fields": "default"
+    },
+    {
+      "id": "swc-default-es2018",
+      "name": "swc-default",
+      "target": "es2018",
+      "compiler": "swc",
+      "fields": "default"
+    },
+    {
+      "id": "swc-set-es2018",
+      "name": "swc-set",
+      "target": "es2018",
+      "compiler": "swc",
+      "fields": "set"
+    },
+    {
+      "id": "tsc-define-es2018",
+      "name": "tsc-define",
+      "target": "es2018",
+      "compiler": "tsc",
+      "fields": "define"
+    }
+  ],
+  "artifacts": [
+    {
+      "case": "unique-fields",
+      "variant": "tsc-default-es2018",
+      "file": "dist/tsc-default-es2018/unique-fields.cjs",
+      "bytes": 9022,
+      "sha256": "01e12576433b91bc4310e134bf7a2d1aae1efbcd21d7eb568cc4a251cbd123bf",
+      "sourceSha256": "69ea33c86076cc974ff072350062425162a77acfb7a39b63927dca206c213161",
+      "hasDefineProperty": true,
+      "hasReflectConstruct": false,
+      "hasReflectGet": false,
+      "verifiedFullProgramEmit": true,
+      "explicitConfig": {
+        "target": 5,
+        "module": 1,
+        "strict": true,
+        "removeComments": true,
+        "sourceMap": false,
+        "skipLibCheck": true,
+        "lib": [
+          "lib.es2022.d.ts"
+        ]
+      }
+    },
+    {
+      "case": "unique-fields",
+      "variant": "swc-default-es2018",
+      "file": "dist/swc-default-es2018/unique-fields.cjs",
+      "bytes": 11064,
+      "sha256": "6702f3f74eae1e4c056941f74d1682b5039e67be9f754915cbcc602c68c7d879",
+      "sourceSha256": "69ea33c86076cc974ff072350062425162a77acfb7a39b63927dca206c213161",
+      "hasDefineProperty": true,
+      "hasReflectConstruct": false,
+      "hasReflectGet": false,
+      "verifiedFullProgramEmit": false,
+      "explicitConfig": {
+        "filename": "case.ts",
+        "swcrc": false,
+        "configFile": false,
+        "sourceMaps": false,
+        "minify": false,
+        "jsc": {
+          "target": "es2018",
+          "parser": {
+            "syntax": "typescript"
+          },
+          "externalHelpers": false,
+          "loose": false
+        },
+        "module": {
+          "type": "commonjs"
+        }
+      }
+    },
+    {
+      "case": "unique-fields",
+      "variant": "swc-set-es2018",
+      "file": "dist/swc-set-es2018/unique-fields.cjs",
+      "bytes": 9345,
+      "sha256": "227d736392cfb625de02ed629f81e58ab3775f50458ab6c07415773dace4bd8b",
+      "sourceSha256": "69ea33c86076cc974ff072350062425162a77acfb7a39b63927dca206c213161",
+      "hasDefineProperty": true,
+      "hasReflectConstruct": false,
+      "hasReflectGet": false,
+      "verifiedFullProgramEmit": false,
+      "explicitConfig": {
+        "filename": "case.ts",
+        "swcrc": false,
+        "configFile": false,
+        "sourceMaps": false,
+        "minify": false,
+        "jsc": {
+          "target": "es2018",
+          "parser": {
+            "syntax": "typescript"
+          },
+          "externalHelpers": false,
+          "loose": false,
+          "transform": {
+            "useDefineForClassFields": false
+          }
+        },
+        "module": {
+          "type": "commonjs"
+        }
+      }
+    },
+    {
+      "case": "unique-fields",
+      "variant": "tsc-define-es2018",
+      "file": "dist/tsc-define-es2018/unique-fields.cjs",
+      "bytes": 19388,
+      "sha256": "0229c21be14d17769451a4e297a17fac16a55960c1172c7c33c9d39cc328fb60",
+      "sourceSha256": "69ea33c86076cc974ff072350062425162a77acfb7a39b63927dca206c213161",
+      "hasDefineProperty": true,
+      "hasReflectConstruct": false,
+      "hasReflectGet": false,
+      "verifiedFullProgramEmit": true,
+      "explicitConfig": {
+        "target": 5,
+        "module": 1,
+        "strict": true,
+        "removeComments": true,
+        "sourceMap": false,
+        "skipLibCheck": true,
+        "lib": [
+          "lib.es2022.d.ts"
+        ],
+        "useDefineForClassFields": true
+      }
+    },
+    {
+      "case": "redeclared-fields",
+      "variant": "tsc-default-es2018",
+      "file": "dist/tsc-default-es2018/redeclared-fields.cjs",
+      "bytes": 8758,
+      "sha256": "83239e118b6feb9de3add0059135d9425fdbe2cd303d4c9a9bcb6c2cf0f251b5",
+      "sourceSha256": "8cc6de4b2200f7f6b5847a522ad5581faf4882e00026878347abcdb98e4ed2fb",
+      "hasDefineProperty": true,
+      "hasReflectConstruct": false,
+      "hasReflectGet": false,
+      "verifiedFullProgramEmit": true,
+      "explicitConfig": {
+        "target": 5,
+        "module": 1,
+        "strict": true,
+        "removeComments": true,
+        "sourceMap": false,
+        "skipLibCheck": true,
+        "lib": [
+          "lib.es2022.d.ts"
+        ]
+      }
+    },
+    {
+      "case": "redeclared-fields",
+      "variant": "swc-default-es2018",
+      "file": "dist/swc-default-es2018/redeclared-fields.cjs",
+      "bytes": 10804,
+      "sha256": "0c37c8931292d56d21d7b449070723265509d4ecc409e5d69790c4a9f740b6e3",
+      "sourceSha256": "8cc6de4b2200f7f6b5847a522ad5581faf4882e00026878347abcdb98e4ed2fb",
+      "hasDefineProperty": true,
+      "hasReflectConstruct": false,
+      "hasReflectGet": false,
+      "verifiedFullProgramEmit": false,
+      "explicitConfig": {
+        "filename": "case.ts",
+        "swcrc": false,
+        "configFile": false,
+        "sourceMaps": false,
+        "minify": false,
+        "jsc": {
+          "target": "es2018",
+          "parser": {
+            "syntax": "typescript"
+          },
+          "externalHelpers": false,
+          "loose": false
+        },
+        "module": {
+          "type": "commonjs"
+        }
+      }
+    },
+    {
+      "case": "redeclared-fields",
+      "variant": "swc-set-es2018",
+      "file": "dist/swc-set-es2018/redeclared-fields.cjs",
+      "bytes": 9085,
+      "sha256": "1dfb1ae1b4a6caf75f6447ee7654ac4be215dff7f8e91090117a1cbe42ba140f",
+      "sourceSha256": "8cc6de4b2200f7f6b5847a522ad5581faf4882e00026878347abcdb98e4ed2fb",
+      "hasDefineProperty": true,
+      "hasReflectConstruct": false,
+      "hasReflectGet": false,
+      "verifiedFullProgramEmit": false,
+      "explicitConfig": {
+        "filename": "case.ts",
+        "swcrc": false,
+        "configFile": false,
+        "sourceMaps": false,
+        "minify": false,
+        "jsc": {
+          "target": "es2018",
+          "parser": {
+            "syntax": "typescript"
+          },
+          "externalHelpers": false,
+          "loose": false,
+          "transform": {
+            "useDefineForClassFields": false
+          }
+        },
+        "module": {
+          "type": "commonjs"
+        }
+      }
+    },
+    {
+      "case": "redeclared-fields",
+      "variant": "tsc-define-es2018",
+      "file": "dist/tsc-define-es2018/redeclared-fields.cjs",
+      "bytes": 19124,
+      "sha256": "7d801210f7273b4da6dbfabcb7bfe790ad8e596ecc16524d0ad9a3d3645fa6b0",
+      "sourceSha256": "8cc6de4b2200f7f6b5847a522ad5581faf4882e00026878347abcdb98e4ed2fb",
+      "hasDefineProperty": true,
+      "hasReflectConstruct": false,
+      "hasReflectGet": false,
+      "verifiedFullProgramEmit": true,
+      "explicitConfig": {
+        "target": 5,
+        "module": 1,
+        "strict": true,
+        "removeComments": true,
+        "sourceMap": false,
+        "skipLibCheck": true,
+        "lib": [
+          "lib.es2022.d.ts"
+        ],
+        "useDefineForClassFields": true
+      }
+    }
+  ],
+  "packageLockSha256": "81fc0dc8c552db41ce68c3dce312d8ef60503646dc38891a194b99a9d401d333",
+  "scriptSha256": {
+    "bench.mjs": "136ca2b52572533571a9741cb99b42a343649f5a62d20ddd03aee30b778d4a46",
+    "cases/generate.mjs": "6a4858068c331dc69abff1a83c8ea26ce2bf7de5540528a2c06a699e2d2f6f4d",
+    "semantic-probes.mjs": "131b4820e77f6eeae5ea579f6db5f5ef7d84095c45efb912b6fbfbcd3ec0752d"
+  },
+  "validation": [
+    {
+      "case": "unique-fields",
+      "variant": "tsc-default-es2018",
+      "digest": "39bb0e9acd64dacaaa55237457bb741254f9da77e8cfc1b10638da54031f5ce9",
+      "checked": 129
+    },
+    {
+      "case": "unique-fields",
+      "variant": "swc-default-es2018",
+      "digest": "39bb0e9acd64dacaaa55237457bb741254f9da77e8cfc1b10638da54031f5ce9",
+      "checked": 129
+    },
+    {
+      "case": "unique-fields",
+      "variant": "swc-set-es2018",
+      "digest": "39bb0e9acd64dacaaa55237457bb741254f9da77e8cfc1b10638da54031f5ce9",
+      "checked": 129
+    },
+    {
+      "case": "unique-fields",
+      "variant": "tsc-define-es2018",
+      "digest": "39bb0e9acd64dacaaa55237457bb741254f9da77e8cfc1b10638da54031f5ce9",
+      "checked": 129
+    },
+    {
+      "case": "redeclared-fields",
+      "variant": "tsc-default-es2018",
+      "digest": "917d92866f57c836df1881a8f0a618cde940a8f8d2cbecdcf19e8c1fef6488f8",
+      "checked": 129
+    },
+    {
+      "case": "redeclared-fields",
+      "variant": "swc-default-es2018",
+      "digest": "917d92866f57c836df1881a8f0a618cde940a8f8d2cbecdcf19e8c1fef6488f8",
+      "checked": 129
+    },
+    {
+      "case": "redeclared-fields",
+      "variant": "swc-set-es2018",
+      "digest": "917d92866f57c836df1881a8f0a618cde940a8f8d2cbecdcf19e8c1fef6488f8",
+      "checked": 129
+    },
+    {
+      "case": "redeclared-fields",
+      "variant": "tsc-define-es2018",
+      "digest": "917d92866f57c836df1881a8f0a618cde940a8f8d2cbecdcf19e8c1fef6488f8",
+      "checked": 129
+    }
+  ],
+  "audit": [
+    {
+      "case": "unique-fields",
+      "variant": "tsc-default-es2018",
+      "instances": 20,
+      "actualDefinePropertyCalls": {
+        "construction": 0,
+        "methods": 0
+      },
+      "constructionCallsPerInstance": 0,
+      "checksum": 2317419282
+    },
+    {
+      "case": "unique-fields",
+      "variant": "swc-default-es2018",
+      "instances": 20,
+      "actualDefinePropertyCalls": {
+        "construction": 0,
+        "methods": 0
+      },
+      "constructionCallsPerInstance": 0,
+      "checksum": 2317419282
+    },
+    {
+      "case": "unique-fields",
+      "variant": "swc-set-es2018",
+      "instances": 20,
+      "actualDefinePropertyCalls": {
+        "construction": 0,
+        "methods": 0
+      },
+      "constructionCallsPerInstance": 0,
+      "checksum": 2317419282
+    },
+    {
+      "case": "unique-fields",
+      "variant": "tsc-define-es2018",
+      "instances": 20,
+      "actualDefinePropertyCalls": {
+        "construction": 1060,
+        "methods": 0
+      },
+      "constructionCallsPerInstance": 53,
+      "checksum": 2317419282
+    },
+    {
+      "case": "redeclared-fields",
+      "variant": "tsc-default-es2018",
+      "instances": 20,
+      "actualDefinePropertyCalls": {
+        "construction": 0,
+        "methods": 0
+      },
+      "constructionCallsPerInstance": 0,
+      "checksum": 711616674
+    },
+    {
+      "case": "redeclared-fields",
+      "variant": "swc-default-es2018",
+      "instances": 20,
+      "actualDefinePropertyCalls": {
+        "construction": 840,
+        "methods": 0
+      },
+      "constructionCallsPerInstance": 42,
+      "checksum": 711616674
+    },
+    {
+      "case": "redeclared-fields",
+      "variant": "swc-set-es2018",
+      "instances": 20,
+      "actualDefinePropertyCalls": {
+        "construction": 0,
+        "methods": 0
+      },
+      "constructionCallsPerInstance": 0,
+      "checksum": 711616674
+    },
+    {
+      "case": "redeclared-fields",
+      "variant": "tsc-define-es2018",
+      "instances": 20,
+      "actualDefinePropertyCalls": {
+        "construction": 1060,
+        "methods": 0
+      },
+      "constructionCallsPerInstance": 53,
+      "checksum": 711616674
+    }
+  ],
+  "probes": [
+    {
+      "variant": "tsc-default-es2018",
+      "effectiveFields": "set",
+      "probes": [
+        {
+          "id": "inherited-setter",
+          "observed": {
+            "setterCalls": 7,
+            "hasOwnValue": false,
+            "value": null
+          },
+          "expected": {
+            "setterCalls": 7,
+            "hasOwnValue": false,
+            "value": null
+          },
+          "pass": true
+        },
+        {
+          "id": "uninitialized-redeclaration",
+          "observed": {
+            "value": 123,
+            "valueType": "number",
+            "hasOwnValue": true
+          },
+          "expected": {
+            "value": 123,
+            "valueType": "number",
+            "hasOwnValue": true
+          },
+          "pass": true
+        },
+        {
+          "id": "declare-is-type-only",
+          "observed": {
+            "value": 123,
+            "hasOwnValue": true,
+            "hasOwnTypeOnly": false
+          },
+          "expected": {
+            "value": 123,
+            "hasOwnValue": true,
+            "hasOwnTypeOnly": false
+          },
+          "pass": true
+        }
+      ]
+    },
+    {
+      "variant": "swc-default-es2018",
+      "effectiveFields": "define",
+      "probes": [
+        {
+          "id": "inherited-setter",
+          "observed": {
+            "setterCalls": 0,
+            "hasOwnValue": true,
+            "value": 7
+          },
+          "expected": {
+            "setterCalls": 0,
+            "hasOwnValue": true,
+            "value": 7
+          },
+          "pass": true
+        },
+        {
+          "id": "uninitialized-redeclaration",
+          "observed": {
+            "value": null,
+            "valueType": "undefined",
+            "hasOwnValue": true
+          },
+          "expected": {
+            "value": null,
+            "valueType": "undefined",
+            "hasOwnValue": true
+          },
+          "pass": true
+        },
+        {
+          "id": "declare-is-type-only",
+          "observed": {
+            "value": 123,
+            "hasOwnValue": true,
+            "hasOwnTypeOnly": false
+          },
+          "expected": {
+            "value": 123,
+            "hasOwnValue": true,
+            "hasOwnTypeOnly": false
+          },
+          "pass": true
+        }
+      ]
+    },
+    {
+      "variant": "swc-set-es2018",
+      "effectiveFields": "set",
+      "probes": [
+        {
+          "id": "inherited-setter",
+          "observed": {
+            "setterCalls": 7,
+            "hasOwnValue": false,
+            "value": null
+          },
+          "expected": {
+            "setterCalls": 7,
+            "hasOwnValue": false,
+            "value": null
+          },
+          "pass": true
+        },
+        {
+          "id": "uninitialized-redeclaration",
+          "observed": {
+            "value": 123,
+            "valueType": "number",
+            "hasOwnValue": true
+          },
+          "expected": {
+            "value": 123,
+            "valueType": "number",
+            "hasOwnValue": true
+          },
+          "pass": true
+        },
+        {
+          "id": "declare-is-type-only",
+          "observed": {
+            "value": 123,
+            "hasOwnValue": true,
+            "hasOwnTypeOnly": false
+          },
+          "expected": {
+            "value": 123,
+            "hasOwnValue": true,
+            "hasOwnTypeOnly": false
+          },
+          "pass": true
+        }
+      ]
+    },
+    {
+      "variant": "tsc-define-es2018",
+      "effectiveFields": "define",
+      "probes": [
+        {
+          "id": "inherited-setter",
+          "observed": {
+            "setterCalls": 0,
+            "hasOwnValue": true,
+            "value": 7
+          },
+          "expected": {
+            "setterCalls": 0,
+            "hasOwnValue": true,
+            "value": 7
+          },
+          "pass": true
+        },
+        {
+          "id": "uninitialized-redeclaration",
+          "observed": {
+            "value": null,
+            "valueType": "undefined",
+            "hasOwnValue": true
+          },
+          "expected": {
+            "value": null,
+            "valueType": "undefined",
+            "hasOwnValue": true
+          },
+          "pass": true
+        },
+        {
+          "id": "declare-is-type-only",
+          "observed": {
+            "value": 123,
+            "hasOwnValue": true,
+            "hasOwnTypeOnly": false
+          },
+          "expected": {
+            "value": 123,
+            "hasOwnValue": true,
+            "hasOwnTypeOnly": false
+          },
+          "pass": true
+        }
+      ]
+    }
+  ],
+  "expectedChecksums": {
+    "unique-fields": 640662688,
+    "redeclared-fields": 1502980832
+  },
+  "executionOrder": [
+    {
+      "block": 0,
+      "case": "redeclared-fields",
+      "variant": "swc-set-es2018"
+    },
+    {
+      "block": 0,
+      "case": "unique-fields",
+      "variant": "tsc-define-es2018"
+    },
+    {
+      "block": 0,
+      "case": "unique-fields",
+      "variant": "tsc-default-es2018"
+    },
+    {
+      "block": 0,
+      "case": "redeclared-fields",
+      "variant": "swc-default-es2018"
+    },
+    {
+      "block": 0,
+      "case": "redeclared-fields",
+      "variant": "tsc-define-es2018"
+    },
+    {
+      "block": 0,
+      "case": "redeclared-fields",
+      "variant": "tsc-default-es2018"
+    },
+    {
+      "block": 0,
+      "case": "unique-fields",
+      "variant": "swc-default-es2018"
+    },
+    {
+      "block": 0,
+      "case": "unique-fields",
+      "variant": "swc-set-es2018"
+    },
+    {
+      "block": 1,
+      "case": "unique-fields",
+      "variant": "swc-set-es2018"
+    },
+    {
+      "block": 1,
+      "case": "unique-fields",
+      "variant": "swc-default-es2018"
+    },
+    {
+      "block": 1,
+      "case": "redeclared-fields",
+      "variant": "swc-set-es2018"
+    },
+    {
+      "block": 1,
+      "case": "redeclared-fields",
+      "variant": "swc-default-es2018"
+    },
+    {
+      "block": 1,
+      "case": "redeclared-fields",
+      "variant": "tsc-default-es2018"
+    },
+    {
+      "block": 1,
+      "case": "unique-fields",
+      "variant": "tsc-define-es2018"
+    },
+    {
+      "block": 1,
+      "case": "unique-fields",
+      "variant": "tsc-default-es2018"
+    },
+    {
+      "block": 1,
+      "case": "redeclared-fields",
+      "variant": "tsc-define-es2018"
+    },
+    {
+      "block": 2,
+      "case": "unique-fields",
+      "variant": "swc-set-es2018"
+    },
+    {
+      "block": 2,
+      "case": "unique-fields",
+      "variant": "tsc-define-es2018"
+    },
+    {
+      "block": 2,
+      "case": "redeclared-fields",
+      "variant": "tsc-default-es2018"
+    },
+    {
+      "block": 2,
+      "case": "redeclared-fields",
+      "variant": "swc-default-es2018"
+    },
+    {
+      "block": 2,
+      "case": "unique-fields",
+      "variant": "swc-default-es2018"
+    },
+    {
+      "block": 2,
+      "case": "redeclared-fields",
+      "variant": "swc-set-es2018"
+    },
+    {
+      "block": 2,
+      "case": "redeclared-fields",
+      "variant": "tsc-define-es2018"
+    },
+    {
+      "block": 2,
+      "case": "unique-fields",
+      "variant": "tsc-default-es2018"
+    },
+    {
+      "block": 3,
+      "case": "unique-fields",
+      "variant": "tsc-default-es2018"
+    },
+    {
+      "block": 3,
+      "case": "unique-fields",
+      "variant": "tsc-define-es2018"
+    },
+    {
+      "block": 3,
+      "case": "unique-fields",
+      "variant": "swc-set-es2018"
+    },
+    {
+      "block": 3,
+      "case": "redeclared-fields",
+      "variant": "tsc-default-es2018"
+    },
+    {
+      "block": 3,
+      "case": "redeclared-fields",
+      "variant": "swc-set-es2018"
+    },
+    {
+      "block": 3,
+      "case": "redeclared-fields",
+      "variant": "tsc-define-es2018"
+    },
+    {
+      "block": 3,
+      "case": "unique-fields",
+      "variant": "swc-default-es2018"
+    },
+    {
+      "block": 3,
+      "case": "redeclared-fields",
+      "variant": "swc-default-es2018"
+    },
+    {
+      "block": 4,
+      "case": "unique-fields",
+      "variant": "tsc-define-es2018"
+    },
+    {
+      "block": 4,
+      "case": "redeclared-fields",
+      "variant": "tsc-define-es2018"
+    },
+    {
+      "block": 4,
+      "case": "unique-fields",
+      "variant": "swc-default-es2018"
+    },
+    {
+      "block": 4,
+      "case": "unique-fields",
+      "variant": "swc-set-es2018"
+    },
+    {
+      "block": 4,
+      "case": "redeclared-fields",
+      "variant": "tsc-default-es2018"
+    },
+    {
+      "block": 4,
+      "case": "unique-fields",
+      "variant": "tsc-default-es2018"
+    },
+    {
+      "block": 4,
+      "case": "redeclared-fields",
+      "variant": "swc-default-es2018"
+    },
+    {
+      "block": 4,
+      "case": "redeclared-fields",
+      "variant": "swc-set-es2018"
+    },
+    {
+      "block": 5,
+      "case": "unique-fields",
+      "variant": "swc-set-es2018"
+    },
+    {
+      "block": 5,
+      "case": "redeclared-fields",
+      "variant": "tsc-default-es2018"
+    },
+    {
+      "block": 5,
+      "case": "redeclared-fields",
+      "variant": "swc-set-es2018"
+    },
+    {
+      "block": 5,
+      "case": "redeclared-fields",
+      "variant": "tsc-define-es2018"
+    },
+    {
+      "block": 5,
+      "case": "redeclared-fields",
+      "variant": "swc-default-es2018"
+    },
+    {
+      "block": 5,
+      "case": "unique-fields",
+      "variant": "swc-default-es2018"
+    },
+    {
+      "block": 5,
+      "case": "unique-fields",
+      "variant": "tsc-default-es2018"
+    },
+    {
+      "block": 5,
+      "case": "unique-fields",
+      "variant": "tsc-define-es2018"
+    },
+    {
+      "block": 6,
+      "case": "unique-fields",
+      "variant": "swc-default-es2018"
+    },
+    {
+      "block": 6,
+      "case": "redeclared-fields",
+      "variant": "swc-set-es2018"
+    },
+    {
+      "block": 6,
+      "case": "unique-fields",
+      "variant": "tsc-define-es2018"
+    },
+    {
+      "block": 6,
+      "case": "redeclared-fields",
+      "variant": "swc-default-es2018"
+    },
+    {
+      "block": 6,
+      "case": "redeclared-fields",
+      "variant": "tsc-define-es2018"
+    },
+    {
+      "block": 6,
+      "case": "unique-fields",
+      "variant": "tsc-default-es2018"
+    },
+    {
+      "block": 6,
+      "case": "unique-fields",
+      "variant": "swc-set-es2018"
+    },
+    {
+      "block": 6,
+      "case": "redeclared-fields",
+      "variant": "tsc-default-es2018"
+    }
+  ],
+  "raw": [
+    {
+      "block": 0,
+      "case": "redeclared-fields",
+      "variant": "swc-set-es2018",
+      "parseMs": 215.10474499999992,
+      "constructMs": 107.264272,
+      "methodsMs": 219.51956100000007,
+      "totalMs": 541.888578,
+      "computeMs": 326.7838330000001,
+      "checksum": 1502980832,
+      "inputSha256": "91e4c65d3c6252157fc892e9b2ef6ea952cb3dc69ce2f0ae2dc41f124cff4a41",
+      "inputBytes": 30888734,
+      "retainedInstances": 600000,
+      "lastDigest": "1c61106761c6b6be7ffaa9199ec831bcc4a642722e492cee2a0eeb6d9a0fb214",
+      "warmChecksum": 1853940232,
+      "gcBeforeTiming": true,
+      "memoryBefore": {
+        "rss": 173264896,
+        "heapTotal": 171536384,
+        "heapUsed": 103087960,
+        "external": 4159803,
+        "arrayBuffers": 146579
+      },
+      "memoryAfter": {
+        "rss": 413126656,
+        "heapTotal": 343404544,
+        "heapUsed": 237871544,
+        "external": 4159843,
+        "arrayBuffers": 146579
+      },
+      "maxRssKiB": 403444
+    },
+    {
+      "block": 0,
+      "case": "unique-fields",
+      "variant": "tsc-define-es2018",
+      "parseMs": 221.24384199999997,
+      "constructMs": 6040.759454999999,
+      "methodsMs": 179.0951299999997,
+      "totalMs": 6441.098427,
+      "computeMs": 6219.854584999999,
+      "checksum": 640662688,
+      "inputSha256": "91e4c65d3c6252157fc892e9b2ef6ea952cb3dc69ce2f0ae2dc41f124cff4a41",
+      "inputBytes": 30888734,
+      "retainedInstances": 600000,
+      "lastDigest": "02ac8b6e57752dbe33afd58705d0326282cafb8dcb319ea7eb48870527253d73",
+      "warmChecksum": 306393000,
+      "gcBeforeTiming": true,
+      "memoryBefore": {
+        "rss": 184504320,
+        "heapTotal": 175730688,
+        "heapUsed": 106763272,
+        "external": 4159803,
+        "arrayBuffers": 146579
+      },
+      "memoryAfter": {
+        "rss": 646270976,
+        "heapTotal": 585887744,
+        "heapUsed": 471295376,
+        "external": 4159843,
+        "arrayBuffers": 146579
+      },
+      "maxRssKiB": 631380
+    },
+    {
+      "block": 0,
+      "case": "unique-fields",
+      "variant": "tsc-default-es2018",
+      "parseMs": 441.10395399999993,
+      "constructMs": 413.6064160000001,
+      "methodsMs": 193.52874299999985,
+      "totalMs": 1048.2391129999999,
+      "computeMs": 607.1351589999999,
+      "checksum": 640662688,
+      "inputSha256": "91e4c65d3c6252157fc892e9b2ef6ea952cb3dc69ce2f0ae2dc41f124cff4a41",
+      "inputBytes": 30888734,
+      "retainedInstances": 600000,
+      "lastDigest": "02ac8b6e57752dbe33afd58705d0326282cafb8dcb319ea7eb48870527253d73",
+      "warmChecksum": 306393000,
+      "gcBeforeTiming": true,
+      "memoryBefore": {
+        "rss": 181665792,
+        "heapTotal": 175206400,
+        "heapUsed": 106526256,
+        "external": 4159803,
+        "arrayBuffers": 146579
+      },
+      "memoryAfter": {
+        "rss": 609746944,
+        "heapTotal": 543944704,
+        "heapUsed": 447481704,
+        "external": 4159843,
+        "arrayBuffers": 146579
+      },
+      "maxRssKiB": 595456
+    },
+    {
+      "block": 0,
+      "case": "redeclared-fields",
+      "variant": "swc-default-es2018",
+      "parseMs": 219.25619100000006,
+      "constructMs": 3937.1092340000005,
+      "methodsMs": 202.25779199999943,
+      "totalMs": 4358.623217,
+      "computeMs": 4139.367026,
+      "checksum": 1502980832,
+      "inputSha256": "91e4c65d3c6252157fc892e9b2ef6ea952cb3dc69ce2f0ae2dc41f124cff4a41",
+      "inputBytes": 30888734,
+      "retainedInstances": 600000,
+      "lastDigest": "1c61106761c6b6be7ffaa9199ec831bcc4a642722e492cee2a0eeb6d9a0fb214",
+      "warmChecksum": 1853940232,
+      "gcBeforeTiming": true,
+      "memoryBefore": {
+        "rss": 172883968,
+        "heapTotal": 171274240,
+        "heapUsed": 103121040,
+        "external": 4159803,
+        "arrayBuffers": 146579
+      },
+      "memoryAfter": {
+        "rss": 429916160,
+        "heapTotal": 368570368,
+        "heapUsed": 264250344,
+        "external": 4159843,
+        "arrayBuffers": 146579
+      },
+      "maxRssKiB": 419840
+    },
+    {
+      "block": 0,
+      "case": "redeclared-fields",
+      "variant": "tsc-define-es2018",
+      "parseMs": 236.05532100000005,
+      "constructMs": 5054.100611,
+      "methodsMs": 198.71028000000024,
+      "totalMs": 5488.866212000001,
+      "computeMs": 5252.810891,
+      "checksum": 1502980832,
+      "inputSha256": "91e4c65d3c6252157fc892e9b2ef6ea952cb3dc69ce2f0ae2dc41f124cff4a41",
+      "inputBytes": 30888734,
+      "retainedInstances": 600000,
+      "lastDigest": "1c61106761c6b6be7ffaa9199ec831bcc4a642722e492cee2a0eeb6d9a0fb214",
+      "warmChecksum": 1853940232,
+      "gcBeforeTiming": true,
+      "memoryBefore": {
+        "rss": 172273664,
+        "heapTotal": 171536384,
+        "heapUsed": 103129688,
+        "external": 4159803,
+        "arrayBuffers": 146579
+      },
+      "memoryAfter": {
+        "rss": 428781568,
+        "heapTotal": 368308224,
+        "heapUsed": 297084432,
+        "external": 4159843,
+        "arrayBuffers": 146579
+      },
+      "maxRssKiB": 418732
+    },
+    {
+      "block": 0,
+      "case": "redeclared-fields",
+      "variant": "tsc-default-es2018",
+      "parseMs": 226.862522,
+      "constructMs": 108.96526500000004,
+      "methodsMs": 191.44183799999996,
+      "totalMs": 527.269625,
+      "computeMs": 300.407103,
+      "checksum": 1502980832,
+      "inputSha256": "91e4c65d3c6252157fc892e9b2ef6ea952cb3dc69ce2f0ae2dc41f124cff4a41",
+      "inputBytes": 30888734,
+      "retainedInstances": 600000,
+      "lastDigest": "1c61106761c6b6be7ffaa9199ec831bcc4a642722e492cee2a0eeb6d9a0fb214",
+      "warmChecksum": 1853940232,
+      "gcBeforeTiming": true,
+      "memoryBefore": {
+        "rss": 174608384,
+        "heapTotal": 171274240,
+        "heapUsed": 103086192,
+        "external": 4159803,
+        "arrayBuffers": 146579
+      },
+      "memoryAfter": {
+        "rss": 405557248,
+        "heapTotal": 339472384,
+        "heapUsed": 242411208,
+        "external": 4159843,
+        "arrayBuffers": 146579
+      },
+      "maxRssKiB": 396052
+    },
+    {
+      "block": 0,
+      "case": "unique-fields",
+      "variant": "swc-default-es2018",
+      "parseMs": 374.706953,
+      "constructMs": 2699.248674,
+      "methodsMs": 223.52238100000022,
+      "totalMs": 3297.478008,
+      "computeMs": 2922.771055,
+      "checksum": 640662688,
+      "inputSha256": "91e4c65d3c6252157fc892e9b2ef6ea952cb3dc69ce2f0ae2dc41f124cff4a41",
+      "inputBytes": 30888734,
+      "retainedInstances": 600000,
+      "lastDigest": "02ac8b6e57752dbe33afd58705d0326282cafb8dcb319ea7eb48870527253d73",
+      "warmChecksum": 306393000,
+      "gcBeforeTiming": true,
+      "memoryBefore": {
+        "rss": 178892800,
+        "heapTotal": 242053120,
+        "heapUsed": 106740376,
+        "external": 4159803,
+        "arrayBuffers": 146579
+      },
+      "memoryAfter": {
+        "rss": 640004096,
+        "heapTotal": 577761280,
+        "heapUsed": 459740288,
+        "external": 4159843,
+        "arrayBuffers": 146579
+      },
+      "maxRssKiB": 625004
+    },
+    {
+      "block": 0,
+      "case": "unique-fields",
+      "variant": "swc-set-es2018",
+      "parseMs": 247.50917400000003,
+      "constructMs": 340.11219200000005,
+      "methodsMs": 228.36226399999987,
+      "totalMs": 815.98363,
+      "computeMs": 568.4744559999999,
+      "checksum": 640662688,
+      "inputSha256": "91e4c65d3c6252157fc892e9b2ef6ea952cb3dc69ce2f0ae2dc41f124cff4a41",
+      "inputBytes": 30888734,
+      "retainedInstances": 600000,
+      "lastDigest": "02ac8b6e57752dbe33afd58705d0326282cafb8dcb319ea7eb48870527253d73",
+      "warmChecksum": 306393000,
+      "gcBeforeTiming": true,
+      "memoryBefore": {
+        "rss": 180707328,
+        "heapTotal": 174419968,
+        "heapUsed": 106527296,
+        "external": 4159803,
+        "arrayBuffers": 146579
+      },
+      "memoryAfter": {
+        "rss": 614293504,
+        "heapTotal": 548401152,
+        "heapUsed": 443344120,
+        "external": 4159843,
+        "arrayBuffers": 146579
+      },
+      "maxRssKiB": 599896
+    },
+    {
+      "block": 1,
+      "case": "unique-fields",
+      "variant": "swc-set-es2018",
+      "parseMs": 330.49731599999996,
+      "constructMs": 642.09906,
+      "methodsMs": 214.42697199999998,
+      "totalMs": 1187.023348,
+      "computeMs": 856.526032,
+      "checksum": 640662688,
+      "inputSha256": "91e4c65d3c6252157fc892e9b2ef6ea952cb3dc69ce2f0ae2dc41f124cff4a41",
+      "inputBytes": 30888734,
+      "retainedInstances": 600000,
+      "lastDigest": "02ac8b6e57752dbe33afd58705d0326282cafb8dcb319ea7eb48870527253d73",
+      "warmChecksum": 306393000,
+      "gcBeforeTiming": true,
+      "memoryBefore": {
+        "rss": 180621312,
+        "heapTotal": 174944256,
+        "heapUsed": 106527296,
+        "external": 4159803,
+        "arrayBuffers": 146579
+      },
+      "memoryAfter": {
+        "rss": 624955392,
+        "heapTotal": 548139008,
+        "heapUsed": 443299352,
+        "external": 4159843,
+        "arrayBuffers": 146579
+      },
+      "maxRssKiB": 610308
+    },
+    {
+      "block": 1,
+      "case": "unique-fields",
+      "variant": "swc-default-es2018",
+      "parseMs": 222.20692300000007,
+      "constructMs": 2342.8602459999997,
+      "methodsMs": 207.4164380000002,
+      "totalMs": 2772.483607,
+      "computeMs": 2550.276684,
+      "checksum": 640662688,
+      "inputSha256": "91e4c65d3c6252157fc892e9b2ef6ea952cb3dc69ce2f0ae2dc41f124cff4a41",
+      "inputBytes": 30888734,
+      "retainedInstances": 600000,
+      "lastDigest": "02ac8b6e57752dbe33afd58705d0326282cafb8dcb319ea7eb48870527253d73",
+      "warmChecksum": 306393000,
+      "gcBeforeTiming": true,
+      "memoryBefore": {
+        "rss": 178626560,
+        "heapTotal": 242315264,
+        "heapUsed": 106740376,
+        "external": 4159803,
+        "arrayBuffers": 146579
+      },
+      "memoryAfter": {
+        "rss": 639606784,
+        "heapTotal": 576974848,
+        "heapUsed": 459667384,
+        "external": 4159843,
+        "arrayBuffers": 146579
+      },
+      "maxRssKiB": 624616
+    },
+    {
+      "block": 1,
+      "case": "redeclared-fields",
+      "variant": "swc-set-es2018",
+      "parseMs": 193.54700400000007,
+      "constructMs": 112.46642699999995,
+      "methodsMs": 245.33182299999999,
+      "totalMs": 551.3452540000001,
+      "computeMs": 357.79824999999994,
+      "checksum": 1502980832,
+      "inputSha256": "91e4c65d3c6252157fc892e9b2ef6ea952cb3dc69ce2f0ae2dc41f124cff4a41",
+      "inputBytes": 30888734,
+      "retainedInstances": 600000,
+      "lastDigest": "1c61106761c6b6be7ffaa9199ec831bcc4a642722e492cee2a0eeb6d9a0fb214",
+      "warmChecksum": 1853940232,
+      "gcBeforeTiming": true,
+      "memoryBefore": {
+        "rss": 173068288,
+        "heapTotal": 171798528,
+        "heapUsed": 103087960,
+        "external": 4159803,
+        "arrayBuffers": 146579
+      },
+      "memoryAfter": {
+        "rss": 414371840,
+        "heapTotal": 343404544,
+        "heapUsed": 237929240,
+        "external": 4159843,
+        "arrayBuffers": 146579
+      },
+      "maxRssKiB": 404660
+    },
+    {
+      "block": 1,
+      "case": "redeclared-fields",
+      "variant": "swc-default-es2018",
+      "parseMs": 187.06180799999998,
+      "constructMs": 4467.344924,
+      "methodsMs": 198.0978439999999,
+      "totalMs": 4852.504576,
+      "computeMs": 4665.442768,
+      "checksum": 1502980832,
+      "inputSha256": "91e4c65d3c6252157fc892e9b2ef6ea952cb3dc69ce2f0ae2dc41f124cff4a41",
+      "inputBytes": 30888734,
+      "retainedInstances": 600000,
+      "lastDigest": "1c61106761c6b6be7ffaa9199ec831bcc4a642722e492cee2a0eeb6d9a0fb214",
+      "warmChecksum": 1853940232,
+      "gcBeforeTiming": true,
+      "memoryBefore": {
+        "rss": 172347392,
+        "heapTotal": 171274240,
+        "heapUsed": 103121088,
+        "external": 4159803,
+        "arrayBuffers": 146579
+      },
+      "memoryAfter": {
+        "rss": 429510656,
+        "heapTotal": 368570368,
+        "heapUsed": 264318968,
+        "external": 4159843,
+        "arrayBuffers": 146579
+      },
+      "maxRssKiB": 419572
+    },
+    {
+      "block": 1,
+      "case": "redeclared-fields",
+      "variant": "tsc-default-es2018",
+      "parseMs": 230.382141,
+      "constructMs": 150.85636499999998,
+      "methodsMs": 198.0948350000001,
+      "totalMs": 579.333341,
+      "computeMs": 348.9512000000001,
+      "checksum": 1502980832,
+      "inputSha256": "91e4c65d3c6252157fc892e9b2ef6ea952cb3dc69ce2f0ae2dc41f124cff4a41",
+      "inputBytes": 30888734,
+      "retainedInstances": 600000,
+      "lastDigest": "1c61106761c6b6be7ffaa9199ec831bcc4a642722e492cee2a0eeb6d9a0fb214",
+      "warmChecksum": 1853940232,
+      "gcBeforeTiming": true,
+      "memoryBefore": {
+        "rss": 174895104,
+        "heapTotal": 171536384,
+        "heapUsed": 103086264,
+        "external": 4159803,
+        "arrayBuffers": 146579
+      },
+      "memoryAfter": {
+        "rss": 406499328,
+        "heapTotal": 339734528,
+        "heapUsed": 242410048,
+        "external": 4159843,
+        "arrayBuffers": 146579
+      },
+      "maxRssKiB": 396972
+    },
+    {
+      "block": 1,
+      "case": "unique-fields",
+      "variant": "tsc-define-es2018",
+      "parseMs": 304.46861,
+      "constructMs": 6034.576065,
+      "methodsMs": 182.41309,
+      "totalMs": 6521.457765,
+      "computeMs": 6216.989155,
+      "checksum": 640662688,
+      "inputSha256": "91e4c65d3c6252157fc892e9b2ef6ea952cb3dc69ce2f0ae2dc41f124cff4a41",
+      "inputBytes": 30888734,
+      "retainedInstances": 600000,
+      "lastDigest": "02ac8b6e57752dbe33afd58705d0326282cafb8dcb319ea7eb48870527253d73",
+      "warmChecksum": 306393000,
+      "gcBeforeTiming": true,
+      "memoryBefore": {
+        "rss": 185397248,
+        "heapTotal": 175468544,
+        "heapUsed": 106763344,
+        "external": 4159803,
+        "arrayBuffers": 146579
+      },
+      "memoryAfter": {
+        "rss": 647163904,
+        "heapTotal": 585363456,
+        "heapUsed": 471366064,
+        "external": 4159843,
+        "arrayBuffers": 146579
+      },
+      "maxRssKiB": 632124
+    },
+    {
+      "block": 1,
+      "case": "unique-fields",
+      "variant": "tsc-default-es2018",
+      "parseMs": 257.22728299999994,
+      "constructMs": 549.6909939999999,
+      "methodsMs": 231.4246750000002,
+      "totalMs": 1038.342952,
+      "computeMs": 781.1156690000001,
+      "checksum": 640662688,
+      "inputSha256": "91e4c65d3c6252157fc892e9b2ef6ea952cb3dc69ce2f0ae2dc41f124cff4a41",
+      "inputBytes": 30888734,
+      "retainedInstances": 600000,
+      "lastDigest": "02ac8b6e57752dbe33afd58705d0326282cafb8dcb319ea7eb48870527253d73",
+      "warmChecksum": 306393000,
+      "gcBeforeTiming": true,
+      "memoryBefore": {
+        "rss": 179257344,
+        "heapTotal": 174944256,
+        "heapUsed": 106526192,
+        "external": 4159803,
+        "arrayBuffers": 146579
+      },
+      "memoryAfter": {
+        "rss": 611139584,
+        "heapTotal": 543944704,
+        "heapUsed": 447467960,
+        "external": 4159843,
+        "arrayBuffers": 146579
+      },
+      "maxRssKiB": 596816
+    },
+    {
+      "block": 1,
+      "case": "redeclared-fields",
+      "variant": "tsc-define-es2018",
+      "parseMs": 241.43954599999995,
+      "constructMs": 4611.095614,
+      "methodsMs": 185.6751919999997,
+      "totalMs": 5038.210352,
+      "computeMs": 4796.7708059999995,
+      "checksum": 1502980832,
+      "inputSha256": "91e4c65d3c6252157fc892e9b2ef6ea952cb3dc69ce2f0ae2dc41f124cff4a41",
+      "inputBytes": 30888734,
+      "retainedInstances": 600000,
+      "lastDigest": "1c61106761c6b6be7ffaa9199ec831bcc4a642722e492cee2a0eeb6d9a0fb214",
+      "warmChecksum": 1853940232,
+      "gcBeforeTiming": true,
+      "memoryBefore": {
+        "rss": 172417024,
+        "heapTotal": 171274240,
+        "heapUsed": 103130288,
+        "external": 4159803,
+        "arrayBuffers": 146579
+      },
+      "memoryAfter": {
+        "rss": 429973504,
+        "heapTotal": 368046080,
+        "heapUsed": 297018520,
+        "external": 4159843,
+        "arrayBuffers": 146579
+      },
+      "maxRssKiB": 419896
+    },
+    {
+      "block": 2,
+      "case": "unique-fields",
+      "variant": "swc-set-es2018",
+      "parseMs": 261.22367,
+      "constructMs": 742.564214,
+      "methodsMs": 218.8449109999999,
+      "totalMs": 1222.632795,
+      "computeMs": 961.4091249999999,
+      "checksum": 640662688,
+      "inputSha256": "91e4c65d3c6252157fc892e9b2ef6ea952cb3dc69ce2f0ae2dc41f124cff4a41",
+      "inputBytes": 30888734,
+      "retainedInstances": 600000,
+      "lastDigest": "02ac8b6e57752dbe33afd58705d0326282cafb8dcb319ea7eb48870527253d73",
+      "warmChecksum": 306393000,
+      "gcBeforeTiming": true,
+      "memoryBefore": {
+        "rss": 180686848,
+        "heapTotal": 174682112,
+        "heapUsed": 106527392,
+        "external": 4159803,
+        "arrayBuffers": 146579
+      },
+      "memoryAfter": {
+        "rss": 612044800,
+        "heapTotal": 547876864,
+        "heapUsed": 443280088,
+        "external": 4159843,
+        "arrayBuffers": 146579
+      },
+      "maxRssKiB": 597828
+    },
+    {
+      "block": 2,
+      "case": "unique-fields",
+      "variant": "tsc-define-es2018",
+      "parseMs": 210.67294200000003,
+      "constructMs": 5920.1710729999995,
+      "methodsMs": 214.8276050000004,
+      "totalMs": 6345.67162,
+      "computeMs": 6134.998678,
+      "checksum": 640662688,
+      "inputSha256": "91e4c65d3c6252157fc892e9b2ef6ea952cb3dc69ce2f0ae2dc41f124cff4a41",
+      "inputBytes": 30888734,
+      "retainedInstances": 600000,
+      "lastDigest": "02ac8b6e57752dbe33afd58705d0326282cafb8dcb319ea7eb48870527253d73",
+      "warmChecksum": 306393000,
+      "gcBeforeTiming": true,
+      "memoryBefore": {
+        "rss": 185745408,
+        "heapTotal": 175206400,
+        "heapUsed": 106763344,
+        "external": 4159803,
+        "arrayBuffers": 146579
+      },
+      "memoryAfter": {
+        "rss": 646594560,
+        "heapTotal": 584839168,
+        "heapUsed": 471490264,
+        "external": 4159843,
+        "arrayBuffers": 146579
+      },
+      "maxRssKiB": 631440
+    },
+    {
+      "block": 2,
+      "case": "redeclared-fields",
+      "variant": "tsc-default-es2018",
+      "parseMs": 205.87721000000005,
+      "constructMs": 131.034087,
+      "methodsMs": 179.285478,
+      "totalMs": 516.1967750000001,
+      "computeMs": 310.319565,
+      "checksum": 1502980832,
+      "inputSha256": "91e4c65d3c6252157fc892e9b2ef6ea952cb3dc69ce2f0ae2dc41f124cff4a41",
+      "inputBytes": 30888734,
+      "retainedInstances": 600000,
+      "lastDigest": "1c61106761c6b6be7ffaa9199ec831bcc4a642722e492cee2a0eeb6d9a0fb214",
+      "warmChecksum": 1853940232,
+      "gcBeforeTiming": true,
+      "memoryBefore": {
+        "rss": 175022080,
+        "heapTotal": 171536384,
+        "heapUsed": 103086192,
+        "external": 4159803,
+        "arrayBuffers": 146579
+      },
+      "memoryAfter": {
+        "rss": 407543808,
+        "heapTotal": 340258816,
+        "heapUsed": 242430024,
+        "external": 4159843,
+        "arrayBuffers": 146579
+      },
+      "maxRssKiB": 397992
+    },
+    {
+      "block": 2,
+      "case": "redeclared-fields",
+      "variant": "swc-default-es2018",
+      "parseMs": 190.22191800000002,
+      "constructMs": 3768.1081729999996,
+      "methodsMs": 173.4152640000002,
+      "totalMs": 4131.745355,
+      "computeMs": 3941.523437,
+      "checksum": 1502980832,
+      "inputSha256": "91e4c65d3c6252157fc892e9b2ef6ea952cb3dc69ce2f0ae2dc41f124cff4a41",
+      "inputBytes": 30888734,
+      "retainedInstances": 600000,
+      "lastDigest": "1c61106761c6b6be7ffaa9199ec831bcc4a642722e492cee2a0eeb6d9a0fb214",
+      "warmChecksum": 1853940232,
+      "gcBeforeTiming": true,
+      "memoryBefore": {
+        "rss": 172711936,
+        "heapTotal": 171536384,
+        "heapUsed": 103122296,
+        "external": 4159803,
+        "arrayBuffers": 146579
+      },
+      "memoryAfter": {
+        "rss": 429875200,
+        "heapTotal": 368570368,
+        "heapUsed": 264373072,
+        "external": 4159843,
+        "arrayBuffers": 146579
+      },
+      "maxRssKiB": 419800
+    },
+    {
+      "block": 2,
+      "case": "unique-fields",
+      "variant": "swc-default-es2018",
+      "parseMs": 225.04517999999996,
+      "constructMs": 2482.485329,
+      "methodsMs": 189.93570499999987,
+      "totalMs": 2897.466214,
+      "computeMs": 2672.421034,
+      "checksum": 640662688,
+      "inputSha256": "91e4c65d3c6252157fc892e9b2ef6ea952cb3dc69ce2f0ae2dc41f124cff4a41",
+      "inputBytes": 30888734,
+      "retainedInstances": 600000,
+      "lastDigest": "02ac8b6e57752dbe33afd58705d0326282cafb8dcb319ea7eb48870527253d73",
+      "warmChecksum": 306393000,
+      "gcBeforeTiming": true,
+      "memoryBefore": {
+        "rss": 177942528,
+        "heapTotal": 242577408,
+        "heapUsed": 106740664,
+        "external": 4159803,
+        "arrayBuffers": 146579
+      },
+      "memoryAfter": {
+        "rss": 639709184,
+        "heapTotal": 577761280,
+        "heapUsed": 459822424,
+        "external": 4159843,
+        "arrayBuffers": 146579
+      },
+      "maxRssKiB": 624716
+    },
+    {
+      "block": 2,
+      "case": "redeclared-fields",
+      "variant": "swc-set-es2018",
+      "parseMs": 188.46289800000005,
+      "constructMs": 89.91414899999995,
+      "methodsMs": 200.58376999999996,
+      "totalMs": 478.96081699999996,
+      "computeMs": 290.4979189999999,
+      "checksum": 1502980832,
+      "inputSha256": "91e4c65d3c6252157fc892e9b2ef6ea952cb3dc69ce2f0ae2dc41f124cff4a41",
+      "inputBytes": 30888734,
+      "retainedInstances": 600000,
+      "lastDigest": "1c61106761c6b6be7ffaa9199ec831bcc4a642722e492cee2a0eeb6d9a0fb214",
+      "warmChecksum": 1853940232,
+      "gcBeforeTiming": true,
+      "memoryBefore": {
+        "rss": 173084672,
+        "heapTotal": 171274240,
+        "heapUsed": 103087960,
+        "external": 4159803,
+        "arrayBuffers": 146579
+      },
+      "memoryAfter": {
+        "rss": 415961088,
+        "heapTotal": 343142400,
+        "heapUsed": 237925880,
+        "external": 4159843,
+        "arrayBuffers": 146579
+      },
+      "maxRssKiB": 406212
+    },
+    {
+      "block": 2,
+      "case": "redeclared-fields",
+      "variant": "tsc-define-es2018",
+      "parseMs": 209.89455400000003,
+      "constructMs": 4110.792851,
+      "methodsMs": 169.9046269999999,
+      "totalMs": 4490.5920320000005,
+      "computeMs": 4280.697478,
+      "checksum": 1502980832,
+      "inputSha256": "91e4c65d3c6252157fc892e9b2ef6ea952cb3dc69ce2f0ae2dc41f124cff4a41",
+      "inputBytes": 30888734,
+      "retainedInstances": 600000,
+      "lastDigest": "1c61106761c6b6be7ffaa9199ec831bcc4a642722e492cee2a0eeb6d9a0fb214",
+      "warmChecksum": 1853940232,
+      "gcBeforeTiming": true,
+      "memoryBefore": {
+        "rss": 172240896,
+        "heapTotal": 171274240,
+        "heapUsed": 103129384,
+        "external": 4159803,
+        "arrayBuffers": 146579
+      },
+      "memoryAfter": {
+        "rss": 429273088,
+        "heapTotal": 368046080,
+        "heapUsed": 296941808,
+        "external": 4159843,
+        "arrayBuffers": 146579
+      },
+      "maxRssKiB": 419212
+    },
+    {
+      "block": 2,
+      "case": "unique-fields",
+      "variant": "tsc-default-es2018",
+      "parseMs": 211.27543200000002,
+      "constructMs": 710.2332650000001,
+      "methodsMs": 167.7431899999999,
+      "totalMs": 1089.251887,
+      "computeMs": 877.976455,
+      "checksum": 640662688,
+      "inputSha256": "91e4c65d3c6252157fc892e9b2ef6ea952cb3dc69ce2f0ae2dc41f124cff4a41",
+      "inputBytes": 30888734,
+      "retainedInstances": 600000,
+      "lastDigest": "02ac8b6e57752dbe33afd58705d0326282cafb8dcb319ea7eb48870527253d73",
+      "warmChecksum": 306393000,
+      "gcBeforeTiming": true,
+      "memoryBefore": {
+        "rss": 180273152,
+        "heapTotal": 174944256,
+        "heapUsed": 106526200,
+        "external": 4159803,
+        "arrayBuffers": 146579
+      },
+      "memoryAfter": {
+        "rss": 605097984,
+        "heapTotal": 550416384,
+        "heapUsed": 379449800,
+        "external": 4159843,
+        "arrayBuffers": 146579
+      },
+      "maxRssKiB": 595504
+    },
+    {
+      "block": 3,
+      "case": "unique-fields",
+      "variant": "tsc-default-es2018",
+      "parseMs": 250.62517400000002,
+      "constructMs": 558.169886,
+      "methodsMs": 165.79252300000007,
+      "totalMs": 974.5875830000001,
+      "computeMs": 723.9624090000001,
+      "checksum": 640662688,
+      "inputSha256": "91e4c65d3c6252157fc892e9b2ef6ea952cb3dc69ce2f0ae2dc41f124cff4a41",
+      "inputBytes": 30888734,
+      "retainedInstances": 600000,
+      "lastDigest": "02ac8b6e57752dbe33afd58705d0326282cafb8dcb319ea7eb48870527253d73",
+      "warmChecksum": 306393000,
+      "gcBeforeTiming": true,
+      "memoryBefore": {
+        "rss": 181231616,
+        "heapTotal": 175468544,
+        "heapUsed": 106526192,
+        "external": 4159803,
+        "arrayBuffers": 146579
+      },
+      "memoryAfter": {
+        "rss": 615079936,
+        "heapTotal": 544206848,
+        "heapUsed": 447473176,
+        "external": 4159843,
+        "arrayBuffers": 146579
+      },
+      "maxRssKiB": 600664
+    },
+    {
+      "block": 3,
+      "case": "unique-fields",
+      "variant": "tsc-define-es2018",
+      "parseMs": 179.61326900000006,
+      "constructMs": 5764.03791,
+      "methodsMs": 185.29998699999942,
+      "totalMs": 6128.951166,
+      "computeMs": 5949.337896999999,
+      "checksum": 640662688,
+      "inputSha256": "91e4c65d3c6252157fc892e9b2ef6ea952cb3dc69ce2f0ae2dc41f124cff4a41",
+      "inputBytes": 30888734,
+      "retainedInstances": 600000,
+      "lastDigest": "02ac8b6e57752dbe33afd58705d0326282cafb8dcb319ea7eb48870527253d73",
+      "warmChecksum": 306393000,
+      "gcBeforeTiming": true,
+      "memoryBefore": {
+        "rss": 184676352,
+        "heapTotal": 175206400,
+        "heapUsed": 106763576,
+        "external": 4159803,
+        "arrayBuffers": 146579
+      },
+      "memoryAfter": {
+        "rss": 646443008,
+        "heapTotal": 584839168,
+        "heapUsed": 471919080,
+        "external": 4159843,
+        "arrayBuffers": 146579
+      },
+      "maxRssKiB": 631292
+    },
+    {
+      "block": 3,
+      "case": "unique-fields",
+      "variant": "swc-set-es2018",
+      "parseMs": 266.21736000000004,
+      "constructMs": 589.155869,
+      "methodsMs": 203.61051699999985,
+      "totalMs": 1058.9837459999999,
+      "computeMs": 792.7663859999999,
+      "checksum": 640662688,
+      "inputSha256": "91e4c65d3c6252157fc892e9b2ef6ea952cb3dc69ce2f0ae2dc41f124cff4a41",
+      "inputBytes": 30888734,
+      "retainedInstances": 600000,
+      "lastDigest": "02ac8b6e57752dbe33afd58705d0326282cafb8dcb319ea7eb48870527253d73",
+      "warmChecksum": 306393000,
+      "gcBeforeTiming": true,
+      "memoryBefore": {
+        "rss": 175869952,
+        "heapTotal": 174944256,
+        "heapUsed": 106527144,
+        "external": 4159803,
+        "arrayBuffers": 146579
+      },
+      "memoryAfter": {
+        "rss": 618237952,
+        "heapTotal": 548401152,
+        "heapUsed": 443389512,
+        "external": 4159843,
+        "arrayBuffers": 146579
+      },
+      "maxRssKiB": 603876
+    },
+    {
+      "block": 3,
+      "case": "redeclared-fields",
+      "variant": "tsc-default-es2018",
+      "parseMs": 203.201866,
+      "constructMs": 112.69020699999999,
+      "methodsMs": 171.743562,
+      "totalMs": 487.635635,
+      "computeMs": 284.433769,
+      "checksum": 1502980832,
+      "inputSha256": "91e4c65d3c6252157fc892e9b2ef6ea952cb3dc69ce2f0ae2dc41f124cff4a41",
+      "inputBytes": 30888734,
+      "retainedInstances": 600000,
+      "lastDigest": "1c61106761c6b6be7ffaa9199ec831bcc4a642722e492cee2a0eeb6d9a0fb214",
+      "warmChecksum": 1853940232,
+      "gcBeforeTiming": true,
+      "memoryBefore": {
+        "rss": 174755840,
+        "heapTotal": 171536384,
+        "heapUsed": 103086480,
+        "external": 4159803,
+        "arrayBuffers": 146579
+      },
+      "memoryAfter": {
+        "rss": 405966848,
+        "heapTotal": 340258816,
+        "heapUsed": 242345912,
+        "external": 4159843,
+        "arrayBuffers": 146579
+      },
+      "maxRssKiB": 396452
+    },
+    {
+      "block": 3,
+      "case": "redeclared-fields",
+      "variant": "swc-set-es2018",
+      "parseMs": 266.03920800000003,
+      "constructMs": 152.886938,
+      "methodsMs": 250.45918099999994,
+      "totalMs": 669.385327,
+      "computeMs": 403.34611899999993,
+      "checksum": 1502980832,
+      "inputSha256": "91e4c65d3c6252157fc892e9b2ef6ea952cb3dc69ce2f0ae2dc41f124cff4a41",
+      "inputBytes": 30888734,
+      "retainedInstances": 600000,
+      "lastDigest": "1c61106761c6b6be7ffaa9199ec831bcc4a642722e492cee2a0eeb6d9a0fb214",
+      "warmChecksum": 1853940232,
+      "gcBeforeTiming": true,
+      "memoryBefore": {
+        "rss": 172916736,
+        "heapTotal": 171798528,
+        "heapUsed": 103088040,
+        "external": 4159803,
+        "arrayBuffers": 146579
+      },
+      "memoryAfter": {
+        "rss": 412385280,
+        "heapTotal": 343404544,
+        "heapUsed": 237966616,
+        "external": 4159843,
+        "arrayBuffers": 146579
+      },
+      "maxRssKiB": 402720
+    },
+    {
+      "block": 3,
+      "case": "redeclared-fields",
+      "variant": "tsc-define-es2018",
+      "parseMs": 191.112979,
+      "constructMs": 4194.003888,
+      "methodsMs": 263.9703760000002,
+      "totalMs": 4649.087243,
+      "computeMs": 4457.974264,
+      "checksum": 1502980832,
+      "inputSha256": "91e4c65d3c6252157fc892e9b2ef6ea952cb3dc69ce2f0ae2dc41f124cff4a41",
+      "inputBytes": 30888734,
+      "retainedInstances": 600000,
+      "lastDigest": "1c61106761c6b6be7ffaa9199ec831bcc4a642722e492cee2a0eeb6d9a0fb214",
+      "warmChecksum": 1853940232,
+      "gcBeforeTiming": true,
+      "memoryBefore": {
+        "rss": 172703744,
+        "heapTotal": 171798528,
+        "heapUsed": 103129688,
+        "external": 4159803,
+        "arrayBuffers": 146579
+      },
+      "memoryAfter": {
+        "rss": 430129152,
+        "heapTotal": 368308224,
+        "heapUsed": 297047040,
+        "external": 4159843,
+        "arrayBuffers": 146579
+      },
+      "maxRssKiB": 420048
+    },
+    {
+      "block": 3,
+      "case": "unique-fields",
+      "variant": "swc-default-es2018",
+      "parseMs": 213.278638,
+      "constructMs": 2197.3158160000003,
+      "methodsMs": 197.96191599999975,
+      "totalMs": 2608.55637,
+      "computeMs": 2395.277732,
+      "checksum": 640662688,
+      "inputSha256": "91e4c65d3c6252157fc892e9b2ef6ea952cb3dc69ce2f0ae2dc41f124cff4a41",
+      "inputBytes": 30888734,
+      "retainedInstances": 600000,
+      "lastDigest": "02ac8b6e57752dbe33afd58705d0326282cafb8dcb319ea7eb48870527253d73",
+      "warmChecksum": 306393000,
+      "gcBeforeTiming": true,
+      "memoryBefore": {
+        "rss": 177831936,
+        "heapTotal": 242315264,
+        "heapUsed": 106740640,
+        "external": 4159803,
+        "arrayBuffers": 146579
+      },
+      "memoryAfter": {
+        "rss": 639336448,
+        "heapTotal": 577499136,
+        "heapUsed": 459854336,
+        "external": 4159843,
+        "arrayBuffers": 146579
+      },
+      "maxRssKiB": 624352
+    },
+    {
+      "block": 3,
+      "case": "redeclared-fields",
+      "variant": "swc-default-es2018",
+      "parseMs": 247.55252199999995,
+      "constructMs": 3721.544959,
+      "methodsMs": 180.30089300000054,
+      "totalMs": 4149.398374,
+      "computeMs": 3901.8458520000004,
+      "checksum": 1502980832,
+      "inputSha256": "91e4c65d3c6252157fc892e9b2ef6ea952cb3dc69ce2f0ae2dc41f124cff4a41",
+      "inputBytes": 30888734,
+      "retainedInstances": 600000,
+      "lastDigest": "1c61106761c6b6be7ffaa9199ec831bcc4a642722e492cee2a0eeb6d9a0fb214",
+      "warmChecksum": 1853940232,
+      "gcBeforeTiming": true,
+      "memoryBefore": {
+        "rss": 172797952,
+        "heapTotal": 171798528,
+        "heapUsed": 103121088,
+        "external": 4159803,
+        "arrayBuffers": 146579
+      },
+      "memoryAfter": {
+        "rss": 438743040,
+        "heapTotal": 368832512,
+        "heapUsed": 264304008,
+        "external": 4159843,
+        "arrayBuffers": 146579
+      },
+      "maxRssKiB": 428460
+    },
+    {
+      "block": 4,
+      "case": "unique-fields",
+      "variant": "tsc-define-es2018",
+      "parseMs": 177.395753,
+      "constructMs": 5669.508333,
+      "methodsMs": 172.98214800000005,
+      "totalMs": 6019.886234,
+      "computeMs": 5842.490481,
+      "checksum": 640662688,
+      "inputSha256": "91e4c65d3c6252157fc892e9b2ef6ea952cb3dc69ce2f0ae2dc41f124cff4a41",
+      "inputBytes": 30888734,
+      "retainedInstances": 600000,
+      "lastDigest": "02ac8b6e57752dbe33afd58705d0326282cafb8dcb319ea7eb48870527253d73",
+      "warmChecksum": 306393000,
+      "gcBeforeTiming": true,
+      "memoryBefore": {
+        "rss": 184733696,
+        "heapTotal": 175206400,
+        "heapUsed": 106763312,
+        "external": 4159803,
+        "arrayBuffers": 146579
+      },
+      "memoryAfter": {
+        "rss": 646631424,
+        "heapTotal": 585101312,
+        "heapUsed": 471729632,
+        "external": 4159843,
+        "arrayBuffers": 146579
+      },
+      "maxRssKiB": 631604
+    },
+    {
+      "block": 4,
+      "case": "redeclared-fields",
+      "variant": "tsc-define-es2018",
+      "parseMs": 198.09516399999995,
+      "constructMs": 4351.565277,
+      "methodsMs": 168.80615099999977,
+      "totalMs": 4718.466592,
+      "computeMs": 4520.3714279999995,
+      "checksum": 1502980832,
+      "inputSha256": "91e4c65d3c6252157fc892e9b2ef6ea952cb3dc69ce2f0ae2dc41f124cff4a41",
+      "inputBytes": 30888734,
+      "retainedInstances": 600000,
+      "lastDigest": "1c61106761c6b6be7ffaa9199ec831bcc4a642722e492cee2a0eeb6d9a0fb214",
+      "warmChecksum": 1853940232,
+      "gcBeforeTiming": true,
+      "memoryBefore": {
+        "rss": 172425216,
+        "heapTotal": 171274240,
+        "heapUsed": 103129456,
+        "external": 4159803,
+        "arrayBuffers": 146579
+      },
+      "memoryAfter": {
+        "rss": 429719552,
+        "heapTotal": 368046080,
+        "heapUsed": 297008872,
+        "external": 4159843,
+        "arrayBuffers": 146579
+      },
+      "maxRssKiB": 419776
+    },
+    {
+      "block": 4,
+      "case": "unique-fields",
+      "variant": "swc-default-es2018",
+      "parseMs": 199.63069599999994,
+      "constructMs": 2711.5143639999997,
+      "methodsMs": 187.884595,
+      "totalMs": 3099.029655,
+      "computeMs": 2899.398959,
+      "checksum": 640662688,
+      "inputSha256": "91e4c65d3c6252157fc892e9b2ef6ea952cb3dc69ce2f0ae2dc41f124cff4a41",
+      "inputBytes": 30888734,
+      "retainedInstances": 600000,
+      "lastDigest": "02ac8b6e57752dbe33afd58705d0326282cafb8dcb319ea7eb48870527253d73",
+      "warmChecksum": 306393000,
+      "gcBeforeTiming": true,
+      "memoryBefore": {
+        "rss": 178778112,
+        "heapTotal": 242315264,
+        "heapUsed": 106740448,
+        "external": 4159803,
+        "arrayBuffers": 146579
+      },
+      "memoryAfter": {
+        "rss": 640413696,
+        "heapTotal": 576974848,
+        "heapUsed": 459687592,
+        "external": 4159843,
+        "arrayBuffers": 146579
+      },
+      "maxRssKiB": 625660
+    },
+    {
+      "block": 4,
+      "case": "unique-fields",
+      "variant": "swc-set-es2018",
+      "parseMs": 202.579481,
+      "constructMs": 276.23326700000007,
+      "methodsMs": 189.81814699999995,
+      "totalMs": 668.630895,
+      "computeMs": 466.051414,
+      "checksum": 640662688,
+      "inputSha256": "91e4c65d3c6252157fc892e9b2ef6ea952cb3dc69ce2f0ae2dc41f124cff4a41",
+      "inputBytes": 30888734,
+      "retainedInstances": 600000,
+      "lastDigest": "02ac8b6e57752dbe33afd58705d0326282cafb8dcb319ea7eb48870527253d73",
+      "warmChecksum": 306393000,
+      "gcBeforeTiming": true,
+      "memoryBefore": {
+        "rss": 180473856,
+        "heapTotal": 174944256,
+        "heapUsed": 106527392,
+        "external": 4159803,
+        "arrayBuffers": 146579
+      },
+      "memoryAfter": {
+        "rss": 612749312,
+        "heapTotal": 548139008,
+        "heapUsed": 443330744,
+        "external": 4159843,
+        "arrayBuffers": 146579
+      },
+      "maxRssKiB": 598388
+    },
+    {
+      "block": 4,
+      "case": "redeclared-fields",
+      "variant": "tsc-default-es2018",
+      "parseMs": 203.31023500000003,
+      "constructMs": 94.247476,
+      "methodsMs": 171.35934399999996,
+      "totalMs": 468.917055,
+      "computeMs": 265.60681999999997,
+      "checksum": 1502980832,
+      "inputSha256": "91e4c65d3c6252157fc892e9b2ef6ea952cb3dc69ce2f0ae2dc41f124cff4a41",
+      "inputBytes": 30888734,
+      "retainedInstances": 600000,
+      "lastDigest": "1c61106761c6b6be7ffaa9199ec831bcc4a642722e492cee2a0eeb6d9a0fb214",
+      "warmChecksum": 1853940232,
+      "gcBeforeTiming": true,
+      "memoryBefore": {
+        "rss": 173998080,
+        "heapTotal": 172060672,
+        "heapUsed": 103086192,
+        "external": 4159803,
+        "arrayBuffers": 146579
+      },
+      "memoryAfter": {
+        "rss": 406257664,
+        "heapTotal": 339996672,
+        "heapUsed": 242431576,
+        "external": 4159843,
+        "arrayBuffers": 146579
+      },
+      "maxRssKiB": 396736
+    },
+    {
+      "block": 4,
+      "case": "unique-fields",
+      "variant": "tsc-default-es2018",
+      "parseMs": 204.03257699999995,
+      "constructMs": 353.3348490000001,
+      "methodsMs": 169.66105199999993,
+      "totalMs": 727.028478,
+      "computeMs": 522.995901,
+      "checksum": 640662688,
+      "inputSha256": "91e4c65d3c6252157fc892e9b2ef6ea952cb3dc69ce2f0ae2dc41f124cff4a41",
+      "inputBytes": 30888734,
+      "retainedInstances": 600000,
+      "lastDigest": "02ac8b6e57752dbe33afd58705d0326282cafb8dcb319ea7eb48870527253d73",
+      "warmChecksum": 306393000,
+      "gcBeforeTiming": true,
+      "memoryBefore": {
+        "rss": 180793344,
+        "heapTotal": 174682112,
+        "heapUsed": 106526328,
+        "external": 4159803,
+        "arrayBuffers": 146579
+      },
+      "memoryAfter": {
+        "rss": 615690240,
+        "heapTotal": 544206848,
+        "heapUsed": 447479536,
+        "external": 4159843,
+        "arrayBuffers": 146579
+      },
+      "maxRssKiB": 601388
+    },
+    {
+      "block": 4,
+      "case": "redeclared-fields",
+      "variant": "swc-default-es2018",
+      "parseMs": 186.966676,
+      "constructMs": 3870.487627,
+      "methodsMs": 181.76185999999961,
+      "totalMs": 4239.216162999999,
+      "computeMs": 4052.2494869999996,
+      "checksum": 1502980832,
+      "inputSha256": "91e4c65d3c6252157fc892e9b2ef6ea952cb3dc69ce2f0ae2dc41f124cff4a41",
+      "inputBytes": 30888734,
+      "retainedInstances": 600000,
+      "lastDigest": "1c61106761c6b6be7ffaa9199ec831bcc4a642722e492cee2a0eeb6d9a0fb214",
+      "warmChecksum": 1853940232,
+      "gcBeforeTiming": true,
+      "memoryBefore": {
+        "rss": 172691456,
+        "heapTotal": 172060672,
+        "heapUsed": 103121088,
+        "external": 4159803,
+        "arrayBuffers": 146579
+      },
+      "memoryAfter": {
+        "rss": 429723648,
+        "heapTotal": 369094656,
+        "heapUsed": 264290264,
+        "external": 4159843,
+        "arrayBuffers": 146579
+      },
+      "maxRssKiB": 419652
+    },
+    {
+      "block": 4,
+      "case": "redeclared-fields",
+      "variant": "swc-set-es2018",
+      "parseMs": 241.28635699999995,
+      "constructMs": 269.78333,
+      "methodsMs": 305.020753,
+      "totalMs": 816.09044,
+      "computeMs": 574.804083,
+      "checksum": 1502980832,
+      "inputSha256": "91e4c65d3c6252157fc892e9b2ef6ea952cb3dc69ce2f0ae2dc41f124cff4a41",
+      "inputBytes": 30888734,
+      "retainedInstances": 600000,
+      "lastDigest": "1c61106761c6b6be7ffaa9199ec831bcc4a642722e492cee2a0eeb6d9a0fb214",
+      "warmChecksum": 1853940232,
+      "gcBeforeTiming": true,
+      "memoryBefore": {
+        "rss": 173481984,
+        "heapTotal": 171536384,
+        "heapUsed": 103087960,
+        "external": 4159803,
+        "arrayBuffers": 146579
+      },
+      "memoryAfter": {
+        "rss": 415703040,
+        "heapTotal": 343404544,
+        "heapUsed": 237890680,
+        "external": 4159843,
+        "arrayBuffers": 146579
+      },
+      "maxRssKiB": 405960
+    },
+    {
+      "block": 5,
+      "case": "unique-fields",
+      "variant": "swc-set-es2018",
+      "parseMs": 194.28670800000003,
+      "constructMs": 570.210842,
+      "methodsMs": 219.4246290000001,
+      "totalMs": 983.9221790000001,
+      "computeMs": 789.635471,
+      "checksum": 640662688,
+      "inputSha256": "91e4c65d3c6252157fc892e9b2ef6ea952cb3dc69ce2f0ae2dc41f124cff4a41",
+      "inputBytes": 30888734,
+      "retainedInstances": 600000,
+      "lastDigest": "02ac8b6e57752dbe33afd58705d0326282cafb8dcb319ea7eb48870527253d73",
+      "warmChecksum": 306393000,
+      "gcBeforeTiming": true,
+      "memoryBefore": {
+        "rss": 179728384,
+        "heapTotal": 174944256,
+        "heapUsed": 106527320,
+        "external": 4159803,
+        "arrayBuffers": 146579
+      },
+      "memoryAfter": {
+        "rss": 611872768,
+        "heapTotal": 548139008,
+        "heapUsed": 443317856,
+        "external": 4159843,
+        "arrayBuffers": 146579
+      },
+      "maxRssKiB": 597532
+    },
+    {
+      "block": 5,
+      "case": "redeclared-fields",
+      "variant": "tsc-default-es2018",
+      "parseMs": 213.16939100000002,
+      "constructMs": 111.06463999999994,
+      "methodsMs": 187.4746960000001,
+      "totalMs": 511.70872700000007,
+      "computeMs": 298.53933600000005,
+      "checksum": 1502980832,
+      "inputSha256": "91e4c65d3c6252157fc892e9b2ef6ea952cb3dc69ce2f0ae2dc41f124cff4a41",
+      "inputBytes": 30888734,
+      "retainedInstances": 600000,
+      "lastDigest": "1c61106761c6b6be7ffaa9199ec831bcc4a642722e492cee2a0eeb6d9a0fb214",
+      "warmChecksum": 1853940232,
+      "gcBeforeTiming": true,
+      "memoryBefore": {
+        "rss": 174686208,
+        "heapTotal": 171798528,
+        "heapUsed": 103086480,
+        "external": 4159803,
+        "arrayBuffers": 146579
+      },
+      "memoryAfter": {
+        "rss": 405635072,
+        "heapTotal": 339472384,
+        "heapUsed": 242420600,
+        "external": 4159843,
+        "arrayBuffers": 146579
+      },
+      "maxRssKiB": 396128
+    },
+    {
+      "block": 5,
+      "case": "redeclared-fields",
+      "variant": "swc-set-es2018",
+      "parseMs": 213.78853100000003,
+      "constructMs": 127.92806599999994,
+      "methodsMs": 274.5884530000001,
+      "totalMs": 616.30505,
+      "computeMs": 402.516519,
+      "checksum": 1502980832,
+      "inputSha256": "91e4c65d3c6252157fc892e9b2ef6ea952cb3dc69ce2f0ae2dc41f124cff4a41",
+      "inputBytes": 30888734,
+      "retainedInstances": 600000,
+      "lastDigest": "1c61106761c6b6be7ffaa9199ec831bcc4a642722e492cee2a0eeb6d9a0fb214",
+      "warmChecksum": 1853940232,
+      "gcBeforeTiming": true,
+      "memoryBefore": {
+        "rss": 173264896,
+        "heapTotal": 171536384,
+        "heapUsed": 103087960,
+        "external": 4159803,
+        "arrayBuffers": 146579
+      },
+      "memoryAfter": {
+        "rss": 405524480,
+        "heapTotal": 343404544,
+        "heapUsed": 238060360,
+        "external": 4159843,
+        "arrayBuffers": 146579
+      },
+      "maxRssKiB": 396020
+    },
+    {
+      "block": 5,
+      "case": "redeclared-fields",
+      "variant": "tsc-define-es2018",
+      "parseMs": 189.99782400000004,
+      "constructMs": 4274.77429,
+      "methodsMs": 259.4277320000001,
+      "totalMs": 4724.199846,
+      "computeMs": 4534.202022,
+      "checksum": 1502980832,
+      "inputSha256": "91e4c65d3c6252157fc892e9b2ef6ea952cb3dc69ce2f0ae2dc41f124cff4a41",
+      "inputBytes": 30888734,
+      "retainedInstances": 600000,
+      "lastDigest": "1c61106761c6b6be7ffaa9199ec831bcc4a642722e492cee2a0eeb6d9a0fb214",
+      "warmChecksum": 1853940232,
+      "gcBeforeTiming": true,
+      "memoryBefore": {
+        "rss": 172294144,
+        "heapTotal": 171798528,
+        "heapUsed": 103129688,
+        "external": 4159803,
+        "arrayBuffers": 146579
+      },
+      "memoryAfter": {
+        "rss": 429850624,
+        "heapTotal": 368570368,
+        "heapUsed": 297010192,
+        "external": 4159843,
+        "arrayBuffers": 146579
+      },
+      "maxRssKiB": 419904
+    },
+    {
+      "block": 5,
+      "case": "redeclared-fields",
+      "variant": "swc-default-es2018",
+      "parseMs": 186.88469300000003,
+      "constructMs": 3902.3630220000005,
+      "methodsMs": 172.28332199999932,
+      "totalMs": 4261.531037,
+      "computeMs": 4074.6463439999998,
+      "checksum": 1502980832,
+      "inputSha256": "91e4c65d3c6252157fc892e9b2ef6ea952cb3dc69ce2f0ae2dc41f124cff4a41",
+      "inputBytes": 30888734,
+      "retainedInstances": 600000,
+      "lastDigest": "1c61106761c6b6be7ffaa9199ec831bcc4a642722e492cee2a0eeb6d9a0fb214",
+      "warmChecksum": 1853940232,
+      "gcBeforeTiming": true,
+      "memoryBefore": {
+        "rss": 172023808,
+        "heapTotal": 171274240,
+        "heapUsed": 103120640,
+        "external": 4159803,
+        "arrayBuffers": 146579
+      },
+      "memoryAfter": {
+        "rss": 434954240,
+        "heapTotal": 368570368,
+        "heapUsed": 264180984,
+        "external": 4159843,
+        "arrayBuffers": 146579
+      },
+      "maxRssKiB": 424888
+    },
+    {
+      "block": 5,
+      "case": "unique-fields",
+      "variant": "swc-default-es2018",
+      "parseMs": 197.69074999999998,
+      "constructMs": 2317.7698600000003,
+      "methodsMs": 195.80162100000007,
+      "totalMs": 2711.262231,
+      "computeMs": 2513.571481,
+      "checksum": 640662688,
+      "inputSha256": "91e4c65d3c6252157fc892e9b2ef6ea952cb3dc69ce2f0ae2dc41f124cff4a41",
+      "inputBytes": 30888734,
+      "retainedInstances": 600000,
+      "lastDigest": "02ac8b6e57752dbe33afd58705d0326282cafb8dcb319ea7eb48870527253d73",
+      "warmChecksum": 306393000,
+      "gcBeforeTiming": true,
+      "memoryBefore": {
+        "rss": 179089408,
+        "heapTotal": 242315264,
+        "heapUsed": 106740664,
+        "external": 4159803,
+        "arrayBuffers": 146579
+      },
+      "memoryAfter": {
+        "rss": 639545344,
+        "heapTotal": 577499136,
+        "heapUsed": 459714864,
+        "external": 4159843,
+        "arrayBuffers": 146579
+      },
+      "maxRssKiB": 624556
+    },
+    {
+      "block": 5,
+      "case": "unique-fields",
+      "variant": "tsc-default-es2018",
+      "parseMs": 204.503918,
+      "constructMs": 529.483036,
+      "methodsMs": 169.18064800000002,
+      "totalMs": 903.167602,
+      "computeMs": 698.663684,
+      "checksum": 640662688,
+      "inputSha256": "91e4c65d3c6252157fc892e9b2ef6ea952cb3dc69ce2f0ae2dc41f124cff4a41",
+      "inputBytes": 30888734,
+      "retainedInstances": 600000,
+      "lastDigest": "02ac8b6e57752dbe33afd58705d0326282cafb8dcb319ea7eb48870527253d73",
+      "warmChecksum": 306393000,
+      "gcBeforeTiming": true,
+      "memoryBefore": {
+        "rss": 203026432,
+        "heapTotal": 245985280,
+        "heapUsed": 106526152,
+        "external": 4159803,
+        "arrayBuffers": 146579
+      },
+      "memoryAfter": {
+        "rss": 589426688,
+        "heapTotal": 521924608,
+        "heapUsed": 447473960,
+        "external": 4159843,
+        "arrayBuffers": 146579
+      },
+      "maxRssKiB": 575740
+    },
+    {
+      "block": 5,
+      "case": "unique-fields",
+      "variant": "tsc-define-es2018",
+      "parseMs": 177.91121999999996,
+      "constructMs": 5745.980767999999,
+      "methodsMs": 200.76802600000065,
+      "totalMs": 6124.660014,
+      "computeMs": 5946.748794,
+      "checksum": 640662688,
+      "inputSha256": "91e4c65d3c6252157fc892e9b2ef6ea952cb3dc69ce2f0ae2dc41f124cff4a41",
+      "inputBytes": 30888734,
+      "retainedInstances": 600000,
+      "lastDigest": "02ac8b6e57752dbe33afd58705d0326282cafb8dcb319ea7eb48870527253d73",
+      "warmChecksum": 306393000,
+      "gcBeforeTiming": true,
+      "memoryBefore": {
+        "rss": 186118144,
+        "heapTotal": 175206400,
+        "heapUsed": 106763272,
+        "external": 4159803,
+        "arrayBuffers": 146579
+      },
+      "memoryAfter": {
+        "rss": 646836224,
+        "heapTotal": 585363456,
+        "heapUsed": 471568480,
+        "external": 4159843,
+        "arrayBuffers": 146579
+      },
+      "maxRssKiB": 631676
+    },
+    {
+      "block": 6,
+      "case": "unique-fields",
+      "variant": "swc-default-es2018",
+      "parseMs": 243.87891100000002,
+      "constructMs": 2486.6923399999996,
+      "methodsMs": 200.41473200000019,
+      "totalMs": 2930.985983,
+      "computeMs": 2687.107072,
+      "checksum": 640662688,
+      "inputSha256": "91e4c65d3c6252157fc892e9b2ef6ea952cb3dc69ce2f0ae2dc41f124cff4a41",
+      "inputBytes": 30888734,
+      "retainedInstances": 600000,
+      "lastDigest": "02ac8b6e57752dbe33afd58705d0326282cafb8dcb319ea7eb48870527253d73",
+      "warmChecksum": 306393000,
+      "gcBeforeTiming": true,
+      "memoryBefore": {
+        "rss": 178171904,
+        "heapTotal": 242053120,
+        "heapUsed": 106740376,
+        "external": 4159803,
+        "arrayBuffers": 146579
+      },
+      "memoryAfter": {
+        "rss": 639676416,
+        "heapTotal": 577499136,
+        "heapUsed": 459844592,
+        "external": 4159843,
+        "arrayBuffers": 146579
+      },
+      "maxRssKiB": 624684
+    },
+    {
+      "block": 6,
+      "case": "redeclared-fields",
+      "variant": "swc-set-es2018",
+      "parseMs": 183.39716999999996,
+      "constructMs": 86.18893100000003,
+      "methodsMs": 198.97931700000004,
+      "totalMs": 468.565418,
+      "computeMs": 285.16824800000006,
+      "checksum": 1502980832,
+      "inputSha256": "91e4c65d3c6252157fc892e9b2ef6ea952cb3dc69ce2f0ae2dc41f124cff4a41",
+      "inputBytes": 30888734,
+      "retainedInstances": 600000,
+      "lastDigest": "1c61106761c6b6be7ffaa9199ec831bcc4a642722e492cee2a0eeb6d9a0fb214",
+      "warmChecksum": 1853940232,
+      "gcBeforeTiming": true,
+      "memoryBefore": {
+        "rss": 173604864,
+        "heapTotal": 171274240,
+        "heapUsed": 103088032,
+        "external": 4159803,
+        "arrayBuffers": 146579
+      },
+      "memoryAfter": {
+        "rss": 406126592,
+        "heapTotal": 343142400,
+        "heapUsed": 237877728,
+        "external": 4159843,
+        "arrayBuffers": 146579
+      },
+      "maxRssKiB": 396736
+    },
+    {
+      "block": 6,
+      "case": "unique-fields",
+      "variant": "tsc-define-es2018",
+      "parseMs": 320.54832799999997,
+      "constructMs": 5900.189729,
+      "methodsMs": 181.65345400000024,
+      "totalMs": 6402.391511000001,
+      "computeMs": 6081.843183000001,
+      "checksum": 640662688,
+      "inputSha256": "91e4c65d3c6252157fc892e9b2ef6ea952cb3dc69ce2f0ae2dc41f124cff4a41",
+      "inputBytes": 30888734,
+      "retainedInstances": 600000,
+      "lastDigest": "02ac8b6e57752dbe33afd58705d0326282cafb8dcb319ea7eb48870527253d73",
+      "warmChecksum": 306393000,
+      "gcBeforeTiming": true,
+      "memoryBefore": {
+        "rss": 185819136,
+        "heapTotal": 175206400,
+        "heapUsed": 106763344,
+        "external": 4159803,
+        "arrayBuffers": 146579
+      },
+      "memoryAfter": {
+        "rss": 646406144,
+        "heapTotal": 585625600,
+        "heapUsed": 471739568,
+        "external": 4159843,
+        "arrayBuffers": 146579
+      },
+      "maxRssKiB": 631256
+    },
+    {
+      "block": 6,
+      "case": "redeclared-fields",
+      "variant": "swc-default-es2018",
+      "parseMs": 306.93635600000005,
+      "constructMs": 3996.6601349999996,
+      "methodsMs": 177.9447250000003,
+      "totalMs": 4481.541216,
+      "computeMs": 4174.60486,
+      "checksum": 1502980832,
+      "inputSha256": "91e4c65d3c6252157fc892e9b2ef6ea952cb3dc69ce2f0ae2dc41f124cff4a41",
+      "inputBytes": 30888734,
+      "retainedInstances": 600000,
+      "lastDigest": "1c61106761c6b6be7ffaa9199ec831bcc4a642722e492cee2a0eeb6d9a0fb214",
+      "warmChecksum": 1853940232,
+      "gcBeforeTiming": true,
+      "memoryBefore": {
+        "rss": 172437504,
+        "heapTotal": 171274240,
+        "heapUsed": 103120848,
+        "external": 4159803,
+        "arrayBuffers": 146579
+      },
+      "memoryAfter": {
+        "rss": 429600768,
+        "heapTotal": 368570368,
+        "heapUsed": 264289640,
+        "external": 4159843,
+        "arrayBuffers": 146579
+      },
+      "maxRssKiB": 419532
+    },
+    {
+      "block": 6,
+      "case": "redeclared-fields",
+      "variant": "tsc-define-es2018",
+      "parseMs": 203.72291799999994,
+      "constructMs": 4344.092852000001,
+      "methodsMs": 194.11271099999976,
+      "totalMs": 4741.928481,
+      "computeMs": 4538.205563,
+      "checksum": 1502980832,
+      "inputSha256": "91e4c65d3c6252157fc892e9b2ef6ea952cb3dc69ce2f0ae2dc41f124cff4a41",
+      "inputBytes": 30888734,
+      "retainedInstances": 600000,
+      "lastDigest": "1c61106761c6b6be7ffaa9199ec831bcc4a642722e492cee2a0eeb6d9a0fb214",
+      "warmChecksum": 1853940232,
+      "gcBeforeTiming": true,
+      "memoryBefore": {
+        "rss": 173481984,
+        "heapTotal": 171274240,
+        "heapUsed": 103130888,
+        "external": 4159803,
+        "arrayBuffers": 146579
+      },
+      "memoryAfter": {
+        "rss": 430120960,
+        "heapTotal": 368046080,
+        "heapUsed": 297042128,
+        "external": 4159843,
+        "arrayBuffers": 146579
+      },
+      "maxRssKiB": 420040
+    },
+    {
+      "block": 6,
+      "case": "unique-fields",
+      "variant": "tsc-default-es2018",
+      "parseMs": 242.041579,
+      "constructMs": 838.6359259999999,
+      "methodsMs": 292.072621,
+      "totalMs": 1372.750126,
+      "computeMs": 1130.708547,
+      "checksum": 640662688,
+      "inputSha256": "91e4c65d3c6252157fc892e9b2ef6ea952cb3dc69ce2f0ae2dc41f124cff4a41",
+      "inputBytes": 30888734,
+      "retainedInstances": 600000,
+      "lastDigest": "02ac8b6e57752dbe33afd58705d0326282cafb8dcb319ea7eb48870527253d73",
+      "warmChecksum": 306393000,
+      "gcBeforeTiming": true,
+      "memoryBefore": {
+        "rss": 202846208,
+        "heapTotal": 246509568,
+        "heapUsed": 106526328,
+        "external": 4159803,
+        "arrayBuffers": 146579
+      },
+      "memoryAfter": {
+        "rss": 583741440,
+        "heapTotal": 520351744,
+        "heapUsed": 447469048,
+        "external": 4159843,
+        "arrayBuffers": 146579
+      },
+      "maxRssKiB": 570060
+    },
+    {
+      "block": 6,
+      "case": "unique-fields",
+      "variant": "swc-set-es2018",
+      "parseMs": 332.68375000000003,
+      "constructMs": 473.30418099999986,
+      "methodsMs": 266.62065800000005,
+      "totalMs": 1072.608589,
+      "computeMs": 739.9248389999999,
+      "checksum": 640662688,
+      "inputSha256": "91e4c65d3c6252157fc892e9b2ef6ea952cb3dc69ce2f0ae2dc41f124cff4a41",
+      "inputBytes": 30888734,
+      "retainedInstances": 600000,
+      "lastDigest": "02ac8b6e57752dbe33afd58705d0326282cafb8dcb319ea7eb48870527253d73",
+      "warmChecksum": 306393000,
+      "gcBeforeTiming": true,
+      "memoryBefore": {
+        "rss": 179154944,
+        "heapTotal": 174682112,
+        "heapUsed": 106527296,
+        "external": 4159803,
+        "arrayBuffers": 146579
+      },
+      "memoryAfter": {
+        "rss": 615362560,
+        "heapTotal": 547876864,
+        "heapUsed": 443186328,
+        "external": 4159843,
+        "arrayBuffers": 146579
+      },
+      "maxRssKiB": 600940
+    },
+    {
+      "block": 6,
+      "case": "redeclared-fields",
+      "variant": "tsc-default-es2018",
+      "parseMs": 215.017512,
+      "constructMs": 96.19759399999998,
+      "methodsMs": 186.13347,
+      "totalMs": 497.348576,
+      "computeMs": 282.33106399999997,
+      "checksum": 1502980832,
+      "inputSha256": "91e4c65d3c6252157fc892e9b2ef6ea952cb3dc69ce2f0ae2dc41f124cff4a41",
+      "inputBytes": 30888734,
+      "retainedInstances": 600000,
+      "lastDigest": "1c61106761c6b6be7ffaa9199ec831bcc4a642722e492cee2a0eeb6d9a0fb214",
+      "warmChecksum": 1853940232,
+      "gcBeforeTiming": true,
+      "memoryBefore": {
+        "rss": 173854720,
+        "heapTotal": 171798528,
+        "heapUsed": 103086664,
+        "external": 4159803,
+        "arrayBuffers": 146579
+      },
+      "memoryAfter": {
+        "rss": 405852160,
+        "heapTotal": 339996672,
+        "heapUsed": 242427248,
+        "external": 4159843,
+        "arrayBuffers": 146579
+      },
+      "maxRssKiB": 396340
+    }
+  ],
+  "summary": [
+    {
+      "case": "unique-fields",
+      "variant": "tsc-default-es2018",
+      "parseMs": {
+        "n": 7,
+        "mean": 258.68713099999997,
+        "sd": 83.45748225659564,
+        "se": 31.543963299791102,
+        "ci95": [
+          181.50183337423206,
+          335.87242862576784
+        ],
+        "median": 242.041579,
+        "min": 204.03257699999995,
+        "max": 441.10395399999993
+      },
+      "constructMs": {
+        "n": 7,
+        "mean": 564.7363388571429,
+        "sd": 165.9485155693406,
+        "se": 62.72264323382936,
+        "ci95": [
+          411.25955980224086,
+          718.2131179120449
+        ],
+        "median": 549.6909939999999,
+        "min": 353.3348490000001,
+        "max": 838.6359259999999
+      },
+      "methodsMs": {
+        "n": 7,
+        "mean": 198.48620742857142,
+        "sd": 47.55987704236347,
+        "se": 17.97594386270055,
+        "ci95": [
+          154.5006573580187,
+          242.47175749912412
+        ],
+        "median": 169.66105199999993,
+        "min": 165.79252300000007,
+        "max": 292.072621
+      },
+      "computeMs": {
+        "n": 7,
+        "mean": 763.2225462857143,
+        "sd": 198.4590229664901,
+        "se": 75.01046002945554,
+        "ci95": [
+          579.6785626906777,
+          946.7665298807509
+        ],
+        "median": 723.9624090000001,
+        "min": 522.995901,
+        "max": 1130.708547
+      },
+      "totalMs": {
+        "n": 7,
+        "mean": 1021.9096772857141,
+        "sd": 196.5880922593556,
+        "se": 74.30331469069668,
+        "ci95": [
+          840.0960160004661,
+          1203.7233385709621
+        ],
+        "median": 1038.342952,
+        "min": 727.028478,
+        "max": 1372.750126
+      }
+    },
+    {
+      "case": "unique-fields",
+      "variant": "swc-default-es2018",
+      "parseMs": {
+        "n": 7,
+        "mean": 239.49115014285712,
+        "sd": 61.68903386928213,
+        "se": 23.31626317685159,
+        "ci95": [
+          182.43830945438407,
+          296.5439908313302
+        ],
+        "median": 222.20692300000007,
+        "min": 197.69074999999998,
+        "max": 374.706953
+      },
+      "constructMs": {
+        "n": 7,
+        "mean": 2462.555232714286,
+        "sd": 193.4881068953908,
+        "se": 73.13163035626941,
+        "ci95": [
+          2283.608579712579,
+          2641.501885715993
+        ],
+        "median": 2482.485329,
+        "min": 2197.3158160000003,
+        "max": 2711.5143639999997
+      },
+      "methodsMs": {
+        "n": 7,
+        "mean": 200.4196268571429,
+        "sd": 12.090620338606449,
+        "se": 4.56982494463603,
+        "ci95": [
+          189.2376680431176,
+          211.6015856711682
+        ],
+        "median": 197.96191599999975,
+        "min": 187.884595,
+        "max": 223.52238100000022
+      },
+      "computeMs": {
+        "n": 7,
+        "mean": 2662.9748595714286,
+        "sd": 196.10626891793652,
+        "se": 74.12120258537367,
+        "ci95": [
+          2481.606810554906,
+          2844.342908587951
+        ],
+        "median": 2672.421034,
+        "min": 2395.277732,
+        "max": 2922.771055
+      },
+      "totalMs": {
+        "n": 7,
+        "mean": 2902.4660097142855,
+        "sd": 236.4132394058002,
+        "se": 89.35580544441754,
+        "ci95": [
+          2683.82023041669,
+          3121.1117890118812
+        ],
+        "median": 2897.466214,
+        "min": 2608.55637,
+        "max": 3297.478008
+      }
+    },
+    {
+      "case": "unique-fields",
+      "variant": "swc-set-es2018",
+      "parseMs": {
+        "n": 7,
+        "mean": 262.1424941428572,
+        "sd": 54.82121475716694,
+        "se": 20.720471545418274,
+        "ci95": [
+          211.44132676006492,
+          312.84366152564945
+        ],
+        "median": 261.22367,
+        "min": 194.28670800000003,
+        "max": 332.68375000000003
+      },
+      "constructMs": {
+        "n": 7,
+        "mean": 519.0970892857143,
+        "sd": 166.18428979104723,
+        "se": 62.81175751328586,
+        "ci95": [
+          365.4022554443169,
+          672.7919231271118
+        ],
+        "median": 570.210842,
+        "min": 276.23326700000007,
+        "max": 742.564214
+      },
+      "methodsMs": {
+        "n": 7,
+        "mean": 220.15829971428568,
+        "sd": 23.998337188775928,
+        "se": 9.070518868653433,
+        "ci95": [
+          197.96353959985848,
+          242.35305982871287
+        ],
+        "median": 218.8449109999999,
+        "min": 189.81814699999995,
+        "max": 266.62065800000005
+      },
+      "computeMs": {
+        "n": 7,
+        "mean": 739.255389,
+        "sd": 169.46644347584248,
+        "se": 64.05229500109479,
+        "ci95": [
+          582.5250692780731,
+          895.9857087219269
+        ],
+        "median": 789.635471,
+        "min": 466.051414,
+        "max": 961.4091249999999
+      },
+      "totalMs": {
+        "n": 7,
+        "mean": 1001.397883142857,
+        "sd": 198.83263881927724,
+        "se": 75.15167354836213,
+        "ci95": [
+          817.5083625148866,
+          1185.2874037708275
+        ],
+        "median": 1058.9837459999999,
+        "min": 668.630895,
+        "max": 1222.632795
+      }
+    },
+    {
+      "case": "unique-fields",
+      "variant": "tsc-define-es2018",
+      "parseMs": {
+        "n": 7,
+        "mean": 227.40770914285713,
+        "sd": 60.78241208710459,
+        "se": 22.97359235273217,
+        "ci95": [
+          171.1933537549138,
+          283.62206453080046
+        ],
+        "median": 210.67294200000003,
+        "min": 177.395753,
+        "max": 320.54832799999997
+      },
+      "constructMs": {
+        "n": 7,
+        "mean": 5867.889047571428,
+        "sd": 145.17063469370163,
+        "se": 54.86934243841997,
+        "ci95": [
+          5733.628603302281,
+          6002.149491840575
+        ],
+        "median": 5900.189729,
+        "min": 5669.508333,
+        "max": 6040.759454999999
+      },
+      "methodsMs": {
+        "n": 7,
+        "mean": 188.1484914285715,
+        "sd": 14.527005874872136,
+        "se": 5.490692119897995,
+        "ci95": [
+          174.7132518102008,
+          201.5837310469422
+        ],
+        "median": 182.41309,
+        "min": 172.98214800000005,
+        "max": 214.8276050000004
+      },
+      "computeMs": {
+        "n": 7,
+        "mean": 6056.037538999999,
+        "sd": 146.38614993381273,
+        "se": 55.328764015583246,
+        "ci95": [
+          5920.652930629086,
+          6191.422147370912
+        ],
+        "median": 6081.843183000001,
+        "min": 5842.490481,
+        "max": 6219.854584999999
+      },
+      "totalMs": {
+        "n": 7,
+        "mean": 6283.445248142858,
+        "sd": 190.6433597591495,
+        "se": 72.05641700407546,
+        "ci95": [
+          6107.129547434988,
+          6459.760948850728
+        ],
+        "median": 6345.67162,
+        "min": 6019.886234,
+        "max": 6521.457765
+      }
+    },
+    {
+      "case": "redeclared-fields",
+      "variant": "tsc-default-es2018",
+      "parseMs": {
+        "n": 7,
+        "mean": 213.974411,
+        "sd": 11.048304284430731,
+        "se": 4.175866506510449,
+        "ci95": [
+          203.7564337570256,
+          224.1923882429744
+        ],
+        "median": 213.16939100000002,
+        "min": 203.201866,
+        "max": 230.382141
+      },
+      "constructMs": {
+        "n": 7,
+        "mean": 115.0079477142857,
+        "sd": 19.934092935996787,
+        "se": 7.534378931470984,
+        "ci95": [
+          96.57198661694464,
+          133.44390881162678
+        ],
+        "median": 111.06463999999994,
+        "min": 94.247476,
+        "max": 150.85636499999998
+      },
+      "methodsMs": {
+        "n": 7,
+        "mean": 183.6476032857143,
+        "sd": 10.016939179591217,
+        "se": 3.786047138179675,
+        "ci95": [
+          174.38347967485782,
+          192.91172689657077
+        ],
+        "median": 186.13347,
+        "min": 171.35934399999996,
+        "max": 198.0948350000001
+      },
+      "computeMs": {
+        "n": 7,
+        "mean": 298.65555099999995,
+        "sd": 26.551050045266233,
+        "se": 10.03535363820067,
+        "ci95": [
+          274.09992525371075,
+          323.21117674628914
+        ],
+        "median": 298.53933600000005,
+        "min": 265.60681999999997,
+        "max": 348.9512000000001
+      },
+      "totalMs": {
+        "n": 7,
+        "mean": 512.629962,
+        "sd": 35.22850812984654,
+        "se": 13.315124510198723,
+        "ci95": [
+          480.04902603845414,
+          545.2108979615458
+        ],
+        "median": 511.70872700000007,
+        "min": 468.917055,
+        "max": 579.333341
+      }
+    },
+    {
+      "case": "redeclared-fields",
+      "variant": "swc-default-es2018",
+      "parseMs": {
+        "n": 7,
+        "mean": 217.84002342857144,
+        "sd": 45.54201162195311,
+        "se": 17.213262422471608,
+        "ci95": [
+          175.72068761265268,
+          259.9593592444902
+        ],
+        "median": 190.22191800000002,
+        "min": 186.88469300000003,
+        "max": 306.93635600000005
+      },
+      "constructMs": {
+        "n": 7,
+        "mean": 3951.9454391428567,
+        "sd": 246.24867475833383,
+        "se": 93.07325058425424,
+        "ci95": [
+          3724.203399277152,
+          4179.687479008561
+        ],
+        "median": 3902.3630220000005,
+        "min": 3721.544959,
+        "max": 4467.344924
+      },
+      "methodsMs": {
+        "n": 7,
+        "mean": 183.7230999999999,
+        "sd": 11.80561770953159,
+        "se": 4.462104076131507,
+        "ci95": [
+          172.8047246557183,
+          194.6414753442815
+        ],
+        "median": 180.30089300000054,
+        "min": 172.28332199999932,
+        "max": 202.25779199999943
+      },
+      "computeMs": {
+        "n": 7,
+        "mean": 4135.668539142857,
+        "sd": 253.38977410218416,
+        "se": 95.77233243445916,
+        "ci95": [
+          3901.3220839110677,
+          4370.014994374647
+        ],
+        "median": 4074.6463439999998,
+        "min": 3901.8458520000004,
+        "max": 4665.442768
+      },
+      "totalMs": {
+        "n": 7,
+        "mean": 4353.508562571428,
+        "sd": 250.92430750213708,
+        "se": 94.84047365025052,
+        "ci95": [
+          4121.442283642177,
+          4585.574841500679
+        ],
+        "median": 4261.531037,
+        "min": 4131.745355,
+        "max": 4852.504576
+      }
+    },
+    {
+      "case": "redeclared-fields",
+      "variant": "swc-set-es2018",
+      "parseMs": {
+        "n": 7,
+        "mean": 214.5179875714286,
+        "sd": 30.16348034275315,
+        "se": 11.400723951872878,
+        "ci95": [
+          186.6214210236113,
+          242.41455411924588
+        ],
+        "median": 213.78853100000003,
+        "min": 183.39716999999996,
+        "max": 266.03920800000003
+      },
+      "constructMs": {
+        "n": 7,
+        "mean": 135.20458757142856,
+        "sd": 63.545908328857934,
+        "se": 24.01809575340945,
+        "ci95": [
+          76.43442443395821,
+          193.9747507088989
+        ],
+        "median": 112.46642699999995,
+        "min": 86.18893100000003,
+        "max": 269.78333
+      },
+      "methodsMs": {
+        "n": 7,
+        "mean": 242.06897971428572,
+        "sd": 39.13161864941517,
+        "se": 14.790361620824251,
+        "ci95": [
+          205.87826858371528,
+          278.25969084485615
+        ],
+        "median": 245.33182299999999,
+        "min": 198.97931700000004,
+        "max": 305.020753
+      },
+      "computeMs": {
+        "n": 7,
+        "mean": 377.2735672857143,
+        "sd": 99.39583612191389,
+        "se": 37.56809481913069,
+        "ci95": [
+          285.3477508532917,
+          469.1993837181369
+        ],
+        "median": 357.79824999999994,
+        "min": 285.16824800000006,
+        "max": 574.804083
+      },
+      "totalMs": {
+        "n": 7,
+        "mean": 591.7915548571428,
+        "sd": 121.77394450248019,
+        "se": 46.02622476013481,
+        "ci95": [
+          479.16944003477937,
+          704.4136696795064
+        ],
+        "median": 551.3452540000001,
+        "min": 468.565418,
+        "max": 816.09044
+      }
+    },
+    {
+      "case": "redeclared-fields",
+      "variant": "tsc-define-es2018",
+      "parseMs": {
+        "n": 7,
+        "mean": 210.0454722857143,
+        "sd": 20.837685953850272,
+        "se": 7.875904990278794,
+        "ci95": [
+          190.7738270276511,
+          229.31711754377753
+        ],
+        "median": 203.72291799999994,
+        "min": 189.99782400000004,
+        "max": 241.43954599999995
+      },
+      "constructMs": {
+        "n": 7,
+        "mean": 4420.060769000001,
+        "sd": 320.6296174760216,
+        "se": 121.18660440047462,
+        "ci95": [
+          4123.527830510031,
+          4716.59370748997
+        ],
+        "median": 4344.092852000001,
+        "min": 4110.792851,
+        "max": 5054.100611
+      },
+      "methodsMs": {
+        "n": 7,
+        "mean": 205.80100985714282,
+        "sd": 39.80915659710153,
+        "se": 15.04644689416528,
+        "ci95": [
+          168.98368063636764,
+          242.618339077918
+        ],
+        "median": 194.11271099999976,
+        "min": 168.80615099999977,
+        "max": 263.9703760000002
+      },
+      "computeMs": {
+        "n": 7,
+        "mean": 4625.861778857143,
+        "sd": 315.38680862717604,
+        "se": 119.20500891683258,
+        "ci95": [
+          4334.177629839985,
+          4917.545927874301
+        ],
+        "median": 4534.202022,
+        "min": 4280.697478,
+        "max": 5252.810891
+      },
+      "totalMs": {
+        "n": 7,
+        "mean": 4835.907251142858,
+        "sd": 330.78923985307614,
+        "se": 125.02658071819079,
+        "ci95": [
+          4529.978229093508,
+          5141.836273192207
+        ],
+        "median": 4724.199846,
+        "min": 4490.5920320000005,
+        "max": 5488.866212000001
+      }
+    }
+  ],
+  "comparisons": [
+    {
+      "case": "unique-fields",
+      "variant": "swc-default-es2018",
+      "baseline": "tsc-default-es2018",
+      "ratioOfTotalMeans": 2.840237326476349,
+      "ratioOfConstructMeans": 4.360539712563495,
+      "pairedTotalDifferenceMs": {
+        "n": 7,
+        "mean": 1880.5563324285717,
+        "sd": 309.3170941636658,
+        "se": 116.91087248831545,
+        "ci95": [
+          1594.485733026163,
+          2166.6269318309805
+        ],
+        "median": 1808.0946290000002,
+        "min": 1558.2358570000001,
+        "max": 2372.001177
+      },
+      "pairedConstructDifferenceMs": {
+        "n": 7,
+        "mean": 1897.8188938571427,
+        "sd": 297.30671942107745,
+        "se": 112.37137752808971,
+        "ci95": [
+          1622.856038470465,
+          2172.7817492438207
+        ],
+        "median": 1788.2868240000003,
+        "min": 1639.1459300000001,
+        "max": 2358.179515
+      }
+    },
+    {
+      "case": "unique-fields",
+      "variant": "swc-set-es2018",
+      "baseline": "tsc-default-es2018",
+      "ratioOfTotalMeans": 0.9799279773948923,
+      "ratioOfConstructMeans": 0.9191848541856034,
+      "pairedTotalDifferenceMs": {
+        "n": 7,
+        "mean": -20.51179414285712,
+        "sd": 181.67417456947828,
+        "se": 68.6663836505392,
+        "ci95": [
+          -188.53238206267415,
+          147.5087937769599
+        ],
+        "median": 80.75457700000015,
+        "min": -300.14153699999997,
+        "max": 148.68039599999997
+      },
+      "pairedConstructDifferenceMs": {
+        "n": 7,
+        "mean": -45.639249571428586,
+        "sd": 154.07583487364207,
+        "se": 58.23519173147284,
+        "ci95": [
+          -188.13563036442667,
+          96.85713122156949
+        ],
+        "median": 30.985983000000033,
+        "min": -365.33174500000007,
+        "max": 92.40806600000008
+      }
+    },
+    {
+      "case": "unique-fields",
+      "variant": "tsc-define-es2018",
+      "baseline": "tsc-default-es2018",
+      "ratioOfTotalMeans": 6.148728589039557,
+      "ratioOfConstructMeans": 10.390493127193261,
+      "pairedTotalDifferenceMs": {
+        "n": 7,
+        "mean": 5261.535570857143,
+        "sd": 149.56310826738826,
+        "se": 56.5295413979054,
+        "ci95": [
+          5123.212766079014,
+          5399.858375635273
+        ],
+        "median": 5256.419733000001,
+        "min": 5029.641385000001,
+        "max": 5483.114813
+      },
+      "pairedConstructDifferenceMs": {
+        "n": 7,
+        "mean": 5303.152708714285,
+        "sd": 192.44256716531672,
+        "se": 72.73645348318175,
+        "ci95": [
+          5125.173018686577,
+          5481.132398741993
+        ],
+        "median": 5216.497732,
+        "min": 5061.553803,
+        "max": 5627.153038999999
+      }
+    },
+    {
+      "case": "redeclared-fields",
+      "variant": "swc-default-es2018",
+      "baseline": "tsc-default-es2018",
+      "ratioOfTotalMeans": 8.492497289051217,
+      "ratioOfConstructMeans": 34.362368146596936,
+      "pairedTotalDifferenceMs": {
+        "n": 7,
+        "mean": 3840.8786005714287,
+        "sd": 224.95754574596174,
+        "se": 85.02596022732155,
+        "ci95": [
+          3632.8275708485407,
+          4048.9296302943167
+        ],
+        "median": 3770.2991079999993,
+        "min": 3615.5485799999997,
+        "max": 4273.171235
+      },
+      "pairedConstructDifferenceMs": {
+        "n": 7,
+        "mean": 3836.937491428572,
+        "sd": 235.16525985922246,
+        "se": 88.88411351276899,
+        "ci95": [
+          3619.445900708548,
+          4054.4290821485956
+        ],
+        "median": 3791.2983820000004,
+        "min": 3608.8547519999997,
+        "max": 4316.488559
+      }
+    },
+    {
+      "case": "redeclared-fields",
+      "variant": "swc-set-es2018",
+      "baseline": "tsc-default-es2018",
+      "ratioOfTotalMeans": 1.1544224854674858,
+      "ratioOfConstructMeans": 1.175610818717654,
+      "pairedTotalDifferenceMs": {
+        "n": 7,
+        "mean": 79.16159285714285,
+        "sd": 143.6714014961337,
+        "se": 54.30268555298328,
+        "ci95": [
+          -53.71229196357841,
+          212.0354776778641
+        ],
+        "median": 14.618953000000033,
+        "min": -37.23595800000015,
+        "max": 347.17338499999994
+      },
+      "pairedConstructDifferenceMs": {
+        "n": 7,
+        "mean": 20.196639857142845,
+        "sd": 74.30271628213482,
+        "se": 28.083787002731214,
+        "ci95": [
+          -48.521911380799935,
+          88.91519109508562
+        ],
+        "median": -1.7009930000000395,
+        "min": -41.11993800000005,
+        "max": 175.53585399999997
+      }
+    },
+    {
+      "case": "redeclared-fields",
+      "variant": "tsc-define-es2018",
+      "baseline": "tsc-default-es2018",
+      "ratioOfTotalMeans": 9.433524393064754,
+      "ratioOfConstructMeans": 38.43265493251614,
+      "pairedTotalDifferenceMs": {
+        "n": 7,
+        "mean": 4323.277289142857,
+        "sd": 315.6072636510816,
+        "se": 119.2883330837653,
+        "ci95": [
+          4031.389253234156,
+          4615.165325051557
+        ],
+        "median": 4244.579905,
+        "min": 3974.395257,
+        "max": 4961.596587000001
+      },
+      "pairedConstructDifferenceMs": {
+        "n": 7,
+        "mean": 4305.052821285715,
+        "sd": 320.2049873815387,
+        "se": 121.02610931058952,
+        "ci95": [
+          4008.9126001332124,
+          4601.193042438218
+        ],
+        "median": 4247.8952580000005,
+        "min": 3979.758764,
+        "max": 4945.135346
+      }
+    }
+  ]
+}
